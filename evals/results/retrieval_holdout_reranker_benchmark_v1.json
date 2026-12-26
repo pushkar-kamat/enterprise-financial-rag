@@ -1,0 +1,1608 @@
+{
+  "metadata": {
+    "dataset": "retrieval_holdout_reranker_benchmark_v1",
+    "question_count": 24,
+    "candidate_depth": 50,
+    "evaluation_k": 5,
+    "reranker_model": "BAAI/bge-reranker-v2-m3",
+    "device": "mps",
+    "relevance_source": "Gemini-assisted provisional relevance grades",
+    "relevance_definition": {
+      "binary": "Grade >= 1 is relevant",
+      "graded": "Original 0/1/2 grades; gain = 2^grade - 1"
+    },
+    "latency_note": "Measures CrossEncoder scoring time per question; excludes model loading and initial setup."
+  },
+  "dense_baseline": {
+    "summary": {
+      "precision@5": 0.6,
+      "recall@5": 0.3746322645219704,
+      "mrr@5": 0.9333333333333333,
+      "ndcg@5": 0.6165591020935617
+    },
+    "per_question": [
+      {
+        "question_id": "HO-001",
+        "metrics": {
+          "precision@5": 0.4,
+          "recall@5": 0.14285714285714285,
+          "mrr@5": 1.0,
+          "ndcg@5": 0.48522855511632257,
+          "relevant_in_top_k": 2,
+          "relevant_in_candidate_pool": 14
+        }
+      },
+      {
+        "question_id": "HO-002",
+        "metrics": {
+          "precision@5": 0.8,
+          "recall@5": 0.4444444444444444,
+          "mrr@5": 1.0,
+          "ndcg@5": 0.946347335353756,
+          "relevant_in_top_k": 4,
+          "relevant_in_candidate_pool": 9
+        }
+      },
+      {
+        "question_id": "HO-003",
+        "metrics": {
+          "precision@5": 1.0,
+          "recall@5": 0.16666666666666666,
+          "mrr@5": 1.0,
+          "ndcg@5": 0.43071223322847096,
+          "relevant_in_top_k": 5,
+          "relevant_in_candidate_pool": 30
+        }
+      },
+      {
+        "question_id": "HO-004",
+        "metrics": {
+          "precision@5": 0.8,
+          "recall@5": 0.23529411764705882,
+          "mrr@5": 1.0,
+          "ndcg@5": 0.3750579801796961,
+          "relevant_in_top_k": 4,
+          "relevant_in_candidate_pool": 17
+        }
+      },
+      {
+        "question_id": "HO-005",
+        "metrics": {
+          "precision@5": 1.0,
+          "recall@5": 0.35714285714285715,
+          "mrr@5": 1.0,
+          "ndcg@5": 0.8151510484299677,
+          "relevant_in_top_k": 5,
+          "relevant_in_candidate_pool": 14
+        }
+      },
+      {
+        "question_id": "HO-006",
+        "metrics": {
+          "precision@5": 0.6,
+          "recall@5": 0.2727272727272727,
+          "mrr@5": 1.0,
+          "ndcg@5": 0.7227265726449517,
+          "relevant_in_top_k": 3,
+          "relevant_in_candidate_pool": 11
+        }
+      },
+      {
+        "question_id": "HO-007",
+        "metrics": {
+          "precision@5": 0.4,
+          "recall@5": 0.18181818181818182,
+          "mrr@5": 1.0,
+          "ndcg@5": 0.557505327736571,
+          "relevant_in_top_k": 2,
+          "relevant_in_candidate_pool": 11
+        }
+      },
+      {
+        "question_id": "HO-008",
+        "metrics": {
+          "precision@5": 0.8,
+          "recall@5": 0.4,
+          "mrr@5": 1.0,
+          "ndcg@5": 0.7860137352654724,
+          "relevant_in_top_k": 4,
+          "relevant_in_candidate_pool": 10
+        }
+      },
+      {
+        "question_id": "HO-009",
+        "metrics": {
+          "precision@5": 0.6,
+          "recall@5": 0.6,
+          "mrr@5": 1.0,
+          "ndcg@5": 0.857773318451325,
+          "relevant_in_top_k": 3,
+          "relevant_in_candidate_pool": 5
+        }
+      },
+      {
+        "question_id": "HO-010",
+        "metrics": {
+          "precision@5": 0.8,
+          "recall@5": 0.4,
+          "mrr@5": 1.0,
+          "ndcg@5": 0.8076572091794476,
+          "relevant_in_top_k": 4,
+          "relevant_in_candidate_pool": 10
+        }
+      },
+      {
+        "question_id": "HO-011",
+        "metrics": {
+          "precision@5": 0.6,
+          "recall@5": 0.42857142857142855,
+          "mrr@5": 1.0,
+          "ndcg@5": 0.7227265726449517,
+          "relevant_in_top_k": 3,
+          "relevant_in_candidate_pool": 7
+        }
+      },
+      {
+        "question_id": "HO-012",
+        "metrics": {
+          "precision@5": 0.6,
+          "recall@5": 0.375,
+          "mrr@5": 1.0,
+          "ndcg@5": 0.5417552559952585,
+          "relevant_in_top_k": 3,
+          "relevant_in_candidate_pool": 8
+        }
+      },
+      {
+        "question_id": "HO-013",
+        "metrics": {
+          "precision@5": 0.6,
+          "recall@5": 0.3333333333333333,
+          "mrr@5": 1.0,
+          "ndcg@5": 0.6018359199557124,
+          "relevant_in_top_k": 3,
+          "relevant_in_candidate_pool": 9
+        }
+      },
+      {
+        "question_id": "HO-014",
+        "metrics": {
+          "precision@5": 0.2,
+          "recall@5": 0.1111111111111111,
+          "mrr@5": 1.0,
+          "ndcg@5": 0.33916020527361607,
+          "relevant_in_top_k": 1,
+          "relevant_in_candidate_pool": 9
+        }
+      },
+      {
+        "question_id": "HO-015",
+        "metrics": {
+          "precision@5": 0.4,
+          "recall@5": 1.0,
+          "mrr@5": 1.0,
+          "ndcg@5": 0.9327783893101107,
+          "relevant_in_top_k": 2,
+          "relevant_in_candidate_pool": 2
+        }
+      },
+      {
+        "question_id": "HO-016",
+        "metrics": {
+          "precision@5": 0.6,
+          "recall@5": 0.3333333333333333,
+          "mrr@5": 1.0,
+          "ndcg@5": 0.7227265726449517,
+          "relevant_in_top_k": 3,
+          "relevant_in_candidate_pool": 9
+        }
+      },
+      {
+        "question_id": "HO-017",
+        "metrics": {
+          "precision@5": 0.6,
+          "recall@5": 0.42857142857142855,
+          "mrr@5": 1.0,
+          "ndcg@5": 0.8395395538515096,
+          "relevant_in_top_k": 3,
+          "relevant_in_candidate_pool": 7
+        }
+      },
+      {
+        "question_id": "HO-018",
+        "metrics": {
+          "precision@5": 0.8,
+          "recall@5": 0.36363636363636365,
+          "mrr@5": 1.0,
+          "ndcg@5": 0.5903834876450359,
+          "relevant_in_top_k": 4,
+          "relevant_in_candidate_pool": 11
+        }
+      },
+      {
+        "question_id": "HO-019",
+        "metrics": {
+          "precision@5": 0.2,
+          "recall@5": 0.3333333333333333,
+          "mrr@5": 0.2,
+          "ndcg@5": 0.2152055950263274,
+          "relevant_in_top_k": 1,
+          "relevant_in_candidate_pool": 3
+        }
+      },
+      {
+        "question_id": "HO-020",
+        "metrics": {
+          "precision@5": 0.6,
+          "recall@5": 0.3,
+          "mrr@5": 1.0,
+          "ndcg@5": 0.4582447440047413,
+          "relevant_in_top_k": 3,
+          "relevant_in_candidate_pool": 10
+        }
+      },
+      {
+        "question_id": "HO-021",
+        "metrics": {
+          "precision@5": 0.6,
+          "recall@5": 0.3333333333333333,
+          "mrr@5": 1.0,
+          "ndcg@5": 0.7116092949143388,
+          "relevant_in_top_k": 3,
+          "relevant_in_candidate_pool": 9
+        }
+      },
+      {
+        "question_id": "HO-022",
+        "metrics": {
+          "precision@5": 0.6,
+          "recall@5": 0.6,
+          "mrr@5": 1.0,
+          "ndcg@5": 0.4706617492287646,
+          "relevant_in_top_k": 3,
+          "relevant_in_candidate_pool": 5
+        }
+      },
+      {
+        "question_id": "HO-023",
+        "metrics": {
+          "precision@5": 0.6,
+          "recall@5": 0.75,
+          "mrr@5": 1.0,
+          "ndcg@5": 0.8228827683267327,
+          "relevant_in_top_k": 3,
+          "relevant_in_candidate_pool": 4
+        }
+      },
+      {
+        "question_id": "HO-024",
+        "metrics": {
+          "precision@5": 0.2,
+          "recall@5": 0.1,
+          "mrr@5": 0.2,
+          "ndcg@5": 0.04373502583744726,
+          "relevant_in_top_k": 1,
+          "relevant_in_candidate_pool": 10
+        }
+      }
+    ]
+  },
+  "crossencoder_reranked": {
+    "summary": {
+      "precision@5": 0.6666666666666666,
+      "recall@5": 0.4205630358203888,
+      "mrr@5": 1.0,
+      "ndcg@5": 0.7672809984124455
+    },
+    "per_question": [
+      {
+        "question_id": "HO-001",
+        "metrics": {
+          "precision@5": 0.4,
+          "recall@5": 0.14285714285714285,
+          "mrr@5": 1.0,
+          "ndcg@5": 0.47036528278595785,
+          "relevant_in_top_k": 2,
+          "relevant_in_candidate_pool": 14
+        },
+        "reranker_latency_seconds": 3.4135036250809208,
+        "top_5": [
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "4. Request Preparation and Minimum Information",
+            "chunk_id": 13,
+            "dense_rank": 6,
+            "cross_encoder_score": 0.9760790467262268,
+            "relevance_grade": 2
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "13. Breach versus Exception",
+            "chunk_id": 40,
+            "dense_rank": 14,
+            "cross_encoder_score": 0.4215121269226074,
+            "relevance_grade": 0
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "3. Exception Categories and Severity",
+            "chunk_id": 10,
+            "dense_rank": 43,
+            "cross_encoder_score": 0.3998757600784302,
+            "relevance_grade": 0
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "12. Exception Register and Management Reporting",
+            "chunk_id": 37,
+            "dense_rank": 3,
+            "cross_encoder_score": 0.3961799144744873,
+            "relevance_grade": 0
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "1. Purpose and Operating Principle",
+            "chunk_id": 4,
+            "dense_rank": 40,
+            "cross_encoder_score": 0.3753563463687897,
+            "relevance_grade": 2
+          }
+        ]
+      },
+      {
+        "question_id": "HO-002",
+        "metrics": {
+          "precision@5": 1.0,
+          "recall@5": 0.5555555555555556,
+          "mrr@5": 1.0,
+          "ndcg@5": 1.0,
+          "relevant_in_top_k": 5,
+          "relevant_in_candidate_pool": 9
+        },
+        "reranker_latency_seconds": 3.510558833950199,
+        "top_5": [
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "5. Compensating Factors",
+            "chunk_id": 16,
+            "dense_rank": 2,
+            "cross_encoder_score": 0.9489517211914062,
+            "relevance_grade": 2
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "14. Credit Exceptions, Overrides and Manual Underwriting",
+            "chunk_id": 44,
+            "dense_rank": 3,
+            "cross_encoder_score": 0.3842610716819763,
+            "relevance_grade": 2
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "5. Compensating Factors",
+            "chunk_id": 17,
+            "dense_rank": 1,
+            "cross_encoder_score": 0.2118084579706192,
+            "relevance_grade": 2
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "14. Credit Exceptions, Overrides and Manual Underwriting > Records and control evidence",
+            "chunk_id": 45,
+            "dense_rank": 4,
+            "cross_encoder_score": 0.15142300724983215,
+            "relevance_grade": 1
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "Appendix D \u2014 Credit Edge-Case Treatment",
+            "chunk_id": 74,
+            "dense_rank": 19,
+            "cross_encoder_score": 0.13107247650623322,
+            "relevance_grade": 1
+          }
+        ]
+      },
+      {
+        "question_id": "HO-003",
+        "metrics": {
+          "precision@5": 1.0,
+          "recall@5": 0.16666666666666666,
+          "mrr@5": 1.0,
+          "ndcg@5": 0.8573424901769816,
+          "relevant_in_top_k": 5,
+          "relevant_in_candidate_pool": 30
+        },
+        "reranker_latency_seconds": 3.5777915000217035,
+        "top_5": [
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "6. Personal-Loan DTI Exception Bands",
+            "chunk_id": 19,
+            "dense_rank": 4,
+            "cross_encoder_score": 0.9399685263633728,
+            "relevance_grade": 2
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "Appendix D \u2014 Illustrative Edge Cases",
+            "chunk_id": 59,
+            "dense_rank": 5,
+            "cross_encoder_score": 0.9169243574142456,
+            "relevance_grade": 1
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "Appendix B \u2014 Personal-Loan DTI Routing",
+            "chunk_id": 57,
+            "dense_rank": 10,
+            "cross_encoder_score": 0.80416339635849,
+            "relevance_grade": 2
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "9. DTI, FOIR and Existing Obligations",
+            "chunk_id": 28,
+            "dense_rank": 7,
+            "cross_encoder_score": 0.7203373312950134,
+            "relevance_grade": 2
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "Appendix C \u2014 Historical Threshold and Transition Record",
+            "chunk_id": 73,
+            "dense_rank": 9,
+            "cross_encoder_score": 0.7129678726196289,
+            "relevance_grade": 2
+          }
+        ]
+      },
+      {
+        "question_id": "HO-004",
+        "metrics": {
+          "precision@5": 0.4,
+          "recall@5": 0.11764705882352941,
+          "mrr@5": 1.0,
+          "ndcg@5": 0.3956869061525521,
+          "relevant_in_top_k": 2,
+          "relevant_in_candidate_pool": 17
+        },
+        "reranker_latency_seconds": 3.4632827499881387,
+        "top_5": [
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "7. Credit-Score and Thin-File Exceptions",
+            "chunk_id": 22,
+            "dense_rank": 3,
+            "cross_encoder_score": 0.6386374831199646,
+            "relevance_grade": 2
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "Appendix D \u2014 Credit Edge-Case Treatment",
+            "chunk_id": 74,
+            "dense_rank": 21,
+            "cross_encoder_score": 0.4656887650489807,
+            "relevance_grade": 0
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "7. Credit-Score and Thin-File Exceptions",
+            "chunk_id": 23,
+            "dense_rank": 1,
+            "cross_encoder_score": 0.41245126724243164,
+            "relevance_grade": 1
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "Appendix B \u2014 Illustrative Credit and LTV Parameters",
+            "chunk_id": 72,
+            "dense_rank": 17,
+            "cross_encoder_score": 0.23822453618049622,
+            "relevance_grade": 0
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "9. DTI, FOIR and Existing Obligations",
+            "chunk_id": 28,
+            "dense_rank": 12,
+            "cross_encoder_score": 0.19488820433616638,
+            "relevance_grade": 0
+          }
+        ]
+      },
+      {
+        "question_id": "HO-005",
+        "metrics": {
+          "precision@5": 0.8,
+          "recall@5": 0.2857142857142857,
+          "mrr@5": 1.0,
+          "ndcg@5": 0.7714160225925204,
+          "relevant_in_top_k": 4,
+          "relevant_in_candidate_pool": 14
+        },
+        "reranker_latency_seconds": 3.7042274579871446,
+        "top_5": [
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "8. Exception Authority",
+            "chunk_id": 26,
+            "dense_rank": 2,
+            "cross_encoder_score": 0.5459897518157959,
+            "relevance_grade": 2
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "7. Credit-Score and Thin-File Exceptions",
+            "chunk_id": 22,
+            "dense_rank": 3,
+            "cross_encoder_score": 0.43121206760406494,
+            "relevance_grade": 2
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "7. Credit-Score and Thin-File Exceptions",
+            "chunk_id": 23,
+            "dense_rank": 1,
+            "cross_encoder_score": 0.3319302499294281,
+            "relevance_grade": 2
+          },
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "Appendix C \u2014 Approval Examples",
+            "chunk_id": 55,
+            "dense_rank": 6,
+            "cross_encoder_score": 0.2269424945116043,
+            "relevance_grade": 1
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "Appendix B \u2014 Personal-Loan DTI Routing",
+            "chunk_id": 57,
+            "dense_rank": 22,
+            "cross_encoder_score": 0.09541972726583481,
+            "relevance_grade": 0
+          }
+        ]
+      },
+      {
+        "question_id": "HO-006",
+        "metrics": {
+          "precision@5": 1.0,
+          "recall@5": 0.45454545454545453,
+          "mrr@5": 1.0,
+          "ndcg@5": 1.0,
+          "relevant_in_top_k": 5,
+          "relevant_in_candidate_pool": 11
+        },
+        "reranker_latency_seconds": 3.034182041999884,
+        "top_5": [
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "8. Approval Routing and Delegated Authority",
+            "chunk_id": 26,
+            "dense_rank": 1,
+            "cross_encoder_score": 0.8800685405731201,
+            "relevance_grade": 2
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "8. Approval Routing and Delegated Authority",
+            "chunk_id": 25,
+            "dense_rank": 2,
+            "cross_encoder_score": 0.8184729814529419,
+            "relevance_grade": 2
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "13. Credit Approval and Delegated Authority",
+            "chunk_id": 41,
+            "dense_rank": 7,
+            "cross_encoder_score": 0.7192766070365906,
+            "relevance_grade": 2
+          },
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "8. Exception Authority",
+            "chunk_id": 25,
+            "dense_rank": 6,
+            "cross_encoder_score": 0.6926447153091431,
+            "relevance_grade": 2
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "1. Purpose and Operating Principle",
+            "chunk_id": 5,
+            "dense_rank": 3,
+            "cross_encoder_score": 0.4829157590866089,
+            "relevance_grade": 2
+          }
+        ]
+      },
+      {
+        "question_id": "HO-007",
+        "metrics": {
+          "precision@5": 0.8,
+          "recall@5": 0.36363636363636365,
+          "mrr@5": 1.0,
+          "ndcg@5": 0.7546435452713448,
+          "relevant_in_top_k": 4,
+          "relevant_in_candidate_pool": 11
+        },
+        "reranker_latency_seconds": 3.9140085419639945,
+        "top_5": [
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "4. Personal Loan Authority",
+            "chunk_id": 13,
+            "dense_rank": 1,
+            "cross_encoder_score": 0.9129394292831421,
+            "relevance_grade": 2
+          },
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "Appendix C \u2014 Approval Examples",
+            "chunk_id": 55,
+            "dense_rank": 2,
+            "cross_encoder_score": 0.8284222483634949,
+            "relevance_grade": 0
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "13. Credit Approval and Delegated Authority",
+            "chunk_id": 40,
+            "dense_rank": 3,
+            "cross_encoder_score": 0.8269155025482178,
+            "relevance_grade": 2
+          },
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "3. General Retail Monetary Authority",
+            "chunk_id": 10,
+            "dense_rank": 19,
+            "cross_encoder_score": 0.6283236145973206,
+            "relevance_grade": 1
+          },
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "7. Risk-Grade Restrictions",
+            "chunk_id": 22,
+            "dense_rank": 11,
+            "cross_encoder_score": 0.5301303863525391,
+            "relevance_grade": 2
+          }
+        ]
+      },
+      {
+        "question_id": "HO-008",
+        "metrics": {
+          "precision@5": 0.8,
+          "recall@5": 0.4,
+          "mrr@5": 1.0,
+          "ndcg@5": 0.8687949224876581,
+          "relevant_in_top_k": 4,
+          "relevant_in_candidate_pool": 10
+        },
+        "reranker_latency_seconds": 3.4853778750402853,
+        "top_5": [
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "Appendix C \u2014 Approval Examples",
+            "chunk_id": 55,
+            "dense_rank": 3,
+            "cross_encoder_score": 0.970122218132019,
+            "relevance_grade": 2
+          },
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "5. Vehicle Finance Authority",
+            "chunk_id": 16,
+            "dense_rank": 1,
+            "cross_encoder_score": 0.7885173559188843,
+            "relevance_grade": 2
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "13. Credit Approval and Delegated Authority",
+            "chunk_id": 40,
+            "dense_rank": 4,
+            "cross_encoder_score": 0.7189997434616089,
+            "relevance_grade": 2
+          },
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "Appendix A \u2014 Consolidated Monetary Authority Matrix",
+            "chunk_id": 53,
+            "dense_rank": 5,
+            "cross_encoder_score": 0.6552597284317017,
+            "relevance_grade": 2
+          },
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "4. Personal Loan Authority",
+            "chunk_id": 13,
+            "dense_rank": 7,
+            "cross_encoder_score": 0.4158775508403778,
+            "relevance_grade": 0
+          }
+        ]
+      },
+      {
+        "question_id": "HO-009",
+        "metrics": {
+          "precision@5": 0.6,
+          "recall@5": 0.6,
+          "mrr@5": 1.0,
+          "ndcg@5": 0.8866167491742403,
+          "relevant_in_top_k": 3,
+          "relevant_in_candidate_pool": 5
+        },
+        "reranker_latency_seconds": 3.504137250012718,
+        "top_5": [
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "6. SME and Secured-Lending Authority",
+            "chunk_id": 19,
+            "dense_rank": 2,
+            "cross_encoder_score": 0.9628480076789856,
+            "relevance_grade": 2
+          },
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "6. SME and Secured-Lending Authority",
+            "chunk_id": 20,
+            "dense_rank": 1,
+            "cross_encoder_score": 0.9603949189186096,
+            "relevance_grade": 2
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "11. Exposure and Concentration Limits",
+            "chunk_id": 34,
+            "dense_rank": 4,
+            "cross_encoder_score": 0.9138345122337341,
+            "relevance_grade": 2
+          },
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "3. General Retail Monetary Authority",
+            "chunk_id": 11,
+            "dense_rank": 3,
+            "cross_encoder_score": 0.10185526311397552,
+            "relevance_grade": 0
+          },
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "3. General Retail Monetary Authority",
+            "chunk_id": 10,
+            "dense_rank": 6,
+            "cross_encoder_score": 0.05565240979194641,
+            "relevance_grade": 0
+          }
+        ]
+      },
+      {
+        "question_id": "HO-010",
+        "metrics": {
+          "precision@5": 0.8,
+          "recall@5": 0.4,
+          "mrr@5": 1.0,
+          "ndcg@5": 0.7374888186101477,
+          "relevant_in_top_k": 4,
+          "relevant_in_candidate_pool": 10
+        },
+        "reranker_latency_seconds": 3.38321162504144,
+        "top_5": [
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "10. Temporary Delegation and Acting Authority",
+            "chunk_id": 32,
+            "dense_rank": 1,
+            "cross_encoder_score": 0.7889939546585083,
+            "relevance_grade": 2
+          },
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "11. Conflicts of Interest and Self-Approval Restrictions",
+            "chunk_id": 34,
+            "dense_rank": 15,
+            "cross_encoder_score": 0.5573763847351074,
+            "relevance_grade": 0
+          },
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "10. Temporary Delegation and Acting Authority",
+            "chunk_id": 31,
+            "dense_rank": 2,
+            "cross_encoder_score": 0.39642325043678284,
+            "relevance_grade": 2
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "13. Credit Approval and Delegated Authority > Records and control evidence",
+            "chunk_id": 42,
+            "dense_rank": 4,
+            "cross_encoder_score": 0.21432235836982727,
+            "relevance_grade": 1
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "13. Credit Approval and Delegated Authority",
+            "chunk_id": 41,
+            "dense_rank": 3,
+            "cross_encoder_score": 0.19185005128383636,
+            "relevance_grade": 1
+          }
+        ]
+      },
+      {
+        "question_id": "HO-011",
+        "metrics": {
+          "precision@5": 0.6,
+          "recall@5": 0.42857142857142855,
+          "mrr@5": 1.0,
+          "ndcg@5": 0.6399453854227659,
+          "relevant_in_top_k": 3,
+          "relevant_in_candidate_pool": 7
+        },
+        "reranker_latency_seconds": 3.20697333291173,
+        "top_5": [
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "11. Conflicts of Interest and Self-Approval Restrictions",
+            "chunk_id": 34,
+            "dense_rank": 3,
+            "cross_encoder_score": 0.8647571802139282,
+            "relevance_grade": 2
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "13. Credit Approval and Delegated Authority",
+            "chunk_id": 40,
+            "dense_rank": 4,
+            "cross_encoder_score": 0.45419827103614807,
+            "relevance_grade": 0
+          },
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "11. Conflicts of Interest and Self-Approval Restrictions",
+            "chunk_id": 35,
+            "dense_rank": 2,
+            "cross_encoder_score": 0.09290584921836853,
+            "relevance_grade": 2
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "12. KYC and AML Screening Interface",
+            "chunk_id": 37,
+            "dense_rank": 38,
+            "cross_encoder_score": 0.05146152898669243,
+            "relevance_grade": 0
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "13. Credit Approval and Delegated Authority",
+            "chunk_id": 41,
+            "dense_rank": 1,
+            "cross_encoder_score": 0.04789641872048378,
+            "relevance_grade": 2
+          }
+        ]
+      },
+      {
+        "question_id": "HO-012",
+        "metrics": {
+          "precision@5": 0.6,
+          "recall@5": 0.375,
+          "mrr@5": 1.0,
+          "ndcg@5": 0.6843515475204854,
+          "relevant_in_top_k": 3,
+          "relevant_in_candidate_pool": 8
+        },
+        "reranker_latency_seconds": 3.236400583991781,
+        "top_5": [
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "12. System Entitlements, Maker-Checker and Authority Administration",
+            "chunk_id": 37,
+            "dense_rank": 1,
+            "cross_encoder_score": 0.8028311729431152,
+            "relevance_grade": 2
+          },
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "11. Conflicts of Interest and Self-Approval Restrictions",
+            "chunk_id": 34,
+            "dense_rank": 4,
+            "cross_encoder_score": 0.06123959273099899,
+            "relevance_grade": 2
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "15. Approval and Conditions",
+            "chunk_id": 46,
+            "dense_rank": 40,
+            "cross_encoder_score": 0.04393565282225609,
+            "relevance_grade": 0
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "12. KYC and AML Screening Interface",
+            "chunk_id": 37,
+            "dense_rank": 26,
+            "cross_encoder_score": 0.04196494072675705,
+            "relevance_grade": 0
+          },
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "2. Authority Level Definitions",
+            "chunk_id": 7,
+            "dense_rank": 44,
+            "cross_encoder_score": 0.03434283658862114,
+            "relevance_grade": 2
+          }
+        ]
+      },
+      {
+        "question_id": "HO-013",
+        "metrics": {
+          "precision@5": 0.8,
+          "recall@5": 0.4444444444444444,
+          "mrr@5": 1.0,
+          "ndcg@5": 0.7557415207297861,
+          "relevant_in_top_k": 4,
+          "relevant_in_candidate_pool": 9
+        },
+        "reranker_latency_seconds": 3.1697274580365047,
+        "top_5": [
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "13. Committee and Reserved Matters",
+            "chunk_id": 41,
+            "dense_rank": 1,
+            "cross_encoder_score": 0.7107547521591187,
+            "relevance_grade": 2
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "19. Disbursement Handover",
+            "chunk_id": 58,
+            "dense_rank": 2,
+            "cross_encoder_score": 0.6167579889297485,
+            "relevance_grade": 2
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "18. Pre-Disbursement Readiness",
+            "chunk_id": 55,
+            "dense_rank": 4,
+            "cross_encoder_score": 0.5847744941711426,
+            "relevance_grade": 1
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "1. Purpose and Origination Control Objectives",
+            "chunk_id": 5,
+            "dense_rank": 11,
+            "cross_encoder_score": 0.10922137647867203,
+            "relevance_grade": 2
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "15. Approval and Conditions",
+            "chunk_id": 46,
+            "dense_rank": 28,
+            "cross_encoder_score": 0.10033112019300461,
+            "relevance_grade": 0
+          }
+        ]
+      },
+      {
+        "question_id": "HO-014",
+        "metrics": {
+          "precision@5": 0.6,
+          "recall@5": 0.3333333333333333,
+          "mrr@5": 1.0,
+          "ndcg@5": 0.5968814958455909,
+          "relevant_in_top_k": 3,
+          "relevant_in_candidate_pool": 9
+        },
+        "reranker_latency_seconds": 3.4587764169555157,
+        "top_5": [
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "8. Bank Statement Analysis",
+            "chunk_id": 25,
+            "dense_rank": 1,
+            "cross_encoder_score": 0.7247203588485718,
+            "relevance_grade": 2
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "9. DTI, FOIR and Existing Obligations",
+            "chunk_id": 28,
+            "dense_rank": 9,
+            "cross_encoder_score": 0.14278650283813477,
+            "relevance_grade": 2
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "8. Bank Statement Analysis",
+            "chunk_id": 26,
+            "dense_rank": 2,
+            "cross_encoder_score": 0.09319848567247391,
+            "relevance_grade": 0
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "Appendix C \u2014 Duplicate and Fraud Escalation Scenarios",
+            "chunk_id": 85,
+            "dense_rank": 4,
+            "cross_encoder_score": 0.06753633171319962,
+            "relevance_grade": 0
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "Appendix D \u2014 Credit Edge-Case Treatment",
+            "chunk_id": 74,
+            "dense_rank": 8,
+            "cross_encoder_score": 0.05310777202248573,
+            "relevance_grade": 1
+          }
+        ]
+      },
+      {
+        "question_id": "HO-015",
+        "metrics": {
+          "precision@5": 0.4,
+          "recall@5": 1.0,
+          "mrr@5": 1.0,
+          "ndcg@5": 0.9639404333166532,
+          "relevant_in_top_k": 2,
+          "relevant_in_candidate_pool": 2
+        },
+        "reranker_latency_seconds": 3.245860749972053,
+        "top_5": [
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "6. Identity and Address Verification Interface",
+            "chunk_id": 20,
+            "dense_rank": 1,
+            "cross_encoder_score": 0.9085578322410583,
+            "relevance_grade": 2
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "9. Credit Bureau Verification",
+            "chunk_id": 28,
+            "dense_rank": 3,
+            "cross_encoder_score": 0.20304518938064575,
+            "relevance_grade": 0
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "Appendix B \u2014 Core Documentation Reference",
+            "chunk_id": 84,
+            "dense_rank": 5,
+            "cross_encoder_score": 0.17416450381278992,
+            "relevance_grade": 1
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "7. Credit Bureau and Credit Score Requirements",
+            "chunk_id": 23,
+            "dense_rank": 2,
+            "cross_encoder_score": 0.05484108254313469,
+            "relevance_grade": 0
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "9. Credit Bureau Verification",
+            "chunk_id": 29,
+            "dense_rank": 4,
+            "cross_encoder_score": 0.010581480339169502,
+            "relevance_grade": 0
+          }
+        ]
+      },
+      {
+        "question_id": "HO-016",
+        "metrics": {
+          "precision@5": 0.6,
+          "recall@5": 0.3333333333333333,
+          "mrr@5": 1.0,
+          "ndcg@5": 0.7227265726449517,
+          "relevant_in_top_k": 3,
+          "relevant_in_candidate_pool": 9
+        },
+        "reranker_latency_seconds": 3.446198625024408,
+        "top_5": [
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "Appendix C \u2014 Duplicate and Fraud Escalation Scenarios",
+            "chunk_id": 85,
+            "dense_rank": 7,
+            "cross_encoder_score": 0.9288195967674255,
+            "relevance_grade": 2
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "11. Fraud Checks and Duplicate Applications",
+            "chunk_id": 34,
+            "dense_rank": 1,
+            "cross_encoder_score": 0.7749395370483398,
+            "relevance_grade": 2
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "16. Rejection, Withdrawal and Customer Communication",
+            "chunk_id": 49,
+            "dense_rank": 6,
+            "cross_encoder_score": 0.5611655116081238,
+            "relevance_grade": 2
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "2. Scope, Products and Channels",
+            "chunk_id": 7,
+            "dense_rank": 9,
+            "cross_encoder_score": 0.4870326817035675,
+            "relevance_grade": 0
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "3. Application Intake and Record Creation",
+            "chunk_id": 10,
+            "dense_rank": 10,
+            "cross_encoder_score": 0.37557098269462585,
+            "relevance_grade": 0
+          }
+        ]
+      },
+      {
+        "question_id": "HO-017",
+        "metrics": {
+          "precision@5": 0.6,
+          "recall@5": 0.42857142857142855,
+          "mrr@5": 1.0,
+          "ndcg@5": 0.7479266229999318,
+          "relevant_in_top_k": 3,
+          "relevant_in_candidate_pool": 7
+        },
+        "reranker_latency_seconds": 3.5949999160366133,
+        "top_5": [
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "15. Approval and Conditions",
+            "chunk_id": 46,
+            "dense_rank": 2,
+            "cross_encoder_score": 0.939418613910675,
+            "relevance_grade": 2
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "15. Approval and Conditions",
+            "chunk_id": 47,
+            "dense_rank": 1,
+            "cross_encoder_score": 0.9254509806632996,
+            "relevance_grade": 2
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "9. Time-Bound Conditions and Expiry",
+            "chunk_id": 28,
+            "dense_rank": 7,
+            "cross_encoder_score": 0.2795466482639313,
+            "relevance_grade": 1
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "20. Governance, Effective Dates and Transitional Provisions",
+            "chunk_id": 62,
+            "dense_rank": 3,
+            "cross_encoder_score": 0.26733678579330444,
+            "relevance_grade": 0
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "15. Historical and Transitional Treatment",
+            "chunk_id": 47,
+            "dense_rank": 9,
+            "cross_encoder_score": 0.1686592549085617,
+            "relevance_grade": 0
+          }
+        ]
+      },
+      {
+        "question_id": "HO-018",
+        "metrics": {
+          "precision@5": 0.8,
+          "recall@5": 0.36363636363636365,
+          "mrr@5": 1.0,
+          "ndcg@5": 0.8687949224876581,
+          "relevant_in_top_k": 4,
+          "relevant_in_candidate_pool": 11
+        },
+        "reranker_latency_seconds": 2.9900254169479012,
+        "top_5": [
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "11. Post-Approval Changes",
+            "chunk_id": 34,
+            "dense_rank": 1,
+            "cross_encoder_score": 0.22096934914588928,
+            "relevance_grade": 2
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "17. Amended Applications and Exceptions",
+            "chunk_id": 52,
+            "dense_rank": 5,
+            "cross_encoder_score": 0.07841544598340988,
+            "relevance_grade": 2
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "9. Time-Bound Conditions and Expiry",
+            "chunk_id": 28,
+            "dense_rank": 16,
+            "cross_encoder_score": 0.07654896378517151,
+            "relevance_grade": 2
+          },
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "4. Personal Loan Authority",
+            "chunk_id": 14,
+            "dense_rank": 24,
+            "cross_encoder_score": 0.07053745537996292,
+            "relevance_grade": 2
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "11. Post-Approval Changes",
+            "chunk_id": 35,
+            "dense_rank": 3,
+            "cross_encoder_score": 0.03280673548579216,
+            "relevance_grade": 0
+          }
+        ]
+      },
+      {
+        "question_id": "HO-019",
+        "metrics": {
+          "precision@5": 0.4,
+          "recall@5": 0.6666666666666666,
+          "mrr@5": 1.0,
+          "ndcg@5": 0.9072836011519267,
+          "relevant_in_top_k": 2,
+          "relevant_in_candidate_pool": 3
+        },
+        "reranker_latency_seconds": 3.1255526669556275,
+        "top_5": [
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "15. Approval and Conditions",
+            "chunk_id": 47,
+            "dense_rank": 5,
+            "cross_encoder_score": 0.9946405291557312,
+            "relevance_grade": 2
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "19. Disbursement Handover",
+            "chunk_id": 58,
+            "dense_rank": 14,
+            "cross_encoder_score": 0.4038659632205963,
+            "relevance_grade": 2
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "2. Scope and Exclusions",
+            "chunk_id": 7,
+            "dense_rank": 18,
+            "cross_encoder_score": 0.11294008791446686,
+            "relevance_grade": 0
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "1. Purpose and Operating Principle",
+            "chunk_id": 5,
+            "dense_rank": 15,
+            "cross_encoder_score": 0.07069893926382065,
+            "relevance_grade": 0
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "6. Borrower Classification and Risk Categories",
+            "chunk_id": 19,
+            "dense_rank": 22,
+            "cross_encoder_score": 0.05356771871447563,
+            "relevance_grade": 0
+          }
+        ]
+      },
+      {
+        "question_id": "HO-020",
+        "metrics": {
+          "precision@5": 0.8,
+          "recall@5": 0.4,
+          "mrr@5": 1.0,
+          "ndcg@5": 0.8539316501572934,
+          "relevant_in_top_k": 4,
+          "relevant_in_candidate_pool": 10
+        },
+        "reranker_latency_seconds": 3.1524197910912335,
+        "top_5": [
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "Appendix D \u2014 Application Status Codes",
+            "chunk_id": 86,
+            "dense_rank": 6,
+            "cross_encoder_score": 0.9078720808029175,
+            "relevance_grade": 2
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "1. Purpose and Origination Control Objectives",
+            "chunk_id": 5,
+            "dense_rank": 7,
+            "cross_encoder_score": 0.864107072353363,
+            "relevance_grade": 2
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "18. Pre-Disbursement Readiness",
+            "chunk_id": 56,
+            "dense_rank": 2,
+            "cross_encoder_score": 0.6153623461723328,
+            "relevance_grade": 2
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "19. Disbursement Handover",
+            "chunk_id": 59,
+            "dense_rank": 4,
+            "cross_encoder_score": 0.28694260120391846,
+            "relevance_grade": 0
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "18. Pre-Disbursement Readiness",
+            "chunk_id": 55,
+            "dense_rank": 5,
+            "cross_encoder_score": 0.2706577479839325,
+            "relevance_grade": 2
+          }
+        ]
+      },
+      {
+        "question_id": "HO-021",
+        "metrics": {
+          "precision@5": 0.6,
+          "recall@5": 0.3333333333333333,
+          "mrr@5": 1.0,
+          "ndcg@5": 0.7322342245590217,
+          "relevant_in_top_k": 3,
+          "relevant_in_candidate_pool": 9
+        },
+        "reranker_latency_seconds": 3.3536994160385802,
+        "top_5": [
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "13. Automated Decisioning",
+            "chunk_id": 40,
+            "dense_rank": 1,
+            "cross_encoder_score": 0.8090094923973083,
+            "relevance_grade": 2
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "14. Credit Exceptions, Overrides and Manual Underwriting",
+            "chunk_id": 43,
+            "dense_rank": 33,
+            "cross_encoder_score": 0.10994355380535126,
+            "relevance_grade": 2
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "2. Scope and Exclusions",
+            "chunk_id": 8,
+            "dense_rank": 26,
+            "cross_encoder_score": 0.052193786948919296,
+            "relevance_grade": 0
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "23. Recordkeeping and Data Quality",
+            "chunk_id": 70,
+            "dense_rank": 7,
+            "cross_encoder_score": 0.051143329590559006,
+            "relevance_grade": 0
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "14. Manual Underwriting",
+            "chunk_id": 43,
+            "dense_rank": 11,
+            "cross_encoder_score": 0.04079461470246315,
+            "relevance_grade": 1
+          }
+        ]
+      },
+      {
+        "question_id": "HO-022",
+        "metrics": {
+          "precision@5": 0.8,
+          "recall@5": 0.8,
+          "mrr@5": 1.0,
+          "ndcg@5": 0.8732175842103337,
+          "relevant_in_top_k": 4,
+          "relevant_in_candidate_pool": 5
+        },
+        "reranker_latency_seconds": 3.375617582933046,
+        "top_5": [
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "Appendix C \u2014 Duplicate and Fraud Escalation Scenarios",
+            "chunk_id": 85,
+            "dense_rank": 4,
+            "cross_encoder_score": 0.9723606705665588,
+            "relevance_grade": 2
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "11. Fraud Checks and Duplicate Applications",
+            "chunk_id": 35,
+            "dense_rank": 1,
+            "cross_encoder_score": 0.2043057531118393,
+            "relevance_grade": 1
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "11. Fraud Checks and Duplicate Applications",
+            "chunk_id": 34,
+            "dense_rank": 2,
+            "cross_encoder_score": 0.19838936626911163,
+            "relevance_grade": 1
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "9. Credit Bureau Verification",
+            "chunk_id": 29,
+            "dense_rank": 6,
+            "cross_encoder_score": 0.028157319873571396,
+            "relevance_grade": 2
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "Contents",
+            "chunk_id": 2,
+            "dense_rank": 12,
+            "cross_encoder_score": 0.0022434911224991083,
+            "relevance_grade": 0
+          }
+        ]
+      },
+      {
+        "question_id": "HO-023",
+        "metrics": {
+          "precision@5": 0.4,
+          "recall@5": 0.5,
+          "mrr@5": 1.0,
+          "ndcg@5": 0.8401851084845681,
+          "relevant_in_top_k": 2,
+          "relevant_in_candidate_pool": 4
+        },
+        "reranker_latency_seconds": 3.666786832967773,
+        "top_5": [
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "16. Rejection, Withdrawal and Customer Communication",
+            "chunk_id": 49,
+            "dense_rank": 1,
+            "cross_encoder_score": 0.9863942265510559,
+            "relevance_grade": 2
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "Appendix D \u2014 Application Status Codes",
+            "chunk_id": 86,
+            "dense_rank": 4,
+            "cross_encoder_score": 0.7389225959777832,
+            "relevance_grade": 2
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "16. Rejection, Withdrawal and Customer Communication",
+            "chunk_id": 50,
+            "dense_rank": 2,
+            "cross_encoder_score": 0.5101540684700012,
+            "relevance_grade": 0
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "12. Exception Register and Management Reporting",
+            "chunk_id": 37,
+            "dense_rank": 18,
+            "cross_encoder_score": 0.4628499746322632,
+            "relevance_grade": 0
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "11. Fraud Checks and Duplicate Applications",
+            "chunk_id": 34,
+            "dense_rank": 5,
+            "cross_encoder_score": 0.2803437113761902,
+            "relevance_grade": 0
+          }
+        ]
+      },
+      {
+        "question_id": "HO-024",
+        "metrics": {
+          "precision@5": 0.4,
+          "recall@5": 0.2,
+          "mrr@5": 1.0,
+          "ndcg@5": 0.48522855511632257,
+          "relevant_in_top_k": 2,
+          "relevant_in_candidate_pool": 10
+        },
+        "reranker_latency_seconds": 2.749604249955155,
+        "top_5": [
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "23. Recordkeeping and Data Quality",
+            "chunk_id": 70,
+            "dense_rank": 22,
+            "cross_encoder_score": 0.6172672510147095,
+            "relevance_grade": 2
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "19. Disbursement Handover",
+            "chunk_id": 58,
+            "dense_rank": 44,
+            "cross_encoder_score": 0.42338472604751587,
+            "relevance_grade": 0
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "14. Credit Exceptions, Overrides and Manual Underwriting",
+            "chunk_id": 43,
+            "dense_rank": 3,
+            "cross_encoder_score": 0.3087417781352997,
+            "relevance_grade": 0
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "7. Income and Employment Verification",
+            "chunk_id": 22,
+            "dense_rank": 14,
+            "cross_encoder_score": 0.25394803285598755,
+            "relevance_grade": 2
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "14. Credit Exceptions, Overrides and Manual Underwriting > Records and control evidence",
+            "chunk_id": 45,
+            "dense_rank": 2,
+            "cross_encoder_score": 0.23863151669502258,
+            "relevance_grade": 0
+          }
+        ]
+      }
+    ],
+    "latency": {
+      "mean_seconds": 3.3651218558710148,
+      "median_seconds": 3.3983576250611804,
+      "p95_seconds": 3.7042274579871446,
+      "total_seconds": 80.76292454090435
+    }
+  },
+  "metric_deltas": {
+    "precision@5": 0.06666666666666665,
+    "recall@5": 0.04593077129841838,
+    "mrr@5": 0.06666666666666665,
+    "ndcg@5": 0.15072189631888377
+  }
+}
