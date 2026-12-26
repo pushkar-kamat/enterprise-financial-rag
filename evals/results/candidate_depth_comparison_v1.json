@@ -1,0 +1,4651 @@
+{
+  "configuration": {
+    "collection": "financial_policies_bge_large",
+    "embedding_model": "BAAI/bge-large-en-v1.5",
+    "reranker": "BAAI/bge-reranker-v2-m3",
+    "candidate_depths": [
+      20,
+      30,
+      50
+    ],
+    "final_k": 5,
+    "device": "mps",
+    "gold_chunk_rule": "Exact document + section + chunk ID",
+    "gold_section_rule": "Exact normalized document + section",
+    "retrieval_note": "One top-50 dense retrieval per question; nested candidate pools evaluated."
+  },
+  "questions": [
+    {
+      "id": "FP-001",
+      "question": "What is the standard personal-loan DTI limit under the current credit risk policy?",
+      "gold_chunk_count": 1,
+      "gold_section_count": 1,
+      "depths": {
+        "20": {
+          "candidate_count": 20,
+          "coverage": {
+            "gold_chunks_found": 1,
+            "gold_chunks_total": 1,
+            "gold_chunk_coverage": 1.0,
+            "gold_sections_found": 1,
+            "gold_sections_total": 1,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 0.3333333333333333,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 0.25,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 0.25
+          },
+          "reranked_top5": [
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "Document Control > Revision History",
+              "chunk_id": 70,
+              "reranker_score": 0.978147566318512,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "Appendix B — Illustrative Credit and LTV Parameters",
+              "chunk_id": 72,
+              "reranker_score": 0.9728514552116394,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "Appendix C — Historical Threshold and Transition Record",
+              "chunk_id": 73,
+              "reranker_score": 0.972751796245575,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "9. DTI, FOIR and Existing Obligations",
+              "chunk_id": 28,
+              "reranker_score": 0.9564007520675659,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "6. Personal-Loan DTI Exception Bands",
+              "chunk_id": 19,
+              "reranker_score": 0.9497858285903931,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            }
+          ]
+        },
+        "30": {
+          "candidate_count": 30,
+          "coverage": {
+            "gold_chunks_found": 1,
+            "gold_chunks_total": 1,
+            "gold_chunk_coverage": 1.0,
+            "gold_sections_found": 1,
+            "gold_sections_total": 1,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 0.3333333333333333,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 0.25,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 0.25
+          },
+          "reranked_top5": [
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "Document Control > Revision History",
+              "chunk_id": 70,
+              "reranker_score": 0.978147566318512,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "Appendix B — Illustrative Credit and LTV Parameters",
+              "chunk_id": 72,
+              "reranker_score": 0.9728514552116394,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "Appendix C — Historical Threshold and Transition Record",
+              "chunk_id": 73,
+              "reranker_score": 0.972751796245575,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "9. DTI, FOIR and Existing Obligations",
+              "chunk_id": 28,
+              "reranker_score": 0.9564007520675659,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "6. Personal-Loan DTI Exception Bands",
+              "chunk_id": 19,
+              "reranker_score": 0.9497858285903931,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            }
+          ]
+        },
+        "50": {
+          "candidate_count": 50,
+          "coverage": {
+            "gold_chunks_found": 1,
+            "gold_chunks_total": 1,
+            "gold_chunk_coverage": 1.0,
+            "gold_sections_found": 1,
+            "gold_sections_total": 1,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 0.3333333333333333,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 0.25,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 0.25
+          },
+          "reranked_top5": [
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "Document Control > Revision History",
+              "chunk_id": 70,
+              "reranker_score": 0.978147566318512,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "Appendix B — Illustrative Credit and LTV Parameters",
+              "chunk_id": 72,
+              "reranker_score": 0.9728514552116394,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "Appendix C — Historical Threshold and Transition Record",
+              "chunk_id": 73,
+              "reranker_score": 0.972751796245575,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "9. DTI, FOIR and Existing Obligations",
+              "chunk_id": 28,
+              "reranker_score": 0.9564007520675659,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "6. Personal-Loan DTI Exception Bands",
+              "chunk_id": 19,
+              "reranker_score": 0.9497858285903931,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "FP-002",
+      "question": "A personal-loan applicant has a DTI of 46%. What exception category applies and what approval is required?",
+      "gold_chunk_count": 2,
+      "gold_section_count": 2,
+      "depths": {
+        "20": {
+          "candidate_count": 20,
+          "coverage": {
+            "gold_chunks_found": 1,
+            "gold_chunks_total": 2,
+            "gold_chunk_coverage": 0.5,
+            "gold_sections_found": 2,
+            "gold_sections_total": 2,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 0.5,
+            "gold_chunk_mrr_at_5": 0.3333333333333333,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 0.5,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 0.5,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 0.5,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_top5": [
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "6. Personal-Loan DTI Exception Bands",
+              "chunk_id": 19,
+              "reranker_score": 0.9835433959960938,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "Appendix B — Personal-Loan DTI Routing",
+              "chunk_id": 57,
+              "reranker_score": 0.9744169116020203,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "Appendix C — Approval Examples",
+              "chunk_id": 55,
+              "reranker_score": 0.930875301361084,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "Appendix D — Illustrative Edge Cases",
+              "chunk_id": 59,
+              "reranker_score": 0.8664363622665405,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "6. Personal-Loan DTI Exception Bands",
+              "chunk_id": 20,
+              "reranker_score": 0.8542183041572571,
+              "is_gold_chunk": false,
+              "is_gold_section": true
+            }
+          ]
+        },
+        "30": {
+          "candidate_count": 30,
+          "coverage": {
+            "gold_chunks_found": 1,
+            "gold_chunks_total": 2,
+            "gold_chunk_coverage": 0.5,
+            "gold_sections_found": 2,
+            "gold_sections_total": 2,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 0.5,
+            "gold_chunk_mrr_at_5": 0.3333333333333333,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 0.5,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 0.5,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 0.5,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_top5": [
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "6. Personal-Loan DTI Exception Bands",
+              "chunk_id": 19,
+              "reranker_score": 0.9835433959960938,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "Appendix B — Personal-Loan DTI Routing",
+              "chunk_id": 57,
+              "reranker_score": 0.9744169116020203,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "Appendix C — Approval Examples",
+              "chunk_id": 55,
+              "reranker_score": 0.930875301361084,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "Appendix D — Illustrative Edge Cases",
+              "chunk_id": 59,
+              "reranker_score": 0.8664363622665405,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "6. Personal-Loan DTI Exception Bands",
+              "chunk_id": 20,
+              "reranker_score": 0.8542183041572571,
+              "is_gold_chunk": false,
+              "is_gold_section": true
+            }
+          ]
+        },
+        "50": {
+          "candidate_count": 50,
+          "coverage": {
+            "gold_chunks_found": 2,
+            "gold_chunks_total": 2,
+            "gold_chunk_coverage": 1.0,
+            "gold_sections_found": 2,
+            "gold_sections_total": 2,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 0.5,
+            "gold_chunk_mrr_at_5": 0.3333333333333333,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 0.5,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.4,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.4,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_top5": [
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "6. Personal-Loan DTI Exception Bands",
+              "chunk_id": 19,
+              "reranker_score": 0.9835433959960938,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "Appendix B — Personal-Loan DTI Routing",
+              "chunk_id": 57,
+              "reranker_score": 0.9744169116020203,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "Appendix C — Approval Examples",
+              "chunk_id": 55,
+              "reranker_score": 0.930875301361084,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "8. Exception Authority",
+              "chunk_id": 25,
+              "reranker_score": 0.9085760116577148,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "Appendix D — Illustrative Edge Cases",
+              "chunk_id": 59,
+              "reranker_score": 0.8664363622665405,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "FP-003",
+      "question": "A personal-loan applicant has a DTI of 47%. What approvals are required before the application can proceed?",
+      "gold_chunk_count": 2,
+      "gold_section_count": 2,
+      "depths": {
+        "20": {
+          "candidate_count": 20,
+          "coverage": {
+            "gold_chunks_found": 2,
+            "gold_chunks_total": 2,
+            "gold_chunk_coverage": 1.0,
+            "gold_sections_found": 2,
+            "gold_sections_total": 2,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 0.5,
+            "gold_chunk_mrr_at_5": 0.25,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.4,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 0.5,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 0.5,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_top5": [
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "6. Personal-Loan DTI Exception Bands",
+              "chunk_id": 19,
+              "reranker_score": 0.8847897052764893,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "Appendix B — Personal-Loan DTI Routing",
+              "chunk_id": 57,
+              "reranker_score": 0.7550371885299683,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "Appendix D — Illustrative Edge Cases",
+              "chunk_id": 59,
+              "reranker_score": 0.6965839266777039,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "Appendix C — Historical Threshold and Transition Record",
+              "chunk_id": 73,
+              "reranker_score": 0.6638168096542358,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "Appendix C — Approval Examples",
+              "chunk_id": 55,
+              "reranker_score": 0.6474964618682861,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            }
+          ]
+        },
+        "30": {
+          "candidate_count": 30,
+          "coverage": {
+            "gold_chunks_found": 2,
+            "gold_chunks_total": 2,
+            "gold_chunk_coverage": 1.0,
+            "gold_sections_found": 2,
+            "gold_sections_total": 2,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 0.5,
+            "gold_chunk_mrr_at_5": 0.25,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.4,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 0.5,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 0.5,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_top5": [
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "6. Personal-Loan DTI Exception Bands",
+              "chunk_id": 19,
+              "reranker_score": 0.8847897052764893,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "Appendix B — Personal-Loan DTI Routing",
+              "chunk_id": 57,
+              "reranker_score": 0.7550371885299683,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "Appendix D — Illustrative Edge Cases",
+              "chunk_id": 59,
+              "reranker_score": 0.6965839266777039,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "Appendix C — Historical Threshold and Transition Record",
+              "chunk_id": 73,
+              "reranker_score": 0.6638168096542358,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "Appendix C — Approval Examples",
+              "chunk_id": 55,
+              "reranker_score": 0.6474964618682861,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            }
+          ]
+        },
+        "50": {
+          "candidate_count": 50,
+          "coverage": {
+            "gold_chunks_found": 2,
+            "gold_chunks_total": 2,
+            "gold_chunk_coverage": 1.0,
+            "gold_sections_found": 2,
+            "gold_sections_total": 2,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 0.5,
+            "gold_chunk_mrr_at_5": 0.25,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.4,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 0.5,
+            "gold_chunk_mrr_at_5": 0.5,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 0.5,
+            "section_mrr_at_5": 0.5
+          },
+          "reranked_top5": [
+            {
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "9. Dual Approval and Independent Concurrence",
+              "chunk_id": 28,
+              "reranker_score": 0.9444352388381958,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "6. Personal-Loan DTI Exception Bands",
+              "chunk_id": 19,
+              "reranker_score": 0.8847897052764893,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "Appendix B — Personal-Loan DTI Routing",
+              "chunk_id": 57,
+              "reranker_score": 0.7550371885299683,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "Appendix D — Illustrative Edge Cases",
+              "chunk_id": 59,
+              "reranker_score": 0.6965839266777039,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "Appendix C — Historical Threshold and Transition Record",
+              "chunk_id": 73,
+              "reranker_score": 0.6638168096542358,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "FP-004",
+      "question": "How should a personal-loan application with a DTI above 48% be treated?",
+      "gold_chunk_count": 3,
+      "gold_section_count": 2,
+      "depths": {
+        "20": {
+          "candidate_count": 20,
+          "coverage": {
+            "gold_chunks_found": 3,
+            "gold_chunks_total": 3,
+            "gold_chunk_coverage": 1.0,
+            "gold_sections_found": 2,
+            "gold_sections_total": 2,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.6,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 0.5,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.4,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.6,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 0.3333333333333333,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.4,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 0.5
+          },
+          "reranked_top5": [
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "Appendix B — Illustrative Credit and LTV Parameters",
+              "chunk_id": 72,
+              "reranker_score": 0.9334146976470947,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "9. DTI, FOIR and Existing Obligations",
+              "chunk_id": 29,
+              "reranker_score": 0.9136441946029663,
+              "is_gold_chunk": false,
+              "is_gold_section": true
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "6. Personal-Loan DTI Exception Bands",
+              "chunk_id": 19,
+              "reranker_score": 0.8818870186805725,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "6. Personal-Loan DTI Exception Bands",
+              "chunk_id": 20,
+              "reranker_score": 0.87350994348526,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "9. DTI, FOIR and Existing Obligations",
+              "chunk_id": 28,
+              "reranker_score": 0.8355540037155151,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            }
+          ]
+        },
+        "30": {
+          "candidate_count": 30,
+          "coverage": {
+            "gold_chunks_found": 3,
+            "gold_chunks_total": 3,
+            "gold_chunk_coverage": 1.0,
+            "gold_sections_found": 2,
+            "gold_sections_total": 2,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.6,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 0.5,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.4,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.6,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 0.3333333333333333,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.4,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 0.5
+          },
+          "reranked_top5": [
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "Appendix B — Illustrative Credit and LTV Parameters",
+              "chunk_id": 72,
+              "reranker_score": 0.9334146976470947,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "9. DTI, FOIR and Existing Obligations",
+              "chunk_id": 29,
+              "reranker_score": 0.9136441946029663,
+              "is_gold_chunk": false,
+              "is_gold_section": true
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "6. Personal-Loan DTI Exception Bands",
+              "chunk_id": 19,
+              "reranker_score": 0.8818870186805725,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "6. Personal-Loan DTI Exception Bands",
+              "chunk_id": 20,
+              "reranker_score": 0.87350994348526,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "9. DTI, FOIR and Existing Obligations",
+              "chunk_id": 28,
+              "reranker_score": 0.8355540037155151,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            }
+          ]
+        },
+        "50": {
+          "candidate_count": 50,
+          "coverage": {
+            "gold_chunks_found": 3,
+            "gold_chunks_total": 3,
+            "gold_chunk_coverage": 1.0,
+            "gold_sections_found": 2,
+            "gold_sections_total": 2,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.6,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 0.5,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.4,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.6,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 0.3333333333333333,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.4,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 0.5
+          },
+          "reranked_top5": [
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "Appendix B — Illustrative Credit and LTV Parameters",
+              "chunk_id": 72,
+              "reranker_score": 0.9334146976470947,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "9. DTI, FOIR and Existing Obligations",
+              "chunk_id": 29,
+              "reranker_score": 0.9136441946029663,
+              "is_gold_chunk": false,
+              "is_gold_section": true
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "6. Personal-Loan DTI Exception Bands",
+              "chunk_id": 19,
+              "reranker_score": 0.8818870186805725,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "6. Personal-Loan DTI Exception Bands",
+              "chunk_id": 20,
+              "reranker_score": 0.87350994348526,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "9. DTI, FOIR and Existing Obligations",
+              "chunk_id": 28,
+              "reranker_score": 0.8355540037155151,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "FP-005",
+      "question": "What are the personal-loan FOIR thresholds, and how should FOIR be considered alongside DTI?",
+      "gold_chunk_count": 4,
+      "gold_section_count": 3,
+      "depths": {
+        "20": {
+          "candidate_count": 20,
+          "coverage": {
+            "gold_chunks_found": 4,
+            "gold_chunks_total": 4,
+            "gold_chunk_coverage": 1.0,
+            "gold_sections_found": 3,
+            "gold_sections_total": 3,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.6,
+            "gold_chunk_recall_at_5": 0.75,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.6,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.6,
+            "gold_chunk_recall_at_5": 0.75,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.6,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_top5": [
+            {
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "10. Affordability Assessment",
+              "chunk_id": 31,
+              "reranker_score": 0.8841562867164612,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "9. DTI, FOIR and Existing Obligations",
+              "chunk_id": 29,
+              "reranker_score": 0.8814333081245422,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "9. DTI, FOIR and Existing Obligations",
+              "chunk_id": 28,
+              "reranker_score": 0.8695446848869324,
+              "is_gold_chunk": false,
+              "is_gold_section": true
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "6. Personal-Loan DTI Exception Bands",
+              "chunk_id": 20,
+              "reranker_score": 0.7636911273002625,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "Appendix B — Illustrative Credit and LTV Parameters",
+              "chunk_id": 72,
+              "reranker_score": 0.7534149289131165,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            }
+          ]
+        },
+        "30": {
+          "candidate_count": 30,
+          "coverage": {
+            "gold_chunks_found": 4,
+            "gold_chunks_total": 4,
+            "gold_chunk_coverage": 1.0,
+            "gold_sections_found": 3,
+            "gold_sections_total": 3,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.6,
+            "gold_chunk_recall_at_5": 0.75,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.6,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.6,
+            "gold_chunk_recall_at_5": 0.75,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.6,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_top5": [
+            {
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "10. Affordability Assessment",
+              "chunk_id": 31,
+              "reranker_score": 0.8841562867164612,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "9. DTI, FOIR and Existing Obligations",
+              "chunk_id": 29,
+              "reranker_score": 0.8814333081245422,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "9. DTI, FOIR and Existing Obligations",
+              "chunk_id": 28,
+              "reranker_score": 0.8695446848869324,
+              "is_gold_chunk": false,
+              "is_gold_section": true
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "4. Credit Risk Appetite",
+              "chunk_id": 13,
+              "reranker_score": 0.8566582202911377,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "6. Personal-Loan DTI Exception Bands",
+              "chunk_id": 20,
+              "reranker_score": 0.7636911273002625,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            }
+          ]
+        },
+        "50": {
+          "candidate_count": 50,
+          "coverage": {
+            "gold_chunks_found": 4,
+            "gold_chunks_total": 4,
+            "gold_chunk_coverage": 1.0,
+            "gold_sections_found": 3,
+            "gold_sections_total": 3,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.6,
+            "gold_chunk_recall_at_5": 0.75,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.6,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.6,
+            "gold_chunk_recall_at_5": 0.75,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.6,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_top5": [
+            {
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "10. Affordability Assessment",
+              "chunk_id": 31,
+              "reranker_score": 0.8841562867164612,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "9. DTI, FOIR and Existing Obligations",
+              "chunk_id": 29,
+              "reranker_score": 0.8814333081245422,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "9. DTI, FOIR and Existing Obligations",
+              "chunk_id": 28,
+              "reranker_score": 0.8695446848869324,
+              "is_gold_chunk": false,
+              "is_gold_section": true
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "4. Credit Risk Appetite",
+              "chunk_id": 13,
+              "reranker_score": 0.8566582202911377,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "6. Personal-Loan DTI Exception Bands",
+              "chunk_id": 20,
+              "reranker_score": 0.7636911273002625,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "FP-006",
+      "question": "Can an applicant use the historical 50% personal-loan DTI threshold? What conditions must be met?",
+      "gold_chunk_count": 2,
+      "gold_section_count": 1,
+      "depths": {
+        "20": {
+          "candidate_count": 20,
+          "coverage": {
+            "gold_chunks_found": 1,
+            "gold_chunks_total": 2,
+            "gold_chunk_coverage": 0.5,
+            "gold_sections_found": 1,
+            "gold_sections_total": 1,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 0.5,
+            "gold_chunk_mrr_at_5": 0.25,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 0.25
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 0.5,
+            "gold_chunk_mrr_at_5": 0.5,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 0.5
+          },
+          "reranked_top5": [
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "20. Governance, Effective Dates and Transitional Provisions",
+              "chunk_id": 61,
+              "reranker_score": 0.9191488027572632,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "Appendix C — Historical Threshold and Transition Record",
+              "chunk_id": 73,
+              "reranker_score": 0.9113605618476868,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "20. Governance, Effective Dates and Transitional Provisions",
+              "chunk_id": 62,
+              "reranker_score": 0.8994200229644775,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "15. Historical and Transitional Treatment",
+              "chunk_id": 46,
+              "reranker_score": 0.888096809387207,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "10. Affordability Assessment",
+              "chunk_id": 31,
+              "reranker_score": 0.8072172403335571,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            }
+          ]
+        },
+        "30": {
+          "candidate_count": 30,
+          "coverage": {
+            "gold_chunks_found": 1,
+            "gold_chunks_total": 2,
+            "gold_chunk_coverage": 0.5,
+            "gold_sections_found": 1,
+            "gold_sections_total": 1,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 0.5,
+            "gold_chunk_mrr_at_5": 0.25,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 0.25
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 0.5,
+            "gold_chunk_mrr_at_5": 0.5,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 0.5
+          },
+          "reranked_top5": [
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "20. Governance, Effective Dates and Transitional Provisions",
+              "chunk_id": 61,
+              "reranker_score": 0.9191488027572632,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "Appendix C — Historical Threshold and Transition Record",
+              "chunk_id": 73,
+              "reranker_score": 0.9113605618476868,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "20. Governance, Effective Dates and Transitional Provisions",
+              "chunk_id": 62,
+              "reranker_score": 0.8994200229644775,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "15. Historical and Transitional Treatment",
+              "chunk_id": 46,
+              "reranker_score": 0.888096809387207,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "10. Affordability Assessment",
+              "chunk_id": 31,
+              "reranker_score": 0.8072172403335571,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            }
+          ]
+        },
+        "50": {
+          "candidate_count": 50,
+          "coverage": {
+            "gold_chunks_found": 2,
+            "gold_chunks_total": 2,
+            "gold_chunk_coverage": 1.0,
+            "gold_sections_found": 1,
+            "gold_sections_total": 1,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 0.5,
+            "gold_chunk_mrr_at_5": 0.25,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 0.25
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 0.5,
+            "gold_chunk_mrr_at_5": 0.5,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 0.5
+          },
+          "reranked_top5": [
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "20. Governance, Effective Dates and Transitional Provisions",
+              "chunk_id": 61,
+              "reranker_score": 0.9191488027572632,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "Appendix C — Historical Threshold and Transition Record",
+              "chunk_id": 73,
+              "reranker_score": 0.9113605618476868,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "20. Governance, Effective Dates and Transitional Provisions",
+              "chunk_id": 62,
+              "reranker_score": 0.8994200229644775,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "15. Historical and Transitional Treatment",
+              "chunk_id": 46,
+              "reranker_score": 0.888096809387207,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "10. Affordability Assessment",
+              "chunk_id": 31,
+              "reranker_score": 0.8072172403335571,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "FP-007",
+      "question": "What personal-loan DTI standard applies from 1 June 2025 onward?",
+      "gold_chunk_count": 1,
+      "gold_section_count": 1,
+      "depths": {
+        "20": {
+          "candidate_count": 20,
+          "coverage": {
+            "gold_chunks_found": 1,
+            "gold_chunks_total": 1,
+            "gold_chunk_coverage": 1.0,
+            "gold_sections_found": 1,
+            "gold_sections_total": 1,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 0.5,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 0.5
+          },
+          "reranked_top5": [
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "20. Governance, Effective Dates and Transitional Provisions",
+              "chunk_id": 62,
+              "reranker_score": 0.9975674152374268,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "Appendix C — Historical Threshold and Transition Record",
+              "chunk_id": 73,
+              "reranker_score": 0.9961215853691101,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "15. Historical and Transitional Treatment",
+              "chunk_id": 47,
+              "reranker_score": 0.9792126417160034,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "24. Governance and Effective-Date Treatment",
+              "chunk_id": 74,
+              "reranker_score": 0.9677093625068665,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "Document Control > Revision History",
+              "chunk_id": 70,
+              "reranker_score": 0.8054758906364441,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            }
+          ]
+        },
+        "30": {
+          "candidate_count": 30,
+          "coverage": {
+            "gold_chunks_found": 1,
+            "gold_chunks_total": 1,
+            "gold_chunk_coverage": 1.0,
+            "gold_sections_found": 1,
+            "gold_sections_total": 1,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 0.5,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 0.5
+          },
+          "reranked_top5": [
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "20. Governance, Effective Dates and Transitional Provisions",
+              "chunk_id": 62,
+              "reranker_score": 0.9975674152374268,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "Appendix C — Historical Threshold and Transition Record",
+              "chunk_id": 73,
+              "reranker_score": 0.9961215853691101,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "15. Historical and Transitional Treatment",
+              "chunk_id": 47,
+              "reranker_score": 0.9792126417160034,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "24. Governance and Effective-Date Treatment",
+              "chunk_id": 74,
+              "reranker_score": 0.9677093625068665,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "Document Control > Revision History",
+              "chunk_id": 70,
+              "reranker_score": 0.8054758906364441,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            }
+          ]
+        },
+        "50": {
+          "candidate_count": 50,
+          "coverage": {
+            "gold_chunks_found": 1,
+            "gold_chunks_total": 1,
+            "gold_chunk_coverage": 1.0,
+            "gold_sections_found": 1,
+            "gold_sections_total": 1,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 0.5,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 0.5
+          },
+          "reranked_top5": [
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "20. Governance, Effective Dates and Transitional Provisions",
+              "chunk_id": 62,
+              "reranker_score": 0.9975674152374268,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "Appendix C — Historical Threshold and Transition Record",
+              "chunk_id": 73,
+              "reranker_score": 0.9961215853691101,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "15. Historical and Transitional Treatment",
+              "chunk_id": 47,
+              "reranker_score": 0.9792126417160034,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "24. Governance and Effective-Date Treatment",
+              "chunk_id": 74,
+              "reranker_score": 0.9677093625068665,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "Document Control > Revision History",
+              "chunk_id": 70,
+              "reranker_score": 0.8054758906364441,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "FP-008",
+      "question": "Does an old system configuration showing a 50% DTI threshold automatically qualify an application for the historical transition?",
+      "gold_chunk_count": 2,
+      "gold_section_count": 1,
+      "depths": {
+        "20": {
+          "candidate_count": 20,
+          "coverage": {
+            "gold_chunks_found": 2,
+            "gold_chunks_total": 2,
+            "gold_chunk_coverage": 1.0,
+            "gold_sections_found": 1,
+            "gold_sections_total": 1,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 0.5,
+            "gold_chunk_mrr_at_5": 0.5,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 0.5
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.4,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 0.25,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 0.25
+          },
+          "reranked_top5": [
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "20. Governance, Effective Dates and Transitional Provisions",
+              "chunk_id": 62,
+              "reranker_score": 0.9703866243362427,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "Appendix D — Illustrative Edge Cases",
+              "chunk_id": 59,
+              "reranker_score": 0.7847944498062134,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "24. Governance and Effective-Date Treatment",
+              "chunk_id": 74,
+              "reranker_score": 0.7213956117630005,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "Appendix C — Historical Threshold and Transition Record",
+              "chunk_id": 73,
+              "reranker_score": 0.5517570376396179,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "Appendix C — Historical Threshold and Transition Record",
+              "chunk_id": 66,
+              "reranker_score": 0.5046257972717285,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            }
+          ]
+        },
+        "30": {
+          "candidate_count": 30,
+          "coverage": {
+            "gold_chunks_found": 2,
+            "gold_chunks_total": 2,
+            "gold_chunk_coverage": 1.0,
+            "gold_sections_found": 1,
+            "gold_sections_total": 1,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 0.5,
+            "gold_chunk_mrr_at_5": 0.5,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 0.5
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.4,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 0.25,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 0.25
+          },
+          "reranked_top5": [
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "20. Governance, Effective Dates and Transitional Provisions",
+              "chunk_id": 62,
+              "reranker_score": 0.9703866243362427,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "Appendix D — Illustrative Edge Cases",
+              "chunk_id": 59,
+              "reranker_score": 0.7847944498062134,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "24. Governance and Effective-Date Treatment",
+              "chunk_id": 74,
+              "reranker_score": 0.7213956117630005,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "Appendix C — Historical Threshold and Transition Record",
+              "chunk_id": 73,
+              "reranker_score": 0.5517570376396179,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "Appendix C — Historical Threshold and Transition Record",
+              "chunk_id": 66,
+              "reranker_score": 0.5046257972717285,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            }
+          ]
+        },
+        "50": {
+          "candidate_count": 50,
+          "coverage": {
+            "gold_chunks_found": 2,
+            "gold_chunks_total": 2,
+            "gold_chunk_coverage": 1.0,
+            "gold_sections_found": 1,
+            "gold_sections_total": 1,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 0.5,
+            "gold_chunk_mrr_at_5": 0.5,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 0.5
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.4,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 0.25,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 0.25
+          },
+          "reranked_top5": [
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "20. Governance, Effective Dates and Transitional Provisions",
+              "chunk_id": 62,
+              "reranker_score": 0.9703866243362427,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "Appendix D — Illustrative Edge Cases",
+              "chunk_id": 59,
+              "reranker_score": 0.7847944498062134,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "24. Governance and Effective-Date Treatment",
+              "chunk_id": 74,
+              "reranker_score": 0.7213956117630005,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "Appendix C — Historical Threshold and Transition Record",
+              "chunk_id": 73,
+              "reranker_score": 0.5517570376396179,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "Appendix C — Historical Threshold and Transition Record",
+              "chunk_id": 66,
+              "reranker_score": 0.5046257972717285,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "FP-009",
+      "question": "What are the standard CA1 and CA2 approval limits for personal loans?",
+      "gold_chunk_count": 2,
+      "gold_section_count": 2,
+      "depths": {
+        "20": {
+          "candidate_count": 20,
+          "coverage": {
+            "gold_chunks_found": 2,
+            "gold_chunks_total": 2,
+            "gold_chunk_coverage": 1.0,
+            "gold_sections_found": 2,
+            "gold_sections_total": 2,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.4,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.4,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.4,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.4,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_top5": [
+            {
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "4. Personal Loan Authority",
+              "chunk_id": 13,
+              "reranker_score": 0.994888961315155,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "13. Credit Approval and Delegated Authority",
+              "chunk_id": 40,
+              "reranker_score": 0.9841980338096619,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "Appendix C — Approval Examples",
+              "chunk_id": 55,
+              "reranker_score": 0.9553256034851074,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "Appendix A — Consolidated Monetary Authority Matrix",
+              "chunk_id": 53,
+              "reranker_score": 0.8712706565856934,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "3. General Retail Monetary Authority",
+              "chunk_id": 10,
+              "reranker_score": 0.6683610081672668,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            }
+          ]
+        },
+        "30": {
+          "candidate_count": 30,
+          "coverage": {
+            "gold_chunks_found": 2,
+            "gold_chunks_total": 2,
+            "gold_chunk_coverage": 1.0,
+            "gold_sections_found": 2,
+            "gold_sections_total": 2,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.4,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.4,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.4,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.4,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_top5": [
+            {
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "4. Personal Loan Authority",
+              "chunk_id": 13,
+              "reranker_score": 0.994888961315155,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "13. Credit Approval and Delegated Authority",
+              "chunk_id": 40,
+              "reranker_score": 0.9841980338096619,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "Appendix C — Approval Examples",
+              "chunk_id": 55,
+              "reranker_score": 0.9553256034851074,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "Appendix A — Consolidated Monetary Authority Matrix",
+              "chunk_id": 53,
+              "reranker_score": 0.8712706565856934,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "3. General Retail Monetary Authority",
+              "chunk_id": 10,
+              "reranker_score": 0.6683610081672668,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            }
+          ]
+        },
+        "50": {
+          "candidate_count": 50,
+          "coverage": {
+            "gold_chunks_found": 2,
+            "gold_chunks_total": 2,
+            "gold_chunk_coverage": 1.0,
+            "gold_sections_found": 2,
+            "gold_sections_total": 2,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.4,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.4,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.4,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.4,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_top5": [
+            {
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "4. Personal Loan Authority",
+              "chunk_id": 13,
+              "reranker_score": 0.994888961315155,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "13. Credit Approval and Delegated Authority",
+              "chunk_id": 40,
+              "reranker_score": 0.9841980338096619,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "Appendix C — Approval Examples",
+              "chunk_id": 55,
+              "reranker_score": 0.9553256034851074,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "Appendix A — Consolidated Monetary Authority Matrix",
+              "chunk_id": 53,
+              "reranker_score": 0.8712706565856934,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "3. General Retail Monetary Authority",
+              "chunk_id": 10,
+              "reranker_score": 0.6683610081672668,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "FP-010",
+      "question": "Is sufficient monetary approval authority alone enough to approve a credit exception?",
+      "gold_chunk_count": 4,
+      "gold_section_count": 2,
+      "depths": {
+        "20": {
+          "candidate_count": 20,
+          "coverage": {
+            "gold_chunks_found": 4,
+            "gold_chunks_total": 4,
+            "gold_chunk_coverage": 1.0,
+            "gold_sections_found": 2,
+            "gold_sections_total": 2,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.6,
+            "gold_chunk_recall_at_5": 0.75,
+            "gold_chunk_mrr_at_5": 0.5,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.4,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 0.5
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.6,
+            "gold_chunk_recall_at_5": 0.75,
+            "gold_chunk_mrr_at_5": 0.5,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.4,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 0.5
+          },
+          "reranked_top5": [
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "13. Credit Approval and Delegated Authority",
+              "chunk_id": 41,
+              "reranker_score": 0.9602101445198059,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "8. Exception Authority",
+              "chunk_id": 25,
+              "reranker_score": 0.8805240392684937,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "8. Approval Routing and Delegated Authority",
+              "chunk_id": 26,
+              "reranker_score": 0.8516432046890259,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "8. Approval Routing and Delegated Authority",
+              "chunk_id": 25,
+              "reranker_score": 0.7937267422676086,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "1. Purpose and Operating Principle",
+              "chunk_id": 5,
+              "reranker_score": 0.7220256924629211,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            }
+          ]
+        },
+        "30": {
+          "candidate_count": 30,
+          "coverage": {
+            "gold_chunks_found": 4,
+            "gold_chunks_total": 4,
+            "gold_chunk_coverage": 1.0,
+            "gold_sections_found": 2,
+            "gold_sections_total": 2,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.6,
+            "gold_chunk_recall_at_5": 0.75,
+            "gold_chunk_mrr_at_5": 0.5,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.4,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 0.5
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.6,
+            "gold_chunk_recall_at_5": 0.75,
+            "gold_chunk_mrr_at_5": 0.5,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.4,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 0.5
+          },
+          "reranked_top5": [
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "13. Credit Approval and Delegated Authority",
+              "chunk_id": 41,
+              "reranker_score": 0.9602101445198059,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "8. Exception Authority",
+              "chunk_id": 25,
+              "reranker_score": 0.8805240392684937,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "8. Approval Routing and Delegated Authority",
+              "chunk_id": 26,
+              "reranker_score": 0.8516432046890259,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "8. Approval Routing and Delegated Authority",
+              "chunk_id": 25,
+              "reranker_score": 0.7937267422676086,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "1. Purpose and Operating Principle",
+              "chunk_id": 5,
+              "reranker_score": 0.7220256924629211,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            }
+          ]
+        },
+        "50": {
+          "candidate_count": 50,
+          "coverage": {
+            "gold_chunks_found": 4,
+            "gold_chunks_total": 4,
+            "gold_chunk_coverage": 1.0,
+            "gold_sections_found": 2,
+            "gold_sections_total": 2,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.6,
+            "gold_chunk_recall_at_5": 0.75,
+            "gold_chunk_mrr_at_5": 0.5,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.4,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 0.5
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.6,
+            "gold_chunk_recall_at_5": 0.75,
+            "gold_chunk_mrr_at_5": 0.5,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.4,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 0.5
+          },
+          "reranked_top5": [
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "13. Credit Approval and Delegated Authority",
+              "chunk_id": 41,
+              "reranker_score": 0.9602101445198059,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "8. Exception Authority",
+              "chunk_id": 25,
+              "reranker_score": 0.8805240392684937,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "8. Approval Routing and Delegated Authority",
+              "chunk_id": 26,
+              "reranker_score": 0.8516432046890259,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "8. Approval Routing and Delegated Authority",
+              "chunk_id": 25,
+              "reranker_score": 0.7937267422676086,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "1. Purpose and Operating Principle",
+              "chunk_id": 5,
+              "reranker_score": 0.7220256924629211,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "FP-011",
+      "question": "Can a CA2 approve a standard personal loan above ₹20 lakh if the system permits the transaction?",
+      "gold_chunk_count": 2,
+      "gold_section_count": 2,
+      "depths": {
+        "20": {
+          "candidate_count": 20,
+          "coverage": {
+            "gold_chunks_found": 2,
+            "gold_chunks_total": 2,
+            "gold_chunk_coverage": 1.0,
+            "gold_sections_found": 2,
+            "gold_sections_total": 2,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.4,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.4,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.4,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.4,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_top5": [
+            {
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "4. Personal Loan Authority",
+              "chunk_id": 13,
+              "reranker_score": 0.9969274401664734,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "13. Credit Approval and Delegated Authority",
+              "chunk_id": 40,
+              "reranker_score": 0.9968242645263672,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "Appendix C — Approval Examples",
+              "chunk_id": 55,
+              "reranker_score": 0.9677143692970276,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "Appendix A — Consolidated Monetary Authority Matrix",
+              "chunk_id": 53,
+              "reranker_score": 0.9327045679092407,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "3. General Retail Monetary Authority",
+              "chunk_id": 10,
+              "reranker_score": 0.8482242822647095,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            }
+          ]
+        },
+        "30": {
+          "candidate_count": 30,
+          "coverage": {
+            "gold_chunks_found": 2,
+            "gold_chunks_total": 2,
+            "gold_chunk_coverage": 1.0,
+            "gold_sections_found": 2,
+            "gold_sections_total": 2,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.4,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.4,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.4,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.4,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_top5": [
+            {
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "4. Personal Loan Authority",
+              "chunk_id": 13,
+              "reranker_score": 0.9969274401664734,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "13. Credit Approval and Delegated Authority",
+              "chunk_id": 40,
+              "reranker_score": 0.9968242645263672,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "Appendix C — Approval Examples",
+              "chunk_id": 55,
+              "reranker_score": 0.9677143692970276,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "Appendix A — Consolidated Monetary Authority Matrix",
+              "chunk_id": 53,
+              "reranker_score": 0.9327045679092407,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "3. General Retail Monetary Authority",
+              "chunk_id": 10,
+              "reranker_score": 0.8482242822647095,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            }
+          ]
+        },
+        "50": {
+          "candidate_count": 50,
+          "coverage": {
+            "gold_chunks_found": 2,
+            "gold_chunks_total": 2,
+            "gold_chunk_coverage": 1.0,
+            "gold_sections_found": 2,
+            "gold_sections_total": 2,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.4,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.4,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.4,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.4,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_top5": [
+            {
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "4. Personal Loan Authority",
+              "chunk_id": 13,
+              "reranker_score": 0.9969274401664734,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "13. Credit Approval and Delegated Authority",
+              "chunk_id": 40,
+              "reranker_score": 0.9968242645263672,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "Appendix C — Approval Examples",
+              "chunk_id": 55,
+              "reranker_score": 0.9677143692970276,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "Appendix A — Consolidated Monetary Authority Matrix",
+              "chunk_id": 53,
+              "reranker_score": 0.9327045679092407,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "3. General Retail Monetary Authority",
+              "chunk_id": 10,
+              "reranker_score": 0.8482242822647095,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "FP-012",
+      "question": "How should a personal-loan top-up be assessed for delegated authority?",
+      "gold_chunk_count": 1,
+      "gold_section_count": 1,
+      "depths": {
+        "20": {
+          "candidate_count": 20,
+          "coverage": {
+            "gold_chunks_found": 1,
+            "gold_chunks_total": 1,
+            "gold_chunk_coverage": 1.0,
+            "gold_sections_found": 1,
+            "gold_sections_total": 1,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_top5": [
+            {
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "4. Personal Loan Authority",
+              "chunk_id": 14,
+              "reranker_score": 0.9455896019935608,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "13. Credit Approval and Delegated Authority",
+              "chunk_id": 40,
+              "reranker_score": 0.3212950527667999,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "4. Personal Loan Authority",
+              "chunk_id": 13,
+              "reranker_score": 0.08975408226251602,
+              "is_gold_chunk": false,
+              "is_gold_section": true
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "Appendix D — Credit Edge-Case Treatment",
+              "chunk_id": 74,
+              "reranker_score": 0.047020889818668365,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "Appendix C — Approval Examples",
+              "chunk_id": 55,
+              "reranker_score": 0.03646533936262131,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            }
+          ]
+        },
+        "30": {
+          "candidate_count": 30,
+          "coverage": {
+            "gold_chunks_found": 1,
+            "gold_chunks_total": 1,
+            "gold_chunk_coverage": 1.0,
+            "gold_sections_found": 1,
+            "gold_sections_total": 1,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_top5": [
+            {
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "4. Personal Loan Authority",
+              "chunk_id": 14,
+              "reranker_score": 0.9455896019935608,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "13. Credit Approval and Delegated Authority",
+              "chunk_id": 40,
+              "reranker_score": 0.3212950527667999,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "4. Personal Loan Authority",
+              "chunk_id": 13,
+              "reranker_score": 0.08975408226251602,
+              "is_gold_chunk": false,
+              "is_gold_section": true
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "Appendix D — Credit Edge-Case Treatment",
+              "chunk_id": 74,
+              "reranker_score": 0.047020889818668365,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "Appendix C — Approval Examples",
+              "chunk_id": 55,
+              "reranker_score": 0.03646533936262131,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            }
+          ]
+        },
+        "50": {
+          "candidate_count": 50,
+          "coverage": {
+            "gold_chunks_found": 1,
+            "gold_chunks_total": 1,
+            "gold_chunk_coverage": 1.0,
+            "gold_sections_found": 1,
+            "gold_sections_total": 1,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_top5": [
+            {
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "4. Personal Loan Authority",
+              "chunk_id": 14,
+              "reranker_score": 0.9455896019935608,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "13. Credit Approval and Delegated Authority",
+              "chunk_id": 40,
+              "reranker_score": 0.3212950527667999,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "4. Personal Loan Authority",
+              "chunk_id": 13,
+              "reranker_score": 0.08975408226251602,
+              "is_gold_chunk": false,
+              "is_gold_section": true
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "Appendix D — Credit Edge-Case Treatment",
+              "chunk_id": 74,
+              "reranker_score": 0.047020889818668365,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "Appendix C — Approval Examples",
+              "chunk_id": 55,
+              "reranker_score": 0.03646533936262131,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "FP-013",
+      "question": "If an exception is approved after a non-standard credit action has already been executed, does it become a valid exception?",
+      "gold_chunk_count": 2,
+      "gold_section_count": 2,
+      "depths": {
+        "20": {
+          "candidate_count": 20,
+          "coverage": {
+            "gold_chunks_found": 2,
+            "gold_chunks_total": 2,
+            "gold_chunk_coverage": 1.0,
+            "gold_sections_found": 2,
+            "gold_sections_total": 2,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.4,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.4,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.4,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.4,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_top5": [
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "13. Breach versus Exception",
+              "chunk_id": 40,
+              "reranker_score": 0.9663875102996826,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "1. Purpose and Operating Principle",
+              "chunk_id": 4,
+              "reranker_score": 0.8191869854927063,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "14. Credit Exceptions, Overrides and Manual Underwriting",
+              "chunk_id": 43,
+              "reranker_score": 0.5341313481330872,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "10. Repeated and Pattern Exceptions",
+              "chunk_id": 31,
+              "reranker_score": 0.2373330295085907,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "9. Time-Bound Conditions and Expiry",
+              "chunk_id": 28,
+              "reranker_score": 0.22661611437797546,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            }
+          ]
+        },
+        "30": {
+          "candidate_count": 30,
+          "coverage": {
+            "gold_chunks_found": 2,
+            "gold_chunks_total": 2,
+            "gold_chunk_coverage": 1.0,
+            "gold_sections_found": 2,
+            "gold_sections_total": 2,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.4,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.4,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.4,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.4,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_top5": [
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "13. Breach versus Exception",
+              "chunk_id": 40,
+              "reranker_score": 0.9663875102996826,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "1. Purpose and Operating Principle",
+              "chunk_id": 4,
+              "reranker_score": 0.8191869854927063,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "14. Credit Exceptions, Overrides and Manual Underwriting",
+              "chunk_id": 43,
+              "reranker_score": 0.5341313481330872,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "10. Repeated and Pattern Exceptions",
+              "chunk_id": 31,
+              "reranker_score": 0.2373330295085907,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "9. Time-Bound Conditions and Expiry",
+              "chunk_id": 28,
+              "reranker_score": 0.22661611437797546,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            }
+          ]
+        },
+        "50": {
+          "candidate_count": 50,
+          "coverage": {
+            "gold_chunks_found": 2,
+            "gold_chunks_total": 2,
+            "gold_chunk_coverage": 1.0,
+            "gold_sections_found": 2,
+            "gold_sections_total": 2,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.4,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.4,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.4,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.4,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_top5": [
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "13. Breach versus Exception",
+              "chunk_id": 40,
+              "reranker_score": 0.9663875102996826,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "1. Purpose and Operating Principle",
+              "chunk_id": 4,
+              "reranker_score": 0.8191869854927063,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "14. Credit Exceptions, Overrides and Manual Underwriting",
+              "chunk_id": 43,
+              "reranker_score": 0.5341313481330872,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "19. Policy Breaches, Audit and Record Retention",
+              "chunk_id": 58,
+              "reranker_score": 0.31596142053604126,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "10. Repeated and Pattern Exceptions",
+              "chunk_id": 31,
+              "reranker_score": 0.2373330295085907,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "FP-014",
+      "question": "What happens when an expired credit exception is used after its validity period?",
+      "gold_chunk_count": 1,
+      "gold_section_count": 1,
+      "depths": {
+        "20": {
+          "candidate_count": 20,
+          "coverage": {
+            "gold_chunks_found": 1,
+            "gold_chunks_total": 1,
+            "gold_chunk_coverage": 1.0,
+            "gold_sections_found": 1,
+            "gold_sections_total": 1,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 0.25,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 0.25
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_top5": [
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "13. Breach versus Exception",
+              "chunk_id": 40,
+              "reranker_score": 0.9202878475189209,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "9. Time-Bound Conditions and Expiry",
+              "chunk_id": 28,
+              "reranker_score": 0.20353145897388458,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "12. Exception Register and Management Reporting",
+              "chunk_id": 37,
+              "reranker_score": 0.10033957660198212,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "14. Credit Exceptions, Overrides and Manual Underwriting",
+              "chunk_id": 43,
+              "reranker_score": 0.026895761489868164,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "15. Approval and Conditions",
+              "chunk_id": 46,
+              "reranker_score": 0.02282569371163845,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            }
+          ]
+        },
+        "30": {
+          "candidate_count": 30,
+          "coverage": {
+            "gold_chunks_found": 1,
+            "gold_chunks_total": 1,
+            "gold_chunk_coverage": 1.0,
+            "gold_sections_found": 1,
+            "gold_sections_total": 1,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 0.25,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 0.25
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_top5": [
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "13. Breach versus Exception",
+              "chunk_id": 40,
+              "reranker_score": 0.9202878475189209,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "9. Time-Bound Conditions and Expiry",
+              "chunk_id": 28,
+              "reranker_score": 0.20353145897388458,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "12. Exception Register and Management Reporting",
+              "chunk_id": 37,
+              "reranker_score": 0.10033957660198212,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "14. Credit Exceptions, Overrides and Manual Underwriting",
+              "chunk_id": 43,
+              "reranker_score": 0.026895761489868164,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "15. Approval and Conditions",
+              "chunk_id": 46,
+              "reranker_score": 0.02282569371163845,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            }
+          ]
+        },
+        "50": {
+          "candidate_count": 50,
+          "coverage": {
+            "gold_chunks_found": 1,
+            "gold_chunks_total": 1,
+            "gold_chunk_coverage": 1.0,
+            "gold_sections_found": 1,
+            "gold_sections_total": 1,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 0.25,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 0.25
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_top5": [
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "13. Breach versus Exception",
+              "chunk_id": 40,
+              "reranker_score": 0.9202878475189209,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "9. Time-Bound Conditions and Expiry",
+              "chunk_id": 28,
+              "reranker_score": 0.20353145897388458,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "12. Exception Register and Management Reporting",
+              "chunk_id": 37,
+              "reranker_score": 0.10033957660198212,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "14. Credit Exceptions, Overrides and Manual Underwriting",
+              "chunk_id": 43,
+              "reranker_score": 0.026895761489868164,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "15. Approval and Conditions",
+              "chunk_id": 46,
+              "reranker_score": 0.02282569371163845,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "FP-015",
+      "question": "Can a known financial obligation be excluded from the DTI calculation to make an applicant qualify for an exception band?",
+      "gold_chunk_count": 2,
+      "gold_section_count": 2,
+      "depths": {
+        "20": {
+          "candidate_count": 20,
+          "coverage": {
+            "gold_chunks_found": 2,
+            "gold_chunks_total": 2,
+            "gold_chunk_coverage": 1.0,
+            "gold_sections_found": 2,
+            "gold_sections_total": 2,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.4,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.4,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 0.5,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.4,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_top5": [
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "6. Personal-Loan DTI Exception Bands",
+              "chunk_id": 20,
+              "reranker_score": 0.98233562707901,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "9. DTI, FOIR and Existing Obligations",
+              "chunk_id": 28,
+              "reranker_score": 0.7550287246704102,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "10. Affordability Assessment",
+              "chunk_id": 31,
+              "reranker_score": 0.28899574279785156,
+              "is_gold_chunk": false,
+              "is_gold_section": true
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "6. Personal-Loan DTI Exception Bands",
+              "chunk_id": 19,
+              "reranker_score": 0.18109530210494995,
+              "is_gold_chunk": false,
+              "is_gold_section": true
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "3. Exception Categories and Severity",
+              "chunk_id": 11,
+              "reranker_score": 0.17147885262966156,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            }
+          ]
+        },
+        "30": {
+          "candidate_count": 30,
+          "coverage": {
+            "gold_chunks_found": 2,
+            "gold_chunks_total": 2,
+            "gold_chunk_coverage": 1.0,
+            "gold_sections_found": 2,
+            "gold_sections_total": 2,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.4,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.4,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 0.5,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.4,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_top5": [
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "6. Personal-Loan DTI Exception Bands",
+              "chunk_id": 20,
+              "reranker_score": 0.98233562707901,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "9. DTI, FOIR and Existing Obligations",
+              "chunk_id": 28,
+              "reranker_score": 0.7550287246704102,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "10. Affordability Assessment",
+              "chunk_id": 31,
+              "reranker_score": 0.28899574279785156,
+              "is_gold_chunk": false,
+              "is_gold_section": true
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "6. Personal-Loan DTI Exception Bands",
+              "chunk_id": 19,
+              "reranker_score": 0.18109530210494995,
+              "is_gold_chunk": false,
+              "is_gold_section": true
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "3. Exception Categories and Severity",
+              "chunk_id": 11,
+              "reranker_score": 0.17147885262966156,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            }
+          ]
+        },
+        "50": {
+          "candidate_count": 50,
+          "coverage": {
+            "gold_chunks_found": 2,
+            "gold_chunks_total": 2,
+            "gold_chunk_coverage": 1.0,
+            "gold_sections_found": 2,
+            "gold_sections_total": 2,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.4,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.4,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 0.5,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.4,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_top5": [
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "6. Personal-Loan DTI Exception Bands",
+              "chunk_id": 20,
+              "reranker_score": 0.98233562707901,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "9. DTI, FOIR and Existing Obligations",
+              "chunk_id": 28,
+              "reranker_score": 0.7550287246704102,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "10. Affordability Assessment",
+              "chunk_id": 31,
+              "reranker_score": 0.28899574279785156,
+              "is_gold_chunk": false,
+              "is_gold_section": true
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "3. Definitions and Credit-Risk Taxonomy",
+              "chunk_id": 10,
+              "reranker_score": 0.25965064764022827,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "6. Personal-Loan DTI Exception Bands",
+              "chunk_id": 19,
+              "reranker_score": 0.18109530210494995,
+              "is_gold_chunk": false,
+              "is_gold_section": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "FP-016",
+      "question": "If DTI and FOIR produce different affordability conclusions, which outcome should ordinarily govern?",
+      "gold_chunk_count": 3,
+      "gold_section_count": 2,
+      "depths": {
+        "20": {
+          "candidate_count": 20,
+          "coverage": {
+            "gold_chunks_found": 3,
+            "gold_chunks_total": 3,
+            "gold_chunk_coverage": 1.0,
+            "gold_sections_found": 2,
+            "gold_sections_total": 2,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.6,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.4,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.6,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.4,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_top5": [
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "9. DTI, FOIR and Existing Obligations",
+              "chunk_id": 29,
+              "reranker_score": 0.9926930665969849,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "6. Personal-Loan DTI Exception Bands",
+              "chunk_id": 20,
+              "reranker_score": 0.4664658308029175,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "10. Affordability Assessment",
+              "chunk_id": 32,
+              "reranker_score": 0.1535365730524063,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "Appendix D — Credit Edge-Case Treatment",
+              "chunk_id": 74,
+              "reranker_score": 0.1382862627506256,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "10. Affordability Assessment",
+              "chunk_id": 31,
+              "reranker_score": 0.0944981798529625,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            }
+          ]
+        },
+        "30": {
+          "candidate_count": 30,
+          "coverage": {
+            "gold_chunks_found": 3,
+            "gold_chunks_total": 3,
+            "gold_chunk_coverage": 1.0,
+            "gold_sections_found": 2,
+            "gold_sections_total": 2,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.6,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.4,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.4,
+            "gold_chunk_recall_at_5": 0.6666666666666666,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.4,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_top5": [
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "9. DTI, FOIR and Existing Obligations",
+              "chunk_id": 29,
+              "reranker_score": 0.9926930665969849,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "6. Personal-Loan DTI Exception Bands",
+              "chunk_id": 20,
+              "reranker_score": 0.4664658308029175,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "10. Affordability Assessment",
+              "chunk_id": 32,
+              "reranker_score": 0.1535365730524063,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "Appendix D — Credit Edge-Case Treatment",
+              "chunk_id": 74,
+              "reranker_score": 0.1382862627506256,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "4. Credit Risk Appetite",
+              "chunk_id": 13,
+              "reranker_score": 0.12343890964984894,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            }
+          ]
+        },
+        "50": {
+          "candidate_count": 50,
+          "coverage": {
+            "gold_chunks_found": 3,
+            "gold_chunks_total": 3,
+            "gold_chunk_coverage": 1.0,
+            "gold_sections_found": 2,
+            "gold_sections_total": 2,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.6,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.4,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.4,
+            "gold_chunk_recall_at_5": 0.6666666666666666,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.4,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_top5": [
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "9. DTI, FOIR and Existing Obligations",
+              "chunk_id": 29,
+              "reranker_score": 0.9926930665969849,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "6. Personal-Loan DTI Exception Bands",
+              "chunk_id": 20,
+              "reranker_score": 0.4664658308029175,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "6. Personal-Loan DTI Exception Bands",
+              "chunk_id": 19,
+              "reranker_score": 0.25174301862716675,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "10. Affordability Assessment",
+              "chunk_id": 32,
+              "reranker_score": 0.1535365730524063,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "Appendix D — Credit Edge-Case Treatment",
+              "chunk_id": 74,
+              "reranker_score": 0.1382862627506256,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "FP-017",
+      "question": "What factors should an underwriter consider during manual underwriting?",
+      "gold_chunk_count": 2,
+      "gold_section_count": 1,
+      "depths": {
+        "20": {
+          "candidate_count": 20,
+          "coverage": {
+            "gold_chunks_found": 2,
+            "gold_chunks_total": 2,
+            "gold_chunk_coverage": 1.0,
+            "gold_sections_found": 1,
+            "gold_sections_total": 1,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.4,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.4,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_top5": [
+            {
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "14. Manual Underwriting",
+              "chunk_id": 43,
+              "reranker_score": 0.9801828861236572,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "14. Manual Underwriting",
+              "chunk_id": 44,
+              "reranker_score": 0.9350546598434448,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "14. Credit Exceptions, Overrides and Manual Underwriting",
+              "chunk_id": 44,
+              "reranker_score": 0.7953497767448425,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "7. Income and Employment Verification",
+              "chunk_id": 23,
+              "reranker_score": 0.34719374775886536,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "14. Credit Exceptions, Overrides and Manual Underwriting",
+              "chunk_id": 43,
+              "reranker_score": 0.1782359480857849,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            }
+          ]
+        },
+        "30": {
+          "candidate_count": 30,
+          "coverage": {
+            "gold_chunks_found": 2,
+            "gold_chunks_total": 2,
+            "gold_chunk_coverage": 1.0,
+            "gold_sections_found": 1,
+            "gold_sections_total": 1,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.4,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.4,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_top5": [
+            {
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "14. Manual Underwriting",
+              "chunk_id": 43,
+              "reranker_score": 0.9801828861236572,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "14. Manual Underwriting",
+              "chunk_id": 44,
+              "reranker_score": 0.9350546598434448,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "14. Credit Exceptions, Overrides and Manual Underwriting",
+              "chunk_id": 44,
+              "reranker_score": 0.7953497767448425,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "7. Income and Employment Verification",
+              "chunk_id": 23,
+              "reranker_score": 0.34719374775886536,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "14. Credit Exceptions, Overrides and Manual Underwriting",
+              "chunk_id": 43,
+              "reranker_score": 0.1782359480857849,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            }
+          ]
+        },
+        "50": {
+          "candidate_count": 50,
+          "coverage": {
+            "gold_chunks_found": 2,
+            "gold_chunks_total": 2,
+            "gold_chunk_coverage": 1.0,
+            "gold_sections_found": 1,
+            "gold_sections_total": 1,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.4,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.4,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_top5": [
+            {
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "14. Manual Underwriting",
+              "chunk_id": 43,
+              "reranker_score": 0.9801828861236572,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "14. Manual Underwriting",
+              "chunk_id": 44,
+              "reranker_score": 0.9350546598434448,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "14. Credit Exceptions, Overrides and Manual Underwriting",
+              "chunk_id": 44,
+              "reranker_score": 0.7953497767448425,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "7. Income and Employment Verification",
+              "chunk_id": 23,
+              "reranker_score": 0.34719374775886536,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "14. Credit Exceptions, Overrides and Manual Underwriting",
+              "chunk_id": 43,
+              "reranker_score": 0.1782359480857849,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "FP-018",
+      "question": "How long is a personal-loan approval valid under the origination policy?",
+      "gold_chunk_count": 2,
+      "gold_section_count": 1,
+      "depths": {
+        "20": {
+          "candidate_count": 20,
+          "coverage": {
+            "gold_chunks_found": 2,
+            "gold_chunks_total": 2,
+            "gold_chunk_coverage": 1.0,
+            "gold_sections_found": 1,
+            "gold_sections_total": 1,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.4,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.4,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_top5": [
+            {
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "15. Approval and Conditions",
+              "chunk_id": 46,
+              "reranker_score": 0.9610719680786133,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "15. Approval and Conditions",
+              "chunk_id": 47,
+              "reranker_score": 0.9096587300300598,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "Appendix C — Historical Threshold and Transition Record",
+              "chunk_id": 73,
+              "reranker_score": 0.0894870012998581,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "15. Historical and Transitional Treatment",
+              "chunk_id": 47,
+              "reranker_score": 0.05942128971219063,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "20. Governance, Effective Dates and Transitional Provisions",
+              "chunk_id": 62,
+              "reranker_score": 0.04174485430121422,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            }
+          ]
+        },
+        "30": {
+          "candidate_count": 30,
+          "coverage": {
+            "gold_chunks_found": 2,
+            "gold_chunks_total": 2,
+            "gold_chunk_coverage": 1.0,
+            "gold_sections_found": 1,
+            "gold_sections_total": 1,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.4,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.4,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_top5": [
+            {
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "15. Approval and Conditions",
+              "chunk_id": 46,
+              "reranker_score": 0.9610719680786133,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "15. Approval and Conditions",
+              "chunk_id": 47,
+              "reranker_score": 0.9096587300300598,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "Appendix C — Historical Threshold and Transition Record",
+              "chunk_id": 73,
+              "reranker_score": 0.0894870012998581,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "15. Historical and Transitional Treatment",
+              "chunk_id": 47,
+              "reranker_score": 0.05942128971219063,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "20. Governance, Effective Dates and Transitional Provisions",
+              "chunk_id": 62,
+              "reranker_score": 0.04174485430121422,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            }
+          ]
+        },
+        "50": {
+          "candidate_count": 50,
+          "coverage": {
+            "gold_chunks_found": 2,
+            "gold_chunks_total": 2,
+            "gold_chunk_coverage": 1.0,
+            "gold_sections_found": 1,
+            "gold_sections_total": 1,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.4,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.4,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_top5": [
+            {
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "15. Approval and Conditions",
+              "chunk_id": 46,
+              "reranker_score": 0.9610719680786133,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "15. Approval and Conditions",
+              "chunk_id": 47,
+              "reranker_score": 0.9096587300300598,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "Document Control",
+              "chunk_id": 80,
+              "reranker_score": 0.10313931107521057,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "Appendix C — Historical Threshold and Transition Record",
+              "chunk_id": 73,
+              "reranker_score": 0.0894870012998581,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "15. Historical and Transitional Treatment",
+              "chunk_id": 47,
+              "reranker_score": 0.05942128971219063,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "FP-019",
+      "question": "What reassessment is required if a personal-loan applicant requests a higher loan amount or longer tenor after the original assessment?",
+      "gold_chunk_count": 2,
+      "gold_section_count": 1,
+      "depths": {
+        "20": {
+          "candidate_count": 20,
+          "coverage": {
+            "gold_chunks_found": 1,
+            "gold_chunks_total": 2,
+            "gold_chunk_coverage": 0.5,
+            "gold_sections_found": 1,
+            "gold_sections_total": 1,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 0.5,
+            "gold_chunk_mrr_at_5": 0.2,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 0.2
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 0.5,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_top5": [
+            {
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "17. Amended Applications and Exceptions",
+              "chunk_id": 52,
+              "reranker_score": 0.8002420663833618,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "11. Post-Approval Changes",
+              "chunk_id": 34,
+              "reranker_score": 0.6315339803695679,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "4. Personal Loan Authority",
+              "chunk_id": 14,
+              "reranker_score": 0.5118704438209534,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "Appendix D — Credit Edge-Case Treatment",
+              "chunk_id": 74,
+              "reranker_score": 0.09519241750240326,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "13. Credit Approval and Delegated Authority",
+              "chunk_id": 40,
+              "reranker_score": 0.04283159598708153,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            }
+          ]
+        },
+        "30": {
+          "candidate_count": 30,
+          "coverage": {
+            "gold_chunks_found": 1,
+            "gold_chunks_total": 2,
+            "gold_chunk_coverage": 0.5,
+            "gold_sections_found": 1,
+            "gold_sections_total": 1,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 0.5,
+            "gold_chunk_mrr_at_5": 0.2,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 0.2
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 0.5,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_top5": [
+            {
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "17. Amended Applications and Exceptions",
+              "chunk_id": 52,
+              "reranker_score": 0.8002420663833618,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "11. Post-Approval Changes",
+              "chunk_id": 34,
+              "reranker_score": 0.6315339803695679,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "4. Personal Loan Authority",
+              "chunk_id": 14,
+              "reranker_score": 0.5118704438209534,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "Appendix D — Credit Edge-Case Treatment",
+              "chunk_id": 74,
+              "reranker_score": 0.09519241750240326,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "13. Credit Approval and Delegated Authority",
+              "chunk_id": 40,
+              "reranker_score": 0.04283159598708153,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            }
+          ]
+        },
+        "50": {
+          "candidate_count": 50,
+          "coverage": {
+            "gold_chunks_found": 2,
+            "gold_chunks_total": 2,
+            "gold_chunk_coverage": 1.0,
+            "gold_sections_found": 1,
+            "gold_sections_total": 1,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 0.5,
+            "gold_chunk_mrr_at_5": 0.2,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 0.2
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 0.5,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_top5": [
+            {
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "17. Amended Applications and Exceptions",
+              "chunk_id": 52,
+              "reranker_score": 0.8002420663833618,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "11. Post-Approval Changes",
+              "chunk_id": 34,
+              "reranker_score": 0.6315339803695679,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "4. Personal Loan Authority",
+              "chunk_id": 14,
+              "reranker_score": 0.5118704438209534,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "Appendix D — Credit Edge-Case Treatment",
+              "chunk_id": 74,
+              "reranker_score": 0.09519241750240326,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "9. Time-Bound Conditions and Expiry",
+              "chunk_id": 28,
+              "reranker_score": 0.049655504524707794,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "FP-020",
+      "question": "What information must be recorded when an officer overrides a system-generated credit outcome?",
+      "gold_chunk_count": 1,
+      "gold_section_count": 1,
+      "depths": {
+        "20": {
+          "candidate_count": 20,
+          "coverage": {
+            "gold_chunks_found": 1,
+            "gold_chunks_total": 1,
+            "gold_chunk_coverage": 1.0,
+            "gold_sections_found": 1,
+            "gold_sections_total": 1,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 0.3333333333333333,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 0.5
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_top5": [
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "14. Credit Exceptions, Overrides and Manual Underwriting",
+              "chunk_id": 44,
+              "reranker_score": 0.777174174785614,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "14. Credit Exceptions, Overrides and Manual Underwriting",
+              "chunk_id": 43,
+              "reranker_score": 0.5951098799705505,
+              "is_gold_chunk": false,
+              "is_gold_section": true
+            },
+            {
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "7. Risk-Grade Restrictions > Records and control evidence",
+              "chunk_id": 24,
+              "reranker_score": 0.1310531049966812,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "14. Credit Exceptions, Overrides and Manual Underwriting > Records and control evidence",
+              "chunk_id": 45,
+              "reranker_score": 0.07929746806621552,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "15. Credit Scoring and Model Risk > Records and control evidence",
+              "chunk_id": 48,
+              "reranker_score": 0.061996664851903915,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            }
+          ]
+        },
+        "30": {
+          "candidate_count": 30,
+          "coverage": {
+            "gold_chunks_found": 1,
+            "gold_chunks_total": 1,
+            "gold_chunk_coverage": 1.0,
+            "gold_sections_found": 1,
+            "gold_sections_total": 1,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 0.3333333333333333,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 0.5
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_top5": [
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "14. Credit Exceptions, Overrides and Manual Underwriting",
+              "chunk_id": 44,
+              "reranker_score": 0.777174174785614,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "14. Credit Exceptions, Overrides and Manual Underwriting",
+              "chunk_id": 43,
+              "reranker_score": 0.5951098799705505,
+              "is_gold_chunk": false,
+              "is_gold_section": true
+            },
+            {
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "7. Risk-Grade Restrictions > Records and control evidence",
+              "chunk_id": 24,
+              "reranker_score": 0.1310531049966812,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "14. Credit Exceptions, Overrides and Manual Underwriting > Records and control evidence",
+              "chunk_id": 45,
+              "reranker_score": 0.07929746806621552,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "15. Credit Scoring and Model Risk > Records and control evidence",
+              "chunk_id": 48,
+              "reranker_score": 0.061996664851903915,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            }
+          ]
+        },
+        "50": {
+          "candidate_count": 50,
+          "coverage": {
+            "gold_chunks_found": 1,
+            "gold_chunks_total": 1,
+            "gold_chunk_coverage": 1.0,
+            "gold_sections_found": 1,
+            "gold_sections_total": 1,
+            "gold_section_coverage": 1.0
+          },
+          "dense_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 0.3333333333333333,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 0.5
+          },
+          "reranked_metrics": {
+            "gold_chunk_hit_at_5": 1.0,
+            "gold_chunk_precision_at_5": 0.2,
+            "gold_chunk_recall_at_5": 1.0,
+            "gold_chunk_mrr_at_5": 1.0,
+            "section_hit_at_5": 1.0,
+            "section_precision_at_5": 0.2,
+            "section_recall_at_5": 1.0,
+            "section_mrr_at_5": 1.0
+          },
+          "reranked_top5": [
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "14. Credit Exceptions, Overrides and Manual Underwriting",
+              "chunk_id": 44,
+              "reranker_score": 0.777174174785614,
+              "is_gold_chunk": true,
+              "is_gold_section": true
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "14. Credit Exceptions, Overrides and Manual Underwriting",
+              "chunk_id": 43,
+              "reranker_score": 0.5951098799705505,
+              "is_gold_chunk": false,
+              "is_gold_section": true
+            },
+            {
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "7. Risk-Grade Restrictions > Records and control evidence",
+              "chunk_id": 24,
+              "reranker_score": 0.1310531049966812,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "1. Purpose and Operating Principle",
+              "chunk_id": 4,
+              "reranker_score": 0.08617032319307327,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            },
+            {
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "14. Credit Exceptions, Overrides and Manual Underwriting > Records and control evidence",
+              "chunk_id": 45,
+              "reranker_score": 0.07929746806621552,
+              "is_gold_chunk": false,
+              "is_gold_section": false
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "summary": {
+    "20": {
+      "candidate_coverage": {
+        "gold_chunks_found": 1.9,
+        "gold_chunks_total": 2.05,
+        "gold_chunk_coverage": 0.925,
+        "gold_sections_found": 1.55,
+        "gold_sections_total": 1.55,
+        "gold_section_coverage": 1.0
+      },
+      "dense": {
+        "gold_chunk_hit_at_5": 1.0,
+        "gold_chunk_precision_at_5": 0.34,
+        "gold_chunk_recall_at_5": 0.85,
+        "gold_chunk_mrr_at_5": 0.6725,
+        "section_hit_at_5": 1.0,
+        "section_precision_at_5": 0.3,
+        "section_recall_at_5": 0.975,
+        "section_mrr_at_5": 0.81
+      },
+      "reranked": {
+        "gold_chunk_hit_at_5": 1.0,
+        "gold_chunk_precision_at_5": 0.34,
+        "gold_chunk_recall_at_5": 0.85,
+        "gold_chunk_mrr_at_5": 0.8166666666666667,
+        "section_hit_at_5": 1.0,
+        "section_precision_at_5": 0.29000000000000004,
+        "section_recall_at_5": 0.95,
+        "section_mrr_at_5": 0.825
+      }
+    },
+    "30": {
+      "candidate_coverage": {
+        "gold_chunks_found": 1.9,
+        "gold_chunks_total": 2.05,
+        "gold_chunk_coverage": 0.925,
+        "gold_sections_found": 1.55,
+        "gold_sections_total": 1.55,
+        "gold_section_coverage": 1.0
+      },
+      "dense": {
+        "gold_chunk_hit_at_5": 1.0,
+        "gold_chunk_precision_at_5": 0.34,
+        "gold_chunk_recall_at_5": 0.85,
+        "gold_chunk_mrr_at_5": 0.6725,
+        "section_hit_at_5": 1.0,
+        "section_precision_at_5": 0.3,
+        "section_recall_at_5": 0.975,
+        "section_mrr_at_5": 0.81
+      },
+      "reranked": {
+        "gold_chunk_hit_at_5": 1.0,
+        "gold_chunk_precision_at_5": 0.33,
+        "gold_chunk_recall_at_5": 0.8333333333333334,
+        "gold_chunk_mrr_at_5": 0.8166666666666667,
+        "section_hit_at_5": 1.0,
+        "section_precision_at_5": 0.29000000000000004,
+        "section_recall_at_5": 0.95,
+        "section_mrr_at_5": 0.825
+      }
+    },
+    "50": {
+      "candidate_coverage": {
+        "gold_chunks_found": 2.05,
+        "gold_chunks_total": 2.05,
+        "gold_chunk_coverage": 1.0,
+        "gold_sections_found": 1.55,
+        "gold_sections_total": 1.55,
+        "gold_section_coverage": 1.0
+      },
+      "dense": {
+        "gold_chunk_hit_at_5": 1.0,
+        "gold_chunk_precision_at_5": 0.34,
+        "gold_chunk_recall_at_5": 0.85,
+        "gold_chunk_mrr_at_5": 0.6725,
+        "section_hit_at_5": 1.0,
+        "section_precision_at_5": 0.3,
+        "section_recall_at_5": 0.975,
+        "section_mrr_at_5": 0.81
+      },
+      "reranked": {
+        "gold_chunk_hit_at_5": 1.0,
+        "gold_chunk_precision_at_5": 0.34,
+        "gold_chunk_recall_at_5": 0.8583333333333333,
+        "gold_chunk_mrr_at_5": 0.7916666666666666,
+        "section_hit_at_5": 1.0,
+        "section_precision_at_5": 0.3,
+        "section_recall_at_5": 0.975,
+        "section_mrr_at_5": 0.8
+      }
+    }
+  }
+}

@@ -1,0 +1,119 @@
+{
+    "n_questions": 20,
+    "bootstrap_samples": 50000,
+    "permutation_samples": 100000,
+    "random_seed": 42,
+    "results": [
+        {
+            "metric": "Recall@5",
+            "reference": "baseline",
+            "candidate": "max_facet",
+            "delta": 0.06666666666666668,
+            "ci_low": -0.025,
+            "ci_high": 0.16666666666666669,
+            "p_value": 0.3721562784372156,
+            "wins": 4,
+            "ties": 15,
+            "losses": 1,
+            "holm_adjusted_p": 0.7443125568744312
+        },
+        {
+            "metric": "Recall@5",
+            "reference": "baseline",
+            "candidate": "mean_facet",
+            "delta": 0.06666666666666668,
+            "ci_low": -0.025,
+            "ci_high": 0.16666666666666669,
+            "p_value": 0.37311626883731164,
+            "wins": 4,
+            "ties": 15,
+            "losses": 1
+        },
+        {
+            "metric": "Recall@5",
+            "reference": "mean_facet",
+            "candidate": "max_facet",
+            "delta": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "p_value": 1.0,
+            "wins": 0,
+            "ties": 20,
+            "losses": 0
+        },
+        {
+            "metric": "MRR@5",
+            "reference": "baseline",
+            "candidate": "max_facet",
+            "delta": 0.07083333333333333,
+            "ci_low": 0.008333333333333335,
+            "ci_high": 0.14583333333333331,
+            "p_value": 0.12459875401245987,
+            "wins": 4,
+            "ties": 16,
+            "losses": 0,
+            "holm_adjusted_p": 0.3737962620373796
+        },
+        {
+            "metric": "MRR@5",
+            "reference": "baseline",
+            "candidate": "mean_facet",
+            "delta": 0.020833333333333336,
+            "ci_low": -0.0875,
+            "ci_high": 0.13333333333333336,
+            "p_value": 0.8123618763812361,
+            "wins": 3,
+            "ties": 15,
+            "losses": 2
+        },
+        {
+            "metric": "MRR@5",
+            "reference": "mean_facet",
+            "candidate": "max_facet",
+            "delta": 0.05,
+            "ci_low": -0.05,
+            "ci_high": 0.15,
+            "p_value": 0.6268637313626864,
+            "wins": 3,
+            "ties": 16,
+            "losses": 1
+        },
+        {
+            "metric": "Precision@5",
+            "reference": "baseline",
+            "candidate": "max_facet",
+            "delta": 0.03,
+            "ci_low": -0.01,
+            "ci_high": 0.06999999999999999,
+            "p_value": 0.37305626943730563,
+            "wins": 4,
+            "ties": 15,
+            "losses": 1,
+            "holm_adjusted_p": 0.7443125568744312
+        },
+        {
+            "metric": "Precision@5",
+            "reference": "baseline",
+            "candidate": "mean_facet",
+            "delta": 0.03,
+            "ci_low": -0.01,
+            "ci_high": 0.06999999999999999,
+            "p_value": 0.3764562354376456,
+            "wins": 4,
+            "ties": 15,
+            "losses": 1
+        },
+        {
+            "metric": "Precision@5",
+            "reference": "mean_facet",
+            "candidate": "max_facet",
+            "delta": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "p_value": 1.0,
+            "wins": 0,
+            "ties": 20,
+            "losses": 0
+        }
+    ]
+}

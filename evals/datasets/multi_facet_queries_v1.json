@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "purpose": "Evaluate multi-facet reranking against single-query BGE reranking",
+    "questions": 4
+  },
+  "questions": [
+    {
+      "id": "FP-006",
+      "facets": [
+        "Under what conditions can an applicant use the historical 50% personal-loan DTI threshold?",
+        "What application dates and transitional provisions determine whether the historical 50% threshold remains applicable?"
+      ]
+    },
+    {
+      "id": "FP-010",
+      "facets": [
+        "What monetary approval authority must an approver hold to approve a credit exception?",
+        "What separate exception approval authority or delegated exception rights must the approver hold?"
+      ]
+    },
+    {
+      "id": "FP-015",
+      "facets": [
+        "Can a known financial obligation be excluded from an applicant's DTI calculation to qualify for a personal-loan exception band?",
+        "How must known or undeclared financial obligations be identified, included, and recorded in the affordability assessment?"
+      ]
+    },
+    {
+      "id": "FP-019",
+      "facets": [
+        "What reassessment is required when a personal-loan applicant requests a higher loan amount or longer tenor after the original assessment?",
+        "Which changes in an applicant's circumstances require renewed underwriting or reassessment of the application?"
+      ]
+    }
+  ]
+}

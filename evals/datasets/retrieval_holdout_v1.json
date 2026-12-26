@@ -1,0 +1,376 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "purpose": "Independent retrieval holdout for evaluating single-query and multi-facet reranking",
+    "question_count": 24,
+    "status": "ungraded",
+    "source_documents": [
+      "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+      "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+      "04_Loan_Origination_Policy_LOP-002_v2.3.docx"
+    ],
+    "warning": "Do not use this dataset for retrieval tuning. Verify source sections and exact gold chunks before evaluation."
+  },
+  "questions": [
+    {
+      "id": "HO-001",
+      "question": "What information must an exception request contain so that an approver can assess the deviation without reconstructing the entire application?",
+      "source_sections": [
+        [
+          "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "4. Request Preparation and Minimum Information"
+        ]
+      ],
+      "holdout_status": "ungraded",
+      "gold_evidence": []
+    },
+    {
+      "id": "HO-002",
+      "question": "Which compensating factors may support a credit exception, and which commonly cited factors are explicitly insufficient on their own?",
+      "source_sections": [
+        [
+          "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "5. Compensating Factors"
+        ]
+      ],
+      "holdout_status": "ungraded",
+      "gold_evidence": []
+    },
+    {
+      "id": "HO-003",
+      "question": "How should a personal-loan application with a DTI of 47.2% be classified, and what approvals are required?",
+      "source_sections": [
+        [
+          "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "6. Personal-Loan DTI Exception Bands"
+        ],
+        [
+          "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+          "8. Exception Authority"
+        ],
+        [
+          "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+          "9. Dual Approval and Independent Concurrence"
+        ]
+      ],
+      "holdout_status": "ungraded",
+      "gold_evidence": []
+    },
+    {
+      "id": "HO-004",
+      "question": "A personal-loan applicant has a bureau score of 645. Does this automatically require an exception, and what underwriting treatment applies?",
+      "source_sections": [
+        [
+          "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "7. Credit-Score and Thin-File Exceptions"
+        ]
+      ],
+      "holdout_status": "ungraded",
+      "gold_evidence": []
+    },
+    {
+      "id": "HO-005",
+      "question": "What is the required treatment for a personal-loan applicant with a score of 630, including the minimum approval authority?",
+      "source_sections": [
+        [
+          "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "7. Credit-Score and Thin-File Exceptions"
+        ],
+        [
+          "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+          "8. Exception Authority"
+        ]
+      ],
+      "holdout_status": "ungraded",
+      "gold_evidence": []
+    },
+    {
+      "id": "HO-006",
+      "question": "Why must an exception approver's authority be checked separately from the monetary authority for the requested loan amount?",
+      "source_sections": [
+        [
+          "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+          "1. Purpose, Authority Structure and Precedence"
+        ],
+        [
+          "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+          "8. Exception Authority"
+        ]
+      ],
+      "holdout_status": "ungraded",
+      "gold_evidence": []
+    },
+    {
+      "id": "HO-007",
+      "question": "Can a CA1 approver approve a personal loan of ₹9 lakh for a Risk Grade 4 applicant, and what additional restriction applies?",
+      "source_sections": [
+        [
+          "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+          "4. Personal Loan Authority"
+        ],
+        [
+          "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+          "7. Risk-Grade Restrictions"
+        ]
+      ],
+      "holdout_status": "ungraded",
+      "gold_evidence": []
+    },
+    {
+      "id": "HO-008",
+      "question": "What authority is required for a ₹9 lakh new-vehicle loan when the proposed approver is CA1?",
+      "source_sections": [
+        [
+          "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+          "5. Vehicle Finance Authority"
+        ],
+        [
+          "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+          "Appendix C. Approval Examples"
+        ]
+      ],
+      "holdout_status": "ungraded",
+      "gold_evidence": []
+    },
+    {
+      "id": "HO-009",
+      "question": "How should a connected SME exposure be treated when the combined group exposure exceeds ₹5 crore?",
+      "source_sections": [
+        [
+          "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+          "6. SME and Secured-Lending Authority"
+        ],
+        [
+          "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+          "13. Committee and Reserved Matters"
+        ]
+      ],
+      "holdout_status": "ungraded",
+      "gold_evidence": []
+    },
+    {
+      "id": "HO-010",
+      "question": "What controls apply when an employee receives temporary delegated credit authority, and what happens after the delegation expires?",
+      "source_sections": [
+        [
+          "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+          "10. Temporary Delegation and Acting Authority"
+        ]
+      ],
+      "holdout_status": "ungraded",
+      "gold_evidence": []
+    },
+    {
+      "id": "HO-011",
+      "question": "Can an employee approve a lending application originated by that same employee if the employee holds sufficient credit authority?",
+      "source_sections": [
+        [
+          "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+          "11. Conflicts of Interest and Self-Approval Restrictions"
+        ]
+      ],
+      "holdout_status": "ungraded",
+      "gold_evidence": []
+    },
+    {
+      "id": "HO-012",
+      "question": "Why does a user's ability to select an approval action in the workflow not prove that the user has valid credit authority?",
+      "source_sections": [
+        [
+          "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+          "12. System Entitlements, Maker-Checker and Authority Administration"
+        ]
+      ],
+      "holdout_status": "ungraded",
+      "gold_evidence": []
+    },
+    {
+      "id": "HO-013",
+      "question": "What happens when a credit committee approves a case but operational pre-disbursement checks remain incomplete?",
+      "source_sections": [
+        [
+          "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+          "13. Committee and Reserved Matters"
+        ],
+        [
+          "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "18. Pre-Disbursement Readiness"
+        ],
+        [
+          "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "19. Disbursement Handover"
+        ]
+      ],
+      "holdout_status": "ungraded",
+      "gold_evidence": []
+    },
+    {
+      "id": "HO-014",
+      "question": "How should an application be handled when bank-statement analysis reveals a recurring loan obligation that the customer did not declare?",
+      "source_sections": [
+        [
+          "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "8. Bank Statement Analysis"
+        ],
+        [
+          "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "10. Affordability Assessment"
+        ]
+      ],
+      "holdout_status": "ungraded",
+      "gold_evidence": []
+    },
+    {
+      "id": "HO-015",
+      "question": "Why is a successful credit bureau identity match insufficient to satisfy the formal identity-verification requirement?",
+      "source_sections": [
+        [
+          "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "6. Identity and Address Verification Interface"
+        ]
+      ],
+      "holdout_status": "ungraded",
+      "gold_evidence": []
+    },
+    {
+      "id": "HO-016",
+      "question": "What should the origination team do when the same customer has active applications at two different branches?",
+      "source_sections": [
+        [
+          "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "11. Fraud Checks and Duplicate Applications"
+        ],
+        [
+          "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "Appendix C. Duplicate and Fraud Escalation Scenarios"
+        ]
+      ],
+      "holdout_status": "ungraded",
+      "gold_evidence": []
+    },
+    {
+      "id": "HO-017",
+      "question": "How long is a standard personal-loan approval valid, and what must happen if the approval has expired before disbursement?",
+      "source_sections": [
+        [
+          "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "15. Approval and Conditions"
+        ],
+        [
+          "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "19. Disbursement Handover"
+        ]
+      ],
+      "holdout_status": "ungraded",
+      "gold_evidence": []
+    },
+    {
+      "id": "HO-018",
+      "question": "A borrower requests a higher loan amount after approval. Which reassessments are required before the revised amount can proceed?",
+      "source_sections": [
+        [
+          "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "11. Post-Approval Changes"
+        ],
+        [
+          "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "17. Amended Applications and Exceptions"
+        ]
+      ],
+      "holdout_status": "ungraded",
+      "gold_evidence": []
+    },
+    {
+      "id": "HO-019",
+      "question": "Can Operations waive a credit condition that materially affects the borrower's credit risk after approval?",
+      "source_sections": [
+        [
+          "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "15. Approval and Conditions"
+        ]
+      ],
+      "holdout_status": "ungraded",
+      "gold_evidence": []
+    },
+    {
+      "id": "HO-020",
+      "question": "What is the difference between an application being credit-approved and being ready for disbursement?",
+      "source_sections": [
+        [
+          "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "1. Purpose and Origination Control Objectives"
+        ],
+        [
+          "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "18. Pre-Disbursement Readiness"
+        ],
+        [
+          "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "19. Disbursement Handover"
+        ]
+      ],
+      "holdout_status": "ungraded",
+      "gold_evidence": []
+    },
+    {
+      "id": "HO-021",
+      "question": "How should a system-generated approval be handled when critical application data is missing or the result falls outside the approved ruleset?",
+      "source_sections": [
+        [
+          "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "13. Automated Decisioning"
+        ]
+      ],
+      "holdout_status": "ungraded",
+      "gold_evidence": []
+    },
+    {
+      "id": "HO-022",
+      "question": "What action is required when an applicant's bank account appears across multiple unrelated applications?",
+      "source_sections": [
+        [
+          "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "11. Fraud Checks and Duplicate Applications"
+        ],
+        [
+          "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "Appendix C. Duplicate and Fraud Escalation Scenarios"
+        ]
+      ],
+      "holdout_status": "ungraded",
+      "gold_evidence": []
+    },
+    {
+      "id": "HO-023",
+      "question": "How should a declined application, customer withdrawal, expired approval and duplicate closure be distinguished in origination records?",
+      "source_sections": [
+        [
+          "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "16. Rejection, Withdrawal and Customer Communication"
+        ],
+        [
+          "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "Appendix D. Application Status Codes"
+        ]
+      ],
+      "holdout_status": "ungraded",
+      "gold_evidence": []
+    },
+    {
+      "id": "HO-024",
+      "question": "What evidence and controls must be preserved when a material underwriting input is corrected after a credit decision?",
+      "source_sections": [
+        [
+          "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "23. Recordkeeping and Data Quality"
+        ],
+        [
+          "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "17. Amended Applications and Exceptions"
+        ]
+      ],
+      "holdout_status": "ungraded",
+      "gold_evidence": []
+    }
+  ]
+}

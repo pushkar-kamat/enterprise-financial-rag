@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "analysis_name": "holdout_reranker_paired_bootstrap",
+    "source_file": "evals/results/retrieval_holdout_reranker_benchmark_v1.json",
+    "question_count": 24,
+    "bootstrap_iterations": 10000,
+    "confidence_level": 0.95,
+    "random_seed": 42,
+    "resampling_unit": "question",
+    "method": "paired percentile bootstrap",
+    "reranker_model": "BAAI/bge-reranker-v2-m3",
+    "relevance_source": "Gemini-assisted provisional relevance grades",
+    "limitations": [
+      "Only 24 holdout questions were evaluated.",
+      "Relevance labels are provisional Gemini-assisted grades.",
+      "Bootstrap intervals quantify question-sample variation, not relevance-label uncertainty or systematic judge bias.",
+      "These intervals are descriptive and do not establish causal or universal superiority."
+    ]
+  },
+  "metrics": {
+    "precision@5": {
+      "dense_mean": 0.6,
+      "reranked_mean": 0.6666666666666666,
+      "mean_delta": 0.06666666666666667,
+      "median_question_delta": 0.0,
+      "bootstrap_95_ci": {
+        "lower": -0.008333333333333325,
+        "upper": 0.1416666666666667
+      },
+      "ci_includes_zero": true,
+      "question_outcomes": {
+        "improved": 9,
+        "unchanged": 12,
+        "regressed": 3
+      },
+      "bootstrap_iterations": 10000
+    },
+    "recall@5": {
+      "dense_mean": 0.3746322645219704,
+      "reranked_mean": 0.42056303582038873,
+      "mean_delta": 0.04593077129841836,
+      "median_question_delta": 0.0,
+      "bootstrap_95_ci": {
+        "lower": -0.0025987907789378024,
+        "upper": 0.09440507137198316
+      },
+      "ci_includes_zero": true,
+      "question_outcomes": {
+        "improved": 9,
+        "unchanged": 12,
+        "regressed": 3
+      },
+      "bootstrap_iterations": 10000
+    },
+    "mrr@5": {
+      "dense_mean": 0.9333333333333332,
+      "reranked_mean": 1.0,
+      "mean_delta": 0.06666666666666667,
+      "median_question_delta": 0.0,
+      "bootstrap_95_ci": {
+        "lower": 0.0,
+        "upper": 0.16666666666666666
+      },
+      "ci_includes_zero": true,
+      "question_outcomes": {
+        "improved": 2,
+        "unchanged": 22,
+        "regressed": 0
+      },
+      "bootstrap_iterations": 10000
+    },
+    "ndcg@5": {
+      "dense_mean": 0.6165591020935617,
+      "reranked_mean": 0.7672809984124456,
+      "mean_delta": 0.15072189631888386,
+      "median_question_delta": 0.06821692593421486,
+      "bootstrap_95_ci": {
+        "lower": 0.07356148580760484,
+        "upper": 0.2320541602374092
+      },
+      "ci_includes_zero": false,
+      "question_outcomes": {
+        "improved": 18,
+        "unchanged": 1,
+        "regressed": 5
+      },
+      "bootstrap_iterations": 10000
+    }
+  },
+  "ndcg_question_analysis": {
+    "all_questions": [
+      {
+        "question_id": "HO-001",
+        "dense_ndcg@5": 0.48522855511632257,
+        "reranked_ndcg@5": 0.47036528278595785,
+        "delta": -0.014863272330364719,
+        "status": "regressed"
+      },
+      {
+        "question_id": "HO-002",
+        "dense_ndcg@5": 0.946347335353756,
+        "reranked_ndcg@5": 1.0,
+        "delta": 0.053652664646243964,
+        "status": "improved"
+      },
+      {
+        "question_id": "HO-003",
+        "dense_ndcg@5": 0.43071223322847096,
+        "reranked_ndcg@5": 0.8573424901769816,
+        "delta": 0.42663025694851064,
+        "status": "improved"
+      },
+      {
+        "question_id": "HO-004",
+        "dense_ndcg@5": 0.3750579801796961,
+        "reranked_ndcg@5": 0.3956869061525521,
+        "delta": 0.020628925972855983,
+        "status": "improved"
+      },
+      {
+        "question_id": "HO-005",
+        "dense_ndcg@5": 0.8151510484299677,
+        "reranked_ndcg@5": 0.7714160225925204,
+        "delta": -0.04373502583744726,
+        "status": "regressed"
+      },
+      {
+        "question_id": "HO-006",
+        "dense_ndcg@5": 0.7227265726449517,
+        "reranked_ndcg@5": 1.0,
+        "delta": 0.27727342735504834,
+        "status": "improved"
+      },
+      {
+        "question_id": "HO-007",
+        "dense_ndcg@5": 0.557505327736571,
+        "reranked_ndcg@5": 0.7546435452713448,
+        "delta": 0.19713821753477379,
+        "status": "improved"
+      },
+      {
+        "question_id": "HO-008",
+        "dense_ndcg@5": 0.7860137352654724,
+        "reranked_ndcg@5": 0.8687949224876581,
+        "delta": 0.08278118722218575,
+        "status": "improved"
+      },
+      {
+        "question_id": "HO-009",
+        "dense_ndcg@5": 0.857773318451325,
+        "reranked_ndcg@5": 0.8866167491742403,
+        "delta": 0.028843430722915286,
+        "status": "improved"
+      },
+      {
+        "question_id": "HO-010",
+        "dense_ndcg@5": 0.8076572091794476,
+        "reranked_ndcg@5": 0.7374888186101477,
+        "delta": -0.07016839056929991,
+        "status": "regressed"
+      },
+      {
+        "question_id": "HO-011",
+        "dense_ndcg@5": 0.7227265726449517,
+        "reranked_ndcg@5": 0.6399453854227659,
+        "delta": -0.08278118722218575,
+        "status": "regressed"
+      },
+      {
+        "question_id": "HO-012",
+        "dense_ndcg@5": 0.5417552559952585,
+        "reranked_ndcg@5": 0.6843515475204854,
+        "delta": 0.1425962915252269,
+        "status": "improved"
+      },
+      {
+        "question_id": "HO-013",
+        "dense_ndcg@5": 0.6018359199557124,
+        "reranked_ndcg@5": 0.7557415207297861,
+        "delta": 0.15390560077407367,
+        "status": "improved"
+      },
+      {
+        "question_id": "HO-014",
+        "dense_ndcg@5": 0.33916020527361607,
+        "reranked_ndcg@5": 0.5968814958455909,
+        "delta": 0.25772129057197485,
+        "status": "improved"
+      },
+      {
+        "question_id": "HO-015",
+        "dense_ndcg@5": 0.9327783893101107,
+        "reranked_ndcg@5": 0.9639404333166532,
+        "delta": 0.031162044006542544,
+        "status": "improved"
+      },
+      {
+        "question_id": "HO-016",
+        "dense_ndcg@5": 0.7227265726449517,
+        "reranked_ndcg@5": 0.7227265726449517,
+        "delta": 0.0,
+        "status": "unchanged"
+      },
+      {
+        "question_id": "HO-017",
+        "dense_ndcg@5": 0.8395395538515096,
+        "reranked_ndcg@5": 0.7479266229999318,
+        "delta": -0.09161293085157773,
+        "status": "regressed"
+      },
+      {
+        "question_id": "HO-018",
+        "dense_ndcg@5": 0.5903834876450359,
+        "reranked_ndcg@5": 0.8687949224876581,
+        "delta": 0.2784114348426222,
+        "status": "improved"
+      },
+      {
+        "question_id": "HO-019",
+        "dense_ndcg@5": 0.2152055950263274,
+        "reranked_ndcg@5": 0.9072836011519267,
+        "delta": 0.6920780061255993,
+        "status": "improved"
+      },
+      {
+        "question_id": "HO-020",
+        "dense_ndcg@5": 0.4582447440047413,
+        "reranked_ndcg@5": 0.8539316501572934,
+        "delta": 0.39568690615255214,
+        "status": "improved"
+      },
+      {
+        "question_id": "HO-021",
+        "dense_ndcg@5": 0.7116092949143388,
+        "reranked_ndcg@5": 0.7322342245590217,
+        "delta": 0.020624929644682877,
+        "status": "improved"
+      },
+      {
+        "question_id": "HO-022",
+        "dense_ndcg@5": 0.4706617492287646,
+        "reranked_ndcg@5": 0.8732175842103337,
+        "delta": 0.4025558349815691,
+        "status": "improved"
+      },
+      {
+        "question_id": "HO-023",
+        "dense_ndcg@5": 0.8228827683267327,
+        "reranked_ndcg@5": 0.8401851084845681,
+        "delta": 0.017302340157835383,
+        "status": "improved"
+      },
+      {
+        "question_id": "HO-024",
+        "dense_ndcg@5": 0.04373502583744726,
+        "reranked_ndcg@5": 0.48522855511632257,
+        "delta": 0.4414935292788753,
+        "status": "improved"
+      }
+    ],
+    "largest_regressions": [
+      {
+        "question_id": "HO-017",
+        "dense_ndcg@5": 0.8395395538515096,
+        "reranked_ndcg@5": 0.7479266229999318,
+        "delta": -0.09161293085157773,
+        "status": "regressed"
+      },
+      {
+        "question_id": "HO-011",
+        "dense_ndcg@5": 0.7227265726449517,
+        "reranked_ndcg@5": 0.6399453854227659,
+        "delta": -0.08278118722218575,
+        "status": "regressed"
+      },
+      {
+        "question_id": "HO-010",
+        "dense_ndcg@5": 0.8076572091794476,
+        "reranked_ndcg@5": 0.7374888186101477,
+        "delta": -0.07016839056929991,
+        "status": "regressed"
+      },
+      {
+        "question_id": "HO-005",
+        "dense_ndcg@5": 0.8151510484299677,
+        "reranked_ndcg@5": 0.7714160225925204,
+        "delta": -0.04373502583744726,
+        "status": "regressed"
+      },
+      {
+        "question_id": "HO-001",
+        "dense_ndcg@5": 0.48522855511632257,
+        "reranked_ndcg@5": 0.47036528278595785,
+        "delta": -0.014863272330364719,
+        "status": "regressed"
+      }
+    ],
+    "largest_improvements": [
+      {
+        "question_id": "HO-019",
+        "dense_ndcg@5": 0.2152055950263274,
+        "reranked_ndcg@5": 0.9072836011519267,
+        "delta": 0.6920780061255993,
+        "status": "improved"
+      },
+      {
+        "question_id": "HO-024",
+        "dense_ndcg@5": 0.04373502583744726,
+        "reranked_ndcg@5": 0.48522855511632257,
+        "delta": 0.4414935292788753,
+        "status": "improved"
+      },
+      {
+        "question_id": "HO-003",
+        "dense_ndcg@5": 0.43071223322847096,
+        "reranked_ndcg@5": 0.8573424901769816,
+        "delta": 0.42663025694851064,
+        "status": "improved"
+      },
+      {
+        "question_id": "HO-022",
+        "dense_ndcg@5": 0.4706617492287646,
+        "reranked_ndcg@5": 0.8732175842103337,
+        "delta": 0.4025558349815691,
+        "status": "improved"
+      },
+      {
+        "question_id": "HO-020",
+        "dense_ndcg@5": 0.4582447440047413,
+        "reranked_ndcg@5": 0.8539316501572934,
+        "delta": 0.39568690615255214,
+        "status": "improved"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1551 @@
+{
+  "experiment": "boilerplate_ranking_audit_v2",
+  "source_ablation": "retrieval_holdout_boilerplate_ablation_v2.json",
+  "target_questions": [
+    "HO-001",
+    "HO-004",
+    "HO-007",
+    "HO-015",
+    "HO-020",
+    "HO-021",
+    "HO-024"
+  ],
+  "questions": [
+    {
+      "question_id": "HO-001",
+      "question": "What information must an exception request contain so that an approver can assess the deviation without reconstructing the entire application?",
+      "original_ndcg": 0.470365,
+      "v2_ndcg": 0.485229,
+      "ndcg_delta": 0.014864,
+      "top5_overlap": 5,
+      "entered_count": 0,
+      "exited_count": 0,
+      "original_top5_grade_sum": 4,
+      "v2_top5_grade_sum": 4,
+      "top5_grade_sum_delta": 0,
+      "original_top5": [
+        {
+          "rank": 1,
+          "status": "RETAINED",
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "4. Request Preparation and Minimum Information",
+          "chunk_id": 13,
+          "dense_rank": 6,
+          "relevance_grade": 2,
+          "cross_encoder_score": 0.9760790467262268,
+          "text": "Section: 4. Request Preparation and Minimum Information\n\nA complete request should enable an approver to understand the normal rule, the proposed deviation, relevant adverse facts and the rationale without reconstructing the entire application from unstructured notes.\n\nSection: 4. Request Preparation and Minimum Information\n\nCredit Governance requires the request, rationale, authority and outcome to remain reconstructable from the controlled record. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 4. Request Preparation and Minimum Information\n\nControl requirements\n\nSection: 4. Request Preparation and Minimum Information\n\n• State the governing document and section, normal threshold, actual value and requested treatment.\n\nSection: 4. Request Preparation and Minimum Information\n\n• Include verified income, obligations, bureau score, risk grade, requested amount, tenor and collateral information where relevant.\n\nSection: 4. Request Preparation and Minimum Information"
+        },
+        {
+          "rank": 2,
+          "status": "RETAINED",
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "13. Breach versus Exception",
+          "chunk_id": 40,
+          "dense_rank": 14,
+          "relevance_grade": 0,
+          "cross_encoder_score": 0.4215121269226074,
+          "text": "Section: 13. Breach versus Exception\n\nTiming determines whether a deviation is an exception or a breach. A valid exception is approved before the non-standard action; a breach exists when the requirement was bypassed without timely authority.\n\nSection: 13. Breach versus Exception\n\nCredit Governance requires the request, rationale, authority and outcome to remain reconstructable from the controlled record. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 13. Breach versus Exception\n\nControl requirements\n\nSection: 13. Breach versus Exception\n\n• A retrospective endorsement may approve remediation or continued exposure but shall remain recorded as a breach.\n\nSection: 13. Breach versus Exception\n\n• An expired exception used after its validity window is a breach unless it was revalidated before the action.\n\nSection: 13. Breach versus Exception\n\n• Incorrect classification of a breach as an exception shall be corrected in both registers.\n\nSection: 13. Breach versus Exception"
+        },
+        {
+          "rank": 3,
+          "status": "RETAINED",
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "3. Exception Categories and Severity",
+          "chunk_id": 10,
+          "dense_rank": 43,
+          "relevance_grade": 0,
+          "cross_encoder_score": 0.3998757600784302,
+          "text": "Section: 3. Exception Categories and Severity\n\nExceptions are classified E1 to E4 based on the importance of the rule, degree of deviation, customer risk and potential portfolio effect. Classification determines approval and reporting requirements.\n\nSection: 3. Exception Categories and Severity\n\nCredit Governance requires the request, rationale, authority and outcome to remain reconstructable from the controlled record. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 3. Exception Categories and Severity\n\nControl requirements\n\nSection: 3. Exception Categories and Severity\n\n• E1 is a minor documentary or administrative deviation with limited risk effect and no relaxation of a core appetite limit.\n\nSection: 3. Exception Categories and Severity\n\n• E2 is a moderate departure from a product or underwriting parameter, including lower score bands or the lower personal-loan DTI exception band.\n\nSection: 3. Exception Categories and Severity"
+        },
+        {
+          "rank": 4,
+          "status": "RETAINED",
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "12. Exception Register and Management Reporting",
+          "chunk_id": 37,
+          "dense_rank": 3,
+          "relevance_grade": 0,
+          "cross_encoder_score": 0.3961799144744873,
+          "text": "Section: 12. Exception Register and Management Reporting\n\nAll approved, declined, withdrawn and expired exception requests shall be traceable in the Credit Exception Register to support portfolio analysis and assurance.\n\nSection: 12. Exception Register and Management Reporting\n\nCredit Governance requires the request, rationale, authority and outcome to remain reconstructable from the controlled record. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 12. Exception Register and Management Reporting\n\nControl requirements\n\nSection: 12. Exception Register and Management Reporting\n\n• The register shall include application ID, product, rule, class, actual value, standard limit, reason, approver, decision and date.\n\nSection: 12. Exception Register and Management Reporting\n\n• Approved exceptions shall be linked to the final credit decision and, where applicable, the disbursement record.\n\nSection: 12. Exception Register and Management Reporting\n\n• Management reporting shall distinguish exception requests from approved exceptions and from breaches."
+        },
+        {
+          "rank": 5,
+          "status": "RETAINED",
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "1. Purpose and Operating Principle",
+          "chunk_id": 4,
+          "dense_rank": 40,
+          "relevance_grade": 2,
+          "cross_encoder_score": 0.3753563463687897,
+          "text": "Section: 1. Purpose and Operating Principle\n\nThis Procedure defines how a lending case may be considered when one or more facts fall outside a current credit rule but the case is not automatically prohibited. It separates valid prospective exceptions from breaches that have already occurred.\n\nSection: 1. Purpose and Operating Principle\n\nCredit Governance requires the request, rationale, authority and outcome to remain reconstructable from the controlled record. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 1. Purpose and Operating Principle\n\nControl requirements\n\nSection: 1. Purpose and Operating Principle\n\n• An exception request must identify the exact breached rule, not merely state that the case is 'non-standard'.\n\nSection: 1. Purpose and Operating Principle\n\n• The requesting officer shall explain why the exception is appropriate for this borrower and why the proposed structure remains within an acceptable risk outcome.\n\nSection: 1. Purpose and Operating Principle"
+        }
+      ],
+      "v2_top5": [
+        {
+          "rank": 1,
+          "status": "RETAINED",
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "4. Request Preparation and Minimum Information",
+          "chunk_id": 13,
+          "dense_rank": 6,
+          "relevance_grade": 2,
+          "cross_encoder_score": 0.9490345120429993,
+          "text": "Section: 4. Request Preparation and Minimum Information\n\nA complete request should enable an approver to understand the normal rule, the proposed deviation, relevant adverse facts and the rationale without reconstructing the entire application from unstructured notes.\n\nSection: 4. Request Preparation and Minimum Information\n\nCredit Governance requires the request, rationale, authority and outcome to remain reconstructable from the controlled record. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 4. Request Preparation and Minimum Information\n\nControl requirements\n\nSection: 4. Request Preparation and Minimum Information\n\n• State the governing document and section, normal threshold, actual value and requested treatment.\n\nSection: 4. Request Preparation and Minimum Information\n\n• Include verified income, obligations, bureau score, risk grade, requested amount, tenor and collateral information where relevant.\n\nSection: 4. Request Preparation and Minimum Information"
+        },
+        {
+          "rank": 2,
+          "status": "RETAINED",
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "12. Exception Register and Management Reporting",
+          "chunk_id": 37,
+          "dense_rank": 3,
+          "relevance_grade": 0,
+          "cross_encoder_score": 0.3605003356933594,
+          "text": "Section: 12. Exception Register and Management Reporting\n\nAll approved, declined, withdrawn and expired exception requests shall be traceable in the Credit Exception Register to support portfolio analysis and assurance.\n\nSection: 12. Exception Register and Management Reporting\n\nCredit Governance requires the request, rationale, authority and outcome to remain reconstructable from the controlled record. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 12. Exception Register and Management Reporting\n\nControl requirements\n\nSection: 12. Exception Register and Management Reporting\n\n• The register shall include application ID, product, rule, class, actual value, standard limit, reason, approver, decision and date.\n\nSection: 12. Exception Register and Management Reporting\n\n• Approved exceptions shall be linked to the final credit decision and, where applicable, the disbursement record.\n\nSection: 12. Exception Register and Management Reporting\n\n• Management reporting shall distinguish exception requests from approved exceptions and from breaches."
+        },
+        {
+          "rank": 3,
+          "status": "RETAINED",
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "13. Breach versus Exception",
+          "chunk_id": 40,
+          "dense_rank": 14,
+          "relevance_grade": 0,
+          "cross_encoder_score": 0.3278863728046417,
+          "text": "Section: 13. Breach versus Exception\n\nTiming determines whether a deviation is an exception or a breach. A valid exception is approved before the non-standard action; a breach exists when the requirement was bypassed without timely authority.\n\nSection: 13. Breach versus Exception\n\nCredit Governance requires the request, rationale, authority and outcome to remain reconstructable from the controlled record. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 13. Breach versus Exception\n\nControl requirements\n\nSection: 13. Breach versus Exception\n\n• A retrospective endorsement may approve remediation or continued exposure but shall remain recorded as a breach.\n\nSection: 13. Breach versus Exception\n\n• An expired exception used after its validity window is a breach unless it was revalidated before the action.\n\nSection: 13. Breach versus Exception\n\n• Incorrect classification of a breach as an exception shall be corrected in both registers.\n\nSection: 13. Breach versus Exception"
+        },
+        {
+          "rank": 4,
+          "status": "RETAINED",
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "1. Purpose and Operating Principle",
+          "chunk_id": 4,
+          "dense_rank": 40,
+          "relevance_grade": 2,
+          "cross_encoder_score": 0.28834712505340576,
+          "text": "Section: 1. Purpose and Operating Principle\n\nThis Procedure defines how a lending case may be considered when one or more facts fall outside a current credit rule but the case is not automatically prohibited. It separates valid prospective exceptions from breaches that have already occurred.\n\nSection: 1. Purpose and Operating Principle\n\nCredit Governance requires the request, rationale, authority and outcome to remain reconstructable from the controlled record. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 1. Purpose and Operating Principle\n\nControl requirements\n\nSection: 1. Purpose and Operating Principle\n\n• An exception request must identify the exact breached rule, not merely state that the case is 'non-standard'.\n\nSection: 1. Purpose and Operating Principle\n\n• The requesting officer shall explain why the exception is appropriate for this borrower and why the proposed structure remains within an acceptable risk outcome.\n\nSection: 1. Purpose and Operating Principle"
+        },
+        {
+          "rank": 5,
+          "status": "RETAINED",
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "3. Exception Categories and Severity",
+          "chunk_id": 10,
+          "dense_rank": 43,
+          "relevance_grade": 0,
+          "cross_encoder_score": 0.28021323680877686,
+          "text": "Section: 3. Exception Categories and Severity\n\nExceptions are classified E1 to E4 based on the importance of the rule, degree of deviation, customer risk and potential portfolio effect. Classification determines approval and reporting requirements.\n\nSection: 3. Exception Categories and Severity\n\nCredit Governance requires the request, rationale, authority and outcome to remain reconstructable from the controlled record. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 3. Exception Categories and Severity\n\nControl requirements\n\nSection: 3. Exception Categories and Severity\n\n• E1 is a minor documentary or administrative deviation with limited risk effect and no relaxation of a core appetite limit.\n\nSection: 3. Exception Categories and Severity\n\n• E2 is a moderate departure from a product or underwriting parameter, including lower score bands or the lower personal-loan DTI exception band.\n\nSection: 3. Exception Categories and Severity"
+        }
+      ],
+      "retained_chunks": [
+        {
+          "rank": 1,
+          "status": "RETAINED",
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "4. Request Preparation and Minimum Information",
+          "chunk_id": 13,
+          "dense_rank": 6,
+          "relevance_grade": 2,
+          "cross_encoder_score": 0.9760790467262268,
+          "text": "Section: 4. Request Preparation and Minimum Information\n\nA complete request should enable an approver to understand the normal rule, the proposed deviation, relevant adverse facts and the rationale without reconstructing the entire application from unstructured notes.\n\nSection: 4. Request Preparation and Minimum Information\n\nCredit Governance requires the request, rationale, authority and outcome to remain reconstructable from the controlled record. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 4. Request Preparation and Minimum Information\n\nControl requirements\n\nSection: 4. Request Preparation and Minimum Information\n\n• State the governing document and section, normal threshold, actual value and requested treatment.\n\nSection: 4. Request Preparation and Minimum Information\n\n• Include verified income, obligations, bureau score, risk grade, requested amount, tenor and collateral information where relevant.\n\nSection: 4. Request Preparation and Minimum Information",
+          "other_rank": 1,
+          "rank_change": 0,
+          "other_cross_encoder_score": 0.9490345120429993,
+          "score_change": -0.027045
+        },
+        {
+          "rank": 2,
+          "status": "RETAINED",
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "13. Breach versus Exception",
+          "chunk_id": 40,
+          "dense_rank": 14,
+          "relevance_grade": 0,
+          "cross_encoder_score": 0.4215121269226074,
+          "text": "Section: 13. Breach versus Exception\n\nTiming determines whether a deviation is an exception or a breach. A valid exception is approved before the non-standard action; a breach exists when the requirement was bypassed without timely authority.\n\nSection: 13. Breach versus Exception\n\nCredit Governance requires the request, rationale, authority and outcome to remain reconstructable from the controlled record. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 13. Breach versus Exception\n\nControl requirements\n\nSection: 13. Breach versus Exception\n\n• A retrospective endorsement may approve remediation or continued exposure but shall remain recorded as a breach.\n\nSection: 13. Breach versus Exception\n\n• An expired exception used after its validity window is a breach unless it was revalidated before the action.\n\nSection: 13. Breach versus Exception\n\n• Incorrect classification of a breach as an exception shall be corrected in both registers.\n\nSection: 13. Breach versus Exception",
+          "other_rank": 3,
+          "rank_change": 1,
+          "other_cross_encoder_score": 0.3278863728046417,
+          "score_change": -0.093626
+        },
+        {
+          "rank": 3,
+          "status": "RETAINED",
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "3. Exception Categories and Severity",
+          "chunk_id": 10,
+          "dense_rank": 43,
+          "relevance_grade": 0,
+          "cross_encoder_score": 0.3998757600784302,
+          "text": "Section: 3. Exception Categories and Severity\n\nExceptions are classified E1 to E4 based on the importance of the rule, degree of deviation, customer risk and potential portfolio effect. Classification determines approval and reporting requirements.\n\nSection: 3. Exception Categories and Severity\n\nCredit Governance requires the request, rationale, authority and outcome to remain reconstructable from the controlled record. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 3. Exception Categories and Severity\n\nControl requirements\n\nSection: 3. Exception Categories and Severity\n\n• E1 is a minor documentary or administrative deviation with limited risk effect and no relaxation of a core appetite limit.\n\nSection: 3. Exception Categories and Severity\n\n• E2 is a moderate departure from a product or underwriting parameter, including lower score bands or the lower personal-loan DTI exception band.\n\nSection: 3. Exception Categories and Severity",
+          "other_rank": 5,
+          "rank_change": 2,
+          "other_cross_encoder_score": 0.28021323680877686,
+          "score_change": -0.119663
+        },
+        {
+          "rank": 4,
+          "status": "RETAINED",
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "12. Exception Register and Management Reporting",
+          "chunk_id": 37,
+          "dense_rank": 3,
+          "relevance_grade": 0,
+          "cross_encoder_score": 0.3961799144744873,
+          "text": "Section: 12. Exception Register and Management Reporting\n\nAll approved, declined, withdrawn and expired exception requests shall be traceable in the Credit Exception Register to support portfolio analysis and assurance.\n\nSection: 12. Exception Register and Management Reporting\n\nCredit Governance requires the request, rationale, authority and outcome to remain reconstructable from the controlled record. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 12. Exception Register and Management Reporting\n\nControl requirements\n\nSection: 12. Exception Register and Management Reporting\n\n• The register shall include application ID, product, rule, class, actual value, standard limit, reason, approver, decision and date.\n\nSection: 12. Exception Register and Management Reporting\n\n• Approved exceptions shall be linked to the final credit decision and, where applicable, the disbursement record.\n\nSection: 12. Exception Register and Management Reporting\n\n• Management reporting shall distinguish exception requests from approved exceptions and from breaches.",
+          "other_rank": 2,
+          "rank_change": -2,
+          "other_cross_encoder_score": 0.3605003356933594,
+          "score_change": -0.03568
+        },
+        {
+          "rank": 5,
+          "status": "RETAINED",
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "1. Purpose and Operating Principle",
+          "chunk_id": 4,
+          "dense_rank": 40,
+          "relevance_grade": 2,
+          "cross_encoder_score": 0.3753563463687897,
+          "text": "Section: 1. Purpose and Operating Principle\n\nThis Procedure defines how a lending case may be considered when one or more facts fall outside a current credit rule but the case is not automatically prohibited. It separates valid prospective exceptions from breaches that have already occurred.\n\nSection: 1. Purpose and Operating Principle\n\nCredit Governance requires the request, rationale, authority and outcome to remain reconstructable from the controlled record. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 1. Purpose and Operating Principle\n\nControl requirements\n\nSection: 1. Purpose and Operating Principle\n\n• An exception request must identify the exact breached rule, not merely state that the case is 'non-standard'.\n\nSection: 1. Purpose and Operating Principle\n\n• The requesting officer shall explain why the exception is appropriate for this borrower and why the proposed structure remains within an acceptable risk outcome.\n\nSection: 1. Purpose and Operating Principle",
+          "other_rank": 4,
+          "rank_change": -1,
+          "other_cross_encoder_score": 0.28834712505340576,
+          "score_change": -0.087009
+        }
+      ],
+      "entered_chunks": [],
+      "exited_chunks": [],
+      "diagnostics": {
+        "grade2_chunks_displaced": 0,
+        "grade0_chunks_entering": 0,
+        "grade2_chunks_entering": 0,
+        "potential_relevance_regression": false,
+        "displaced_grade2_chunk_ids": [],
+        "incoming_grade0_chunk_ids": []
+      }
+    },
+    {
+      "question_id": "HO-004",
+      "question": "A personal-loan applicant has a bureau score of 645. Does this automatically require an exception, and what underwriting treatment applies?",
+      "original_ndcg": 0.395687,
+      "v2_ndcg": 0.439422,
+      "ndcg_delta": 0.043735,
+      "top5_overlap": 4,
+      "entered_count": 1,
+      "exited_count": 1,
+      "original_top5_grade_sum": 3,
+      "v2_top5_grade_sum": 4,
+      "top5_grade_sum_delta": 1,
+      "original_top5": [
+        {
+          "rank": 1,
+          "status": "RETAINED",
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "7. Credit-Score and Thin-File Exceptions",
+          "chunk_id": 22,
+          "dense_rank": 3,
+          "relevance_grade": 2,
+          "cross_encoder_score": 0.6386374831199646,
+          "text": "Section: 7. Credit-Score and Thin-File Exceptions\n\nScore exceptions are product-specific because scorecards and approval pathways differ. For personal loans, PLU-011 defines the operational score bands while this Procedure sets approval discipline.\n\nSection: 7. Credit-Score and Thin-File Exceptions\n\nCredit Governance requires the request, rationale, authority and outcome to remain reconstructable from the controlled record. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 7. Credit-Score and Thin-File Exceptions\n\nControl requirements\n\nSection: 7. Credit-Score and Thin-File Exceptions\n\n• A personal-loan score of 640–649 requires manual underwriting but is not an exception solely because the enterprise enhanced-review trigger is below 650.\n\nSection: 7. Credit-Score and Thin-File Exceptions\n\n• A personal-loan score of 620–639 is an E2 exception and requires at least CA3 approval in addition to manual underwriting.\n\nSection: 7. Credit-Score and Thin-File Exceptions"
+        },
+        {
+          "rank": 2,
+          "status": "RETAINED",
+          "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+          "section": "Appendix D — Credit Edge-Case Treatment",
+          "chunk_id": 74,
+          "dense_rank": 21,
+          "relevance_grade": 0,
+          "cross_encoder_score": 0.4656887650489807,
+          "text": "Table 7\nSection: Appendix D — Credit Edge-Case Treatment\n\nRow 1: Scenario: Strong income but poor recent credit history | Expected treatment: Enhanced review; numerical affordability does not cure adverse conduct | Primary record: Underwriting rationale\nRow 2: Scenario: High bureau score but unstable income | Expected treatment: Manual assessment of income stability; consider haircut or shorter tenor | Primary record: Income assessment\nRow 3: Scenario: DTI 46.2% with strong compensating factors | Expected treatment: E2 exception; Senior Credit Manager minimum | Primary record: Exception ID\nRow 4: Scenario: Undeclared existing loan found on bureau | Expected treatment: Recalculate DTI/FOIR; assess whether omission indicates fraud | Primary record: Obligation reconciliation\nRow 5: Scenario: Collateral valuation outside permitted age | Expected treatment: Refresh valuation before relying on collateral value | Primary record: Current valuation\nRow 6: Scenario: Loan exceeds approver's delegated amount | Expected treatment: Route to higher authority; do not split or stage to avoid authority | Primary record: Approval log"
+        },
+        {
+          "rank": 3,
+          "status": "RETAINED",
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "7. Credit-Score and Thin-File Exceptions",
+          "chunk_id": 23,
+          "dense_rank": 1,
+          "relevance_grade": 1,
+          "cross_encoder_score": 0.41245126724243164,
+          "text": "• A personal-loan score of 620–639 is an E2 exception and requires at least CA3 approval in addition to manual underwriting.\n\nSection: 7. Credit-Score and Thin-File Exceptions\n\n• A score below 620 is ineligible for standard personal loans unless a separately approved program expressly provides otherwise.\n\nSection: 7. Credit-Score and Thin-File Exceptions\n\n• Thin-file cases must use alternative evidence permitted by the product procedure; absence of a score is not a reason to invent an estimated score.\n\nSection: 7. Credit-Score and Thin-File Exceptions\n\n• Recent severe delinquency may make a case ineligible irrespective of a numerical score exception."
+        },
+        {
+          "rank": 4,
+          "status": "RETAINED",
+          "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+          "section": "Appendix B — Illustrative Credit and LTV Parameters",
+          "chunk_id": 72,
+          "dense_rank": 17,
+          "relevance_grade": 0,
+          "cross_encoder_score": 0.23822453618049622,
+          "text": "Table 5\nSection: Appendix B — Illustrative Credit and LTV Parameters\n\nRow 1: Parameter: Personal-loan DTI | Standard / trigger: ≤45% | Treatment: Standard policy limit\nRow 2: Parameter: Personal-loan DTI | Standard / trigger: 45.01%–48% | Treatment: Exception bands; manual underwriting\nRow 3: Parameter: Personal-loan DTI | Standard / trigger: >48% | Treatment: Outside normal standard; Head Credit Risk minimum if considered\nRow 4: Parameter: Personal-loan FOIR | Standard / trigger: ≤50% | Treatment: Ordinary standard\nRow 5: Parameter: Personal-loan FOIR | Standard / trigger: 50.01%–55% | Treatment: Heightened review\nRow 6: Parameter: Personal-loan FOIR | Standard / trigger: >55% | Treatment: Outside standard retail appetite\nRow 7: Parameter: General secured LTV | Standard / trigger: ≤80% | Treatment: Subject to collateral/product restrictions\nRow 8: Parameter: Higher-risk property LTV | Standard / trigger: ≤70% | Treatment: More restrictive collateral rule\nRow 9: Parameter: Approved intermediate property | Standard / trigger: ≤75% | Treatment: Only designated categories\nRow 10: Parameter: Used-vehicle LTV | Standard / trigger: ≤75% of approved valuation | Treatment: Product-specific\nRow 11: Parameter: New-vehicle LTV | Standard / trigger: ≤85% of eligible value | Treatment: Product-specific"
+        },
+        {
+          "rank": 5,
+          "status": "EXITED",
+          "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+          "section": "9. DTI, FOIR and Existing Obligations",
+          "chunk_id": 28,
+          "dense_rank": 12,
+          "relevance_grade": 0,
+          "cross_encoder_score": 0.19488820433616638,
+          "text": "Section: 9. DTI, FOIR and Existing Obligations\n\nDebt-service ratios shall be calculated from verified income and known recurring obligations. Underwriters must address differences between customer declarations, bureau liabilities and bank-statement evidence.\n\nSection: 9. DTI, FOIR and Existing Obligations\n\nCredit Risk expects documented judgement, clear ownership and evidence that can be reconstructed after the decision. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 9. DTI, FOIR and Existing Obligations\n\nControl requirements\n\nSection: 9. DTI, FOIR and Existing Obligations\n\n• Standard personal-loan DTI is capped at 45% under this Policy.\n\nSection: 9. DTI, FOIR and Existing Obligations\n\n• DTI from 45.01% to 48% may be considered only through the controlled exception bands defined in CEP-006 and PLU-011.\n\nSection: 9. DTI, FOIR and Existing Obligations\n\n• DTI above 48% is outside the normal personal-loan standard and requires at least Head of Credit Risk authority if any consideration is permitted.\n\nSection: 9. DTI, FOIR and Existing Obligations"
+        }
+      ],
+      "v2_top5": [
+        {
+          "rank": 1,
+          "status": "RETAINED",
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "7. Credit-Score and Thin-File Exceptions",
+          "chunk_id": 22,
+          "dense_rank": 3,
+          "relevance_grade": 2,
+          "cross_encoder_score": 0.5824303030967712,
+          "text": "Section: 7. Credit-Score and Thin-File Exceptions\n\nScore exceptions are product-specific because scorecards and approval pathways differ. For personal loans, PLU-011 defines the operational score bands while this Procedure sets approval discipline.\n\nSection: 7. Credit-Score and Thin-File Exceptions\n\nCredit Governance requires the request, rationale, authority and outcome to remain reconstructable from the controlled record. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 7. Credit-Score and Thin-File Exceptions\n\nControl requirements\n\nSection: 7. Credit-Score and Thin-File Exceptions\n\n• A personal-loan score of 640–649 requires manual underwriting but is not an exception solely because the enterprise enhanced-review trigger is below 650.\n\nSection: 7. Credit-Score and Thin-File Exceptions\n\n• A personal-loan score of 620–639 is an E2 exception and requires at least CA3 approval in addition to manual underwriting.\n\nSection: 7. Credit-Score and Thin-File Exceptions"
+        },
+        {
+          "rank": 2,
+          "status": "RETAINED",
+          "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+          "section": "Appendix D — Credit Edge-Case Treatment",
+          "chunk_id": 74,
+          "dense_rank": 21,
+          "relevance_grade": 0,
+          "cross_encoder_score": 0.4656887650489807,
+          "text": "Table 7\nSection: Appendix D — Credit Edge-Case Treatment\n\nRow 1: Scenario: Strong income but poor recent credit history | Expected treatment: Enhanced review; numerical affordability does not cure adverse conduct | Primary record: Underwriting rationale\nRow 2: Scenario: High bureau score but unstable income | Expected treatment: Manual assessment of income stability; consider haircut or shorter tenor | Primary record: Income assessment\nRow 3: Scenario: DTI 46.2% with strong compensating factors | Expected treatment: E2 exception; Senior Credit Manager minimum | Primary record: Exception ID\nRow 4: Scenario: Undeclared existing loan found on bureau | Expected treatment: Recalculate DTI/FOIR; assess whether omission indicates fraud | Primary record: Obligation reconciliation\nRow 5: Scenario: Collateral valuation outside permitted age | Expected treatment: Refresh valuation before relying on collateral value | Primary record: Current valuation\nRow 6: Scenario: Loan exceeds approver's delegated amount | Expected treatment: Route to higher authority; do not split or stage to avoid authority | Primary record: Approval log"
+        },
+        {
+          "rank": 3,
+          "status": "RETAINED",
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "7. Credit-Score and Thin-File Exceptions",
+          "chunk_id": 23,
+          "dense_rank": 1,
+          "relevance_grade": 1,
+          "cross_encoder_score": 0.41245126724243164,
+          "text": "• A personal-loan score of 620–639 is an E2 exception and requires at least CA3 approval in addition to manual underwriting.\n\nSection: 7. Credit-Score and Thin-File Exceptions\n\n• A score below 620 is ineligible for standard personal loans unless a separately approved program expressly provides otherwise.\n\nSection: 7. Credit-Score and Thin-File Exceptions\n\n• Thin-file cases must use alternative evidence permitted by the product procedure; absence of a score is not a reason to invent an estimated score.\n\nSection: 7. Credit-Score and Thin-File Exceptions\n\n• Recent severe delinquency may make a case ineligible irrespective of a numerical score exception."
+        },
+        {
+          "rank": 4,
+          "status": "RETAINED",
+          "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+          "section": "Appendix B — Illustrative Credit and LTV Parameters",
+          "chunk_id": 72,
+          "dense_rank": 17,
+          "relevance_grade": 0,
+          "cross_encoder_score": 0.23822453618049622,
+          "text": "Table 5\nSection: Appendix B — Illustrative Credit and LTV Parameters\n\nRow 1: Parameter: Personal-loan DTI | Standard / trigger: ≤45% | Treatment: Standard policy limit\nRow 2: Parameter: Personal-loan DTI | Standard / trigger: 45.01%–48% | Treatment: Exception bands; manual underwriting\nRow 3: Parameter: Personal-loan DTI | Standard / trigger: >48% | Treatment: Outside normal standard; Head Credit Risk minimum if considered\nRow 4: Parameter: Personal-loan FOIR | Standard / trigger: ≤50% | Treatment: Ordinary standard\nRow 5: Parameter: Personal-loan FOIR | Standard / trigger: 50.01%–55% | Treatment: Heightened review\nRow 6: Parameter: Personal-loan FOIR | Standard / trigger: >55% | Treatment: Outside standard retail appetite\nRow 7: Parameter: General secured LTV | Standard / trigger: ≤80% | Treatment: Subject to collateral/product restrictions\nRow 8: Parameter: Higher-risk property LTV | Standard / trigger: ≤70% | Treatment: More restrictive collateral rule\nRow 9: Parameter: Approved intermediate property | Standard / trigger: ≤75% | Treatment: Only designated categories\nRow 10: Parameter: Used-vehicle LTV | Standard / trigger: ≤75% of approved valuation | Treatment: Product-specific\nRow 11: Parameter: New-vehicle LTV | Standard / trigger: ≤85% of eligible value | Treatment: Product-specific"
+        },
+        {
+          "rank": 5,
+          "status": "ENTERED",
+          "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "section": "14. Manual Underwriting",
+          "chunk_id": 43,
+          "dense_rank": 29,
+          "relevance_grade": 1,
+          "cross_encoder_score": 0.20144760608673096,
+          "text": "Section: 14. Manual Underwriting\n\nManual underwriting applies where the product requires judgement, the case falls outside straight-through criteria or a material discrepancy needs resolution.\n\nSection: 14. Manual Underwriting\n\nOrigination teams are expected to preserve a clear stage-by-stage record and to return incomplete or changed cases to the correct control owner rather than work around the workflow. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 14. Manual Underwriting\n\nControl requirements\n\nSection: 14. Manual Underwriting\n\n• Underwriters shall consider income stability, obligations, bureau history, requested structure, fraud flags and any material adverse information.\n\nSection: 14. Manual Underwriting\n\n• Manual review must not treat automated decline as an error merely because a sales team requests reconsideration.\n\nSection: 14. Manual Underwriting\n\n• Where an exception is proposed, the underwriter shall identify the rule and initiate CEP-006 before approval.\n\nSection: 14. Manual Underwriting"
+        }
+      ],
+      "retained_chunks": [
+        {
+          "rank": 1,
+          "status": "RETAINED",
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "7. Credit-Score and Thin-File Exceptions",
+          "chunk_id": 22,
+          "dense_rank": 3,
+          "relevance_grade": 2,
+          "cross_encoder_score": 0.6386374831199646,
+          "text": "Section: 7. Credit-Score and Thin-File Exceptions\n\nScore exceptions are product-specific because scorecards and approval pathways differ. For personal loans, PLU-011 defines the operational score bands while this Procedure sets approval discipline.\n\nSection: 7. Credit-Score and Thin-File Exceptions\n\nCredit Governance requires the request, rationale, authority and outcome to remain reconstructable from the controlled record. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 7. Credit-Score and Thin-File Exceptions\n\nControl requirements\n\nSection: 7. Credit-Score and Thin-File Exceptions\n\n• A personal-loan score of 640–649 requires manual underwriting but is not an exception solely because the enterprise enhanced-review trigger is below 650.\n\nSection: 7. Credit-Score and Thin-File Exceptions\n\n• A personal-loan score of 620–639 is an E2 exception and requires at least CA3 approval in addition to manual underwriting.\n\nSection: 7. Credit-Score and Thin-File Exceptions",
+          "other_rank": 1,
+          "rank_change": 0,
+          "other_cross_encoder_score": 0.5824303030967712,
+          "score_change": -0.056207
+        },
+        {
+          "rank": 2,
+          "status": "RETAINED",
+          "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+          "section": "Appendix D — Credit Edge-Case Treatment",
+          "chunk_id": 74,
+          "dense_rank": 21,
+          "relevance_grade": 0,
+          "cross_encoder_score": 0.4656887650489807,
+          "text": "Table 7\nSection: Appendix D — Credit Edge-Case Treatment\n\nRow 1: Scenario: Strong income but poor recent credit history | Expected treatment: Enhanced review; numerical affordability does not cure adverse conduct | Primary record: Underwriting rationale\nRow 2: Scenario: High bureau score but unstable income | Expected treatment: Manual assessment of income stability; consider haircut or shorter tenor | Primary record: Income assessment\nRow 3: Scenario: DTI 46.2% with strong compensating factors | Expected treatment: E2 exception; Senior Credit Manager minimum | Primary record: Exception ID\nRow 4: Scenario: Undeclared existing loan found on bureau | Expected treatment: Recalculate DTI/FOIR; assess whether omission indicates fraud | Primary record: Obligation reconciliation\nRow 5: Scenario: Collateral valuation outside permitted age | Expected treatment: Refresh valuation before relying on collateral value | Primary record: Current valuation\nRow 6: Scenario: Loan exceeds approver's delegated amount | Expected treatment: Route to higher authority; do not split or stage to avoid authority | Primary record: Approval log",
+          "other_rank": 2,
+          "rank_change": 0,
+          "other_cross_encoder_score": 0.4656887650489807,
+          "score_change": 0.0
+        },
+        {
+          "rank": 3,
+          "status": "RETAINED",
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "7. Credit-Score and Thin-File Exceptions",
+          "chunk_id": 23,
+          "dense_rank": 1,
+          "relevance_grade": 1,
+          "cross_encoder_score": 0.41245126724243164,
+          "text": "• A personal-loan score of 620–639 is an E2 exception and requires at least CA3 approval in addition to manual underwriting.\n\nSection: 7. Credit-Score and Thin-File Exceptions\n\n• A score below 620 is ineligible for standard personal loans unless a separately approved program expressly provides otherwise.\n\nSection: 7. Credit-Score and Thin-File Exceptions\n\n• Thin-file cases must use alternative evidence permitted by the product procedure; absence of a score is not a reason to invent an estimated score.\n\nSection: 7. Credit-Score and Thin-File Exceptions\n\n• Recent severe delinquency may make a case ineligible irrespective of a numerical score exception.",
+          "other_rank": 3,
+          "rank_change": 0,
+          "other_cross_encoder_score": 0.41245126724243164,
+          "score_change": 0.0
+        },
+        {
+          "rank": 4,
+          "status": "RETAINED",
+          "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+          "section": "Appendix B — Illustrative Credit and LTV Parameters",
+          "chunk_id": 72,
+          "dense_rank": 17,
+          "relevance_grade": 0,
+          "cross_encoder_score": 0.23822453618049622,
+          "text": "Table 5\nSection: Appendix B — Illustrative Credit and LTV Parameters\n\nRow 1: Parameter: Personal-loan DTI | Standard / trigger: ≤45% | Treatment: Standard policy limit\nRow 2: Parameter: Personal-loan DTI | Standard / trigger: 45.01%–48% | Treatment: Exception bands; manual underwriting\nRow 3: Parameter: Personal-loan DTI | Standard / trigger: >48% | Treatment: Outside normal standard; Head Credit Risk minimum if considered\nRow 4: Parameter: Personal-loan FOIR | Standard / trigger: ≤50% | Treatment: Ordinary standard\nRow 5: Parameter: Personal-loan FOIR | Standard / trigger: 50.01%–55% | Treatment: Heightened review\nRow 6: Parameter: Personal-loan FOIR | Standard / trigger: >55% | Treatment: Outside standard retail appetite\nRow 7: Parameter: General secured LTV | Standard / trigger: ≤80% | Treatment: Subject to collateral/product restrictions\nRow 8: Parameter: Higher-risk property LTV | Standard / trigger: ≤70% | Treatment: More restrictive collateral rule\nRow 9: Parameter: Approved intermediate property | Standard / trigger: ≤75% | Treatment: Only designated categories\nRow 10: Parameter: Used-vehicle LTV | Standard / trigger: ≤75% of approved valuation | Treatment: Product-specific\nRow 11: Parameter: New-vehicle LTV | Standard / trigger: ≤85% of eligible value | Treatment: Product-specific",
+          "other_rank": 4,
+          "rank_change": 0,
+          "other_cross_encoder_score": 0.23822453618049622,
+          "score_change": 0.0
+        }
+      ],
+      "entered_chunks": [
+        {
+          "rank": 5,
+          "status": "ENTERED",
+          "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "section": "14. Manual Underwriting",
+          "chunk_id": 43,
+          "dense_rank": 29,
+          "relevance_grade": 1,
+          "cross_encoder_score": 0.20144760608673096,
+          "text": "Section: 14. Manual Underwriting\n\nManual underwriting applies where the product requires judgement, the case falls outside straight-through criteria or a material discrepancy needs resolution.\n\nSection: 14. Manual Underwriting\n\nOrigination teams are expected to preserve a clear stage-by-stage record and to return incomplete or changed cases to the correct control owner rather than work around the workflow. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 14. Manual Underwriting\n\nControl requirements\n\nSection: 14. Manual Underwriting\n\n• Underwriters shall consider income stability, obligations, bureau history, requested structure, fraud flags and any material adverse information.\n\nSection: 14. Manual Underwriting\n\n• Manual review must not treat automated decline as an error merely because a sales team requests reconsideration.\n\nSection: 14. Manual Underwriting\n\n• Where an exception is proposed, the underwriter shall identify the rule and initiate CEP-006 before approval.\n\nSection: 14. Manual Underwriting"
+        }
+      ],
+      "exited_chunks": [
+        {
+          "rank": 5,
+          "status": "EXITED",
+          "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+          "section": "9. DTI, FOIR and Existing Obligations",
+          "chunk_id": 28,
+          "dense_rank": 12,
+          "relevance_grade": 0,
+          "cross_encoder_score": 0.19488820433616638,
+          "text": "Section: 9. DTI, FOIR and Existing Obligations\n\nDebt-service ratios shall be calculated from verified income and known recurring obligations. Underwriters must address differences between customer declarations, bureau liabilities and bank-statement evidence.\n\nSection: 9. DTI, FOIR and Existing Obligations\n\nCredit Risk expects documented judgement, clear ownership and evidence that can be reconstructed after the decision. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 9. DTI, FOIR and Existing Obligations\n\nControl requirements\n\nSection: 9. DTI, FOIR and Existing Obligations\n\n• Standard personal-loan DTI is capped at 45% under this Policy.\n\nSection: 9. DTI, FOIR and Existing Obligations\n\n• DTI from 45.01% to 48% may be considered only through the controlled exception bands defined in CEP-006 and PLU-011.\n\nSection: 9. DTI, FOIR and Existing Obligations\n\n• DTI above 48% is outside the normal personal-loan standard and requires at least Head of Credit Risk authority if any consideration is permitted.\n\nSection: 9. DTI, FOIR and Existing Obligations"
+        }
+      ],
+      "diagnostics": {
+        "grade2_chunks_displaced": 0,
+        "grade0_chunks_entering": 0,
+        "grade2_chunks_entering": 0,
+        "potential_relevance_regression": false,
+        "displaced_grade2_chunk_ids": [],
+        "incoming_grade0_chunk_ids": []
+      }
+    },
+    {
+      "question_id": "HO-007",
+      "question": "Can a CA1 approver approve a personal loan of ₹9 lakh for a Risk Grade 4 applicant, and what additional restriction applies?",
+      "original_ndcg": 0.754644,
+      "v2_ndcg": 0.803306,
+      "ndcg_delta": 0.048662,
+      "top5_overlap": 5,
+      "entered_count": 0,
+      "exited_count": 0,
+      "original_top5_grade_sum": 7,
+      "v2_top5_grade_sum": 7,
+      "top5_grade_sum_delta": 0,
+      "original_top5": [
+        {
+          "rank": 1,
+          "status": "RETAINED",
+          "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+          "section": "4. Personal Loan Authority",
+          "chunk_id": 13,
+          "dense_rank": 1,
+          "relevance_grade": 2,
+          "cross_encoder_score": 0.9129394292831421,
+          "text": "Section: 4. Personal Loan Authority\n\nStandard personal loans retain the general CA1 and CA2 retail limits but remain subject to the product cap and any elevated authority triggered by risk or exception status.\n\nSection: 4. Personal Loan Authority\n\nAuthority administration treats the controlled schedule as the source of decision rights; workflow permissions are supporting evidence only. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 4. Personal Loan Authority\n\nControl requirements\n\nSection: 4. Personal Loan Authority\n\n• CA1 may approve standard personal loans up to ₹10 lakh.\n\nSection: 4. Personal Loan Authority\n\n• CA2 may approve standard personal loans up to the standard product cap of ₹20 lakh.\n\nSection: 4. Personal Loan Authority\n\n• CA3 and above may approve within their general monetary limit only where a separately approved personal-loan program permits an amount above ₹20 lakh; the standard product does not.\n\nSection: 4. Personal Loan Authority\n\n• DTI exceptions, low-score exceptions and Risk Grade 4 cases may require a higher authority than the amount alone."
+        },
+        {
+          "rank": 2,
+          "status": "RETAINED",
+          "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+          "section": "Appendix C — Approval Examples",
+          "chunk_id": 55,
+          "dense_rank": 2,
+          "relevance_grade": 0,
+          "cross_encoder_score": 0.8284222483634949,
+          "text": "Table 6\nSection: Appendix C — Approval Examples\n\nRow 1: Case: ₹9L standard personal loan, Risk Grade 2 | Required authority: CA1\nRow 2: Case: ₹9L new-vehicle loan | Required authority: CA2 because CA1 vehicle cap is ₹8L\nRow 3: Case: ₹7L used-vehicle loan | Required authority: CA2 because CA1 used-vehicle cap is ₹6L\nRow 4: Case: ₹8L SME facility | Required authority: CA2 because CA1 SME cap is ₹5L\nRow 5: Case: ₹8L PL at 46.0% DTI | Required authority: CA4 due DTI exception, despite low amount\nRow 6: Case: ₹15L PL score 635 | Required authority: CA3 minimum for score exception; amount also within CA2, so CA3 governs\nRow 7: Case: ₹30L standard personal loan under ordinary product | Required authority: Not approvable under standard ₹20L product cap merely by using CA3"
+        },
+        {
+          "rank": 3,
+          "status": "RETAINED",
+          "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+          "section": "13. Credit Approval and Delegated Authority",
+          "chunk_id": 40,
+          "dense_rank": 3,
+          "relevance_grade": 2,
+          "cross_encoder_score": 0.8269155025482178,
+          "text": "Section: 13. Credit Approval and Delegated Authority\n\nCredit decisions must be made by an officer or committee holding sufficient delegated authority for the product, amount, risk grade and exception status. Authority is personal to the designated role and remains subject to restrictions stated in CDAS-007.\n\nSection: 13. Credit Approval and Delegated Authority\n\nCredit Risk expects documented judgement, clear ownership and evidence that can be reconstructed after the decision. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 13. Credit Approval and Delegated Authority\n\nControl requirements\n\nSection: 13. Credit Approval and Delegated Authority\n\n• CA1 may approve standard personal loans up to ₹10 lakh but is limited to ₹8 lakh for new-vehicle finance, ₹6 lakh for used-vehicle finance and ₹5 lakh for SME lending.\n\nSection: 13. Credit Approval and Delegated Authority\n\n• CA2 may approve standard personal loans up to ₹20 lakh; higher amounts require progressively senior authority even if system access permits entry.\n\nSection: 13. Credit Approval and Delegated Authority"
+        },
+        {
+          "rank": 4,
+          "status": "RETAINED",
+          "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+          "section": "3. General Retail Monetary Authority",
+          "chunk_id": 10,
+          "dense_rank": 19,
+          "relevance_grade": 1,
+          "cross_encoder_score": 0.6283236145973206,
+          "text": "Section: 3. General Retail Monetary Authority\n\nThe general retail limits are the upper bounds for standard transactions where no lower product limit, risk-grade restriction or exception requirement applies.\n\nSection: 3. General Retail Monetary Authority\n\nAuthority administration treats the controlled schedule as the source of decision rights; workflow permissions are supporting evidence only. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 3. General Retail Monetary Authority\n\nControl requirements\n\nSection: 3. General Retail Monetary Authority\n\n• CA1 general retail limit is ₹10 lakh.\n\nSection: 3. General Retail Monetary Authority\n\n• CA2 general retail limit is ₹20 lakh.\n\nSection: 3. General Retail Monetary Authority\n\n• CA3 general retail limit is ₹35 lakh.\n\nSection: 3. General Retail Monetary Authority\n\n• CA4 general retail limit is ₹50 lakh.\n\nSection: 3. General Retail Monetary Authority\n\n• CA5 may approve aggregate retail exposure up to ₹1 crore, subject to product and concentration rules.\n\nSection: 3. General Retail Monetary Authority"
+        },
+        {
+          "rank": 5,
+          "status": "RETAINED",
+          "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+          "section": "7. Risk-Grade Restrictions",
+          "chunk_id": 22,
+          "dense_rank": 11,
+          "relevance_grade": 2,
+          "cross_encoder_score": 0.5301303863525391,
+          "text": "Section: 7. Risk-Grade Restrictions\n\nRisk grade can reduce otherwise available monetary authority. These overlays are intended to prevent elevated-risk cases from being approved solely because the amount is small.\n\nSection: 7. Risk-Grade Restrictions\n\nAuthority administration treats the controlled schedule as the source of decision rights; workflow permissions are supporting evidence only. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 7. Risk-Grade Restrictions\n\nControl requirements\n\nSection: 7. Risk-Grade Restrictions\n\n• Risk Grades 1–3 may follow ordinary monetary authority subject to product criteria.\n\nSection: 7. Risk-Grade Restrictions\n\n• Risk Grade 4 requires at least CA3 for new standard retail lending and may require CA4 under a product procedure.\n\nSection: 7. Risk-Grade Restrictions\n\n• Risk Grade 5 is normally ineligible for standard new lending and cannot be approved merely by escalating monetary authority.\n\nSection: 7. Risk-Grade Restrictions\n\n• A manual downgrade in risk grade that would reduce authority must be applied before approval."
+        }
+      ],
+      "v2_top5": [
+        {
+          "rank": 1,
+          "status": "RETAINED",
+          "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+          "section": "4. Personal Loan Authority",
+          "chunk_id": 13,
+          "dense_rank": 1,
+          "relevance_grade": 2,
+          "cross_encoder_score": 0.8673816323280334,
+          "text": "Section: 4. Personal Loan Authority\n\nStandard personal loans retain the general CA1 and CA2 retail limits but remain subject to the product cap and any elevated authority triggered by risk or exception status.\n\nSection: 4. Personal Loan Authority\n\nAuthority administration treats the controlled schedule as the source of decision rights; workflow permissions are supporting evidence only. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 4. Personal Loan Authority\n\nControl requirements\n\nSection: 4. Personal Loan Authority\n\n• CA1 may approve standard personal loans up to ₹10 lakh.\n\nSection: 4. Personal Loan Authority\n\n• CA2 may approve standard personal loans up to the standard product cap of ₹20 lakh.\n\nSection: 4. Personal Loan Authority\n\n• CA3 and above may approve within their general monetary limit only where a separately approved personal-loan program permits an amount above ₹20 lakh; the standard product does not.\n\nSection: 4. Personal Loan Authority\n\n• DTI exceptions, low-score exceptions and Risk Grade 4 cases may require a higher authority than the amount alone."
+        },
+        {
+          "rank": 2,
+          "status": "RETAINED",
+          "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+          "section": "13. Credit Approval and Delegated Authority",
+          "chunk_id": 40,
+          "dense_rank": 3,
+          "relevance_grade": 2,
+          "cross_encoder_score": 0.8624228835105896,
+          "text": "Section: 13. Credit Approval and Delegated Authority\n\nCredit decisions must be made by an officer or committee holding sufficient delegated authority for the product, amount, risk grade and exception status. Authority is personal to the designated role and remains subject to restrictions stated in CDAS-007.\n\nSection: 13. Credit Approval and Delegated Authority\n\nCredit Risk expects documented judgement, clear ownership and evidence that can be reconstructed after the decision. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 13. Credit Approval and Delegated Authority\n\nControl requirements\n\nSection: 13. Credit Approval and Delegated Authority\n\n• CA1 may approve standard personal loans up to ₹10 lakh but is limited to ₹8 lakh for new-vehicle finance, ₹6 lakh for used-vehicle finance and ₹5 lakh for SME lending.\n\nSection: 13. Credit Approval and Delegated Authority\n\n• CA2 may approve standard personal loans up to ₹20 lakh; higher amounts require progressively senior authority even if system access permits entry.\n\nSection: 13. Credit Approval and Delegated Authority"
+        },
+        {
+          "rank": 3,
+          "status": "RETAINED",
+          "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+          "section": "Appendix C — Approval Examples",
+          "chunk_id": 55,
+          "dense_rank": 2,
+          "relevance_grade": 0,
+          "cross_encoder_score": 0.8284222483634949,
+          "text": "Table 6\nSection: Appendix C — Approval Examples\n\nRow 1: Case: ₹9L standard personal loan, Risk Grade 2 | Required authority: CA1\nRow 2: Case: ₹9L new-vehicle loan | Required authority: CA2 because CA1 vehicle cap is ₹8L\nRow 3: Case: ₹7L used-vehicle loan | Required authority: CA2 because CA1 used-vehicle cap is ₹6L\nRow 4: Case: ₹8L SME facility | Required authority: CA2 because CA1 SME cap is ₹5L\nRow 5: Case: ₹8L PL at 46.0% DTI | Required authority: CA4 due DTI exception, despite low amount\nRow 6: Case: ₹15L PL score 635 | Required authority: CA3 minimum for score exception; amount also within CA2, so CA3 governs\nRow 7: Case: ₹30L standard personal loan under ordinary product | Required authority: Not approvable under standard ₹20L product cap merely by using CA3"
+        },
+        {
+          "rank": 4,
+          "status": "RETAINED",
+          "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+          "section": "3. General Retail Monetary Authority",
+          "chunk_id": 10,
+          "dense_rank": 19,
+          "relevance_grade": 1,
+          "cross_encoder_score": 0.6072253584861755,
+          "text": "Section: 3. General Retail Monetary Authority\n\nThe general retail limits are the upper bounds for standard transactions where no lower product limit, risk-grade restriction or exception requirement applies.\n\nSection: 3. General Retail Monetary Authority\n\nAuthority administration treats the controlled schedule as the source of decision rights; workflow permissions are supporting evidence only. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 3. General Retail Monetary Authority\n\nControl requirements\n\nSection: 3. General Retail Monetary Authority\n\n• CA1 general retail limit is ₹10 lakh.\n\nSection: 3. General Retail Monetary Authority\n\n• CA2 general retail limit is ₹20 lakh.\n\nSection: 3. General Retail Monetary Authority\n\n• CA3 general retail limit is ₹35 lakh.\n\nSection: 3. General Retail Monetary Authority\n\n• CA4 general retail limit is ₹50 lakh.\n\nSection: 3. General Retail Monetary Authority\n\n• CA5 may approve aggregate retail exposure up to ₹1 crore, subject to product and concentration rules.\n\nSection: 3. General Retail Monetary Authority"
+        },
+        {
+          "rank": 5,
+          "status": "RETAINED",
+          "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+          "section": "7. Risk-Grade Restrictions",
+          "chunk_id": 22,
+          "dense_rank": 11,
+          "relevance_grade": 2,
+          "cross_encoder_score": 0.5349627733230591,
+          "text": "Section: 7. Risk-Grade Restrictions\n\nRisk grade can reduce otherwise available monetary authority. These overlays are intended to prevent elevated-risk cases from being approved solely because the amount is small.\n\nSection: 7. Risk-Grade Restrictions\n\nAuthority administration treats the controlled schedule as the source of decision rights; workflow permissions are supporting evidence only. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 7. Risk-Grade Restrictions\n\nControl requirements\n\nSection: 7. Risk-Grade Restrictions\n\n• Risk Grades 1–3 may follow ordinary monetary authority subject to product criteria.\n\nSection: 7. Risk-Grade Restrictions\n\n• Risk Grade 4 requires at least CA3 for new standard retail lending and may require CA4 under a product procedure.\n\nSection: 7. Risk-Grade Restrictions\n\n• Risk Grade 5 is normally ineligible for standard new lending and cannot be approved merely by escalating monetary authority.\n\nSection: 7. Risk-Grade Restrictions\n\n• A manual downgrade in risk grade that would reduce authority must be applied before approval."
+        }
+      ],
+      "retained_chunks": [
+        {
+          "rank": 1,
+          "status": "RETAINED",
+          "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+          "section": "4. Personal Loan Authority",
+          "chunk_id": 13,
+          "dense_rank": 1,
+          "relevance_grade": 2,
+          "cross_encoder_score": 0.9129394292831421,
+          "text": "Section: 4. Personal Loan Authority\n\nStandard personal loans retain the general CA1 and CA2 retail limits but remain subject to the product cap and any elevated authority triggered by risk or exception status.\n\nSection: 4. Personal Loan Authority\n\nAuthority administration treats the controlled schedule as the source of decision rights; workflow permissions are supporting evidence only. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 4. Personal Loan Authority\n\nControl requirements\n\nSection: 4. Personal Loan Authority\n\n• CA1 may approve standard personal loans up to ₹10 lakh.\n\nSection: 4. Personal Loan Authority\n\n• CA2 may approve standard personal loans up to the standard product cap of ₹20 lakh.\n\nSection: 4. Personal Loan Authority\n\n• CA3 and above may approve within their general monetary limit only where a separately approved personal-loan program permits an amount above ₹20 lakh; the standard product does not.\n\nSection: 4. Personal Loan Authority\n\n• DTI exceptions, low-score exceptions and Risk Grade 4 cases may require a higher authority than the amount alone.",
+          "other_rank": 1,
+          "rank_change": 0,
+          "other_cross_encoder_score": 0.8673816323280334,
+          "score_change": -0.045558
+        },
+        {
+          "rank": 2,
+          "status": "RETAINED",
+          "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+          "section": "Appendix C — Approval Examples",
+          "chunk_id": 55,
+          "dense_rank": 2,
+          "relevance_grade": 0,
+          "cross_encoder_score": 0.8284222483634949,
+          "text": "Table 6\nSection: Appendix C — Approval Examples\n\nRow 1: Case: ₹9L standard personal loan, Risk Grade 2 | Required authority: CA1\nRow 2: Case: ₹9L new-vehicle loan | Required authority: CA2 because CA1 vehicle cap is ₹8L\nRow 3: Case: ₹7L used-vehicle loan | Required authority: CA2 because CA1 used-vehicle cap is ₹6L\nRow 4: Case: ₹8L SME facility | Required authority: CA2 because CA1 SME cap is ₹5L\nRow 5: Case: ₹8L PL at 46.0% DTI | Required authority: CA4 due DTI exception, despite low amount\nRow 6: Case: ₹15L PL score 635 | Required authority: CA3 minimum for score exception; amount also within CA2, so CA3 governs\nRow 7: Case: ₹30L standard personal loan under ordinary product | Required authority: Not approvable under standard ₹20L product cap merely by using CA3",
+          "other_rank": 3,
+          "rank_change": 1,
+          "other_cross_encoder_score": 0.8284222483634949,
+          "score_change": 0.0
+        },
+        {
+          "rank": 3,
+          "status": "RETAINED",
+          "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+          "section": "13. Credit Approval and Delegated Authority",
+          "chunk_id": 40,
+          "dense_rank": 3,
+          "relevance_grade": 2,
+          "cross_encoder_score": 0.8269155025482178,
+          "text": "Section: 13. Credit Approval and Delegated Authority\n\nCredit decisions must be made by an officer or committee holding sufficient delegated authority for the product, amount, risk grade and exception status. Authority is personal to the designated role and remains subject to restrictions stated in CDAS-007.\n\nSection: 13. Credit Approval and Delegated Authority\n\nCredit Risk expects documented judgement, clear ownership and evidence that can be reconstructed after the decision. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 13. Credit Approval and Delegated Authority\n\nControl requirements\n\nSection: 13. Credit Approval and Delegated Authority\n\n• CA1 may approve standard personal loans up to ₹10 lakh but is limited to ₹8 lakh for new-vehicle finance, ₹6 lakh for used-vehicle finance and ₹5 lakh for SME lending.\n\nSection: 13. Credit Approval and Delegated Authority\n\n• CA2 may approve standard personal loans up to ₹20 lakh; higher amounts require progressively senior authority even if system access permits entry.\n\nSection: 13. Credit Approval and Delegated Authority",
+          "other_rank": 2,
+          "rank_change": -1,
+          "other_cross_encoder_score": 0.8624228835105896,
+          "score_change": 0.035507
+        },
+        {
+          "rank": 4,
+          "status": "RETAINED",
+          "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+          "section": "3. General Retail Monetary Authority",
+          "chunk_id": 10,
+          "dense_rank": 19,
+          "relevance_grade": 1,
+          "cross_encoder_score": 0.6283236145973206,
+          "text": "Section: 3. General Retail Monetary Authority\n\nThe general retail limits are the upper bounds for standard transactions where no lower product limit, risk-grade restriction or exception requirement applies.\n\nSection: 3. General Retail Monetary Authority\n\nAuthority administration treats the controlled schedule as the source of decision rights; workflow permissions are supporting evidence only. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 3. General Retail Monetary Authority\n\nControl requirements\n\nSection: 3. General Retail Monetary Authority\n\n• CA1 general retail limit is ₹10 lakh.\n\nSection: 3. General Retail Monetary Authority\n\n• CA2 general retail limit is ₹20 lakh.\n\nSection: 3. General Retail Monetary Authority\n\n• CA3 general retail limit is ₹35 lakh.\n\nSection: 3. General Retail Monetary Authority\n\n• CA4 general retail limit is ₹50 lakh.\n\nSection: 3. General Retail Monetary Authority\n\n• CA5 may approve aggregate retail exposure up to ₹1 crore, subject to product and concentration rules.\n\nSection: 3. General Retail Monetary Authority",
+          "other_rank": 4,
+          "rank_change": 0,
+          "other_cross_encoder_score": 0.6072253584861755,
+          "score_change": -0.021098
+        },
+        {
+          "rank": 5,
+          "status": "RETAINED",
+          "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+          "section": "7. Risk-Grade Restrictions",
+          "chunk_id": 22,
+          "dense_rank": 11,
+          "relevance_grade": 2,
+          "cross_encoder_score": 0.5301303863525391,
+          "text": "Section: 7. Risk-Grade Restrictions\n\nRisk grade can reduce otherwise available monetary authority. These overlays are intended to prevent elevated-risk cases from being approved solely because the amount is small.\n\nSection: 7. Risk-Grade Restrictions\n\nAuthority administration treats the controlled schedule as the source of decision rights; workflow permissions are supporting evidence only. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 7. Risk-Grade Restrictions\n\nControl requirements\n\nSection: 7. Risk-Grade Restrictions\n\n• Risk Grades 1–3 may follow ordinary monetary authority subject to product criteria.\n\nSection: 7. Risk-Grade Restrictions\n\n• Risk Grade 4 requires at least CA3 for new standard retail lending and may require CA4 under a product procedure.\n\nSection: 7. Risk-Grade Restrictions\n\n• Risk Grade 5 is normally ineligible for standard new lending and cannot be approved merely by escalating monetary authority.\n\nSection: 7. Risk-Grade Restrictions\n\n• A manual downgrade in risk grade that would reduce authority must be applied before approval.",
+          "other_rank": 5,
+          "rank_change": 0,
+          "other_cross_encoder_score": 0.5349627733230591,
+          "score_change": 0.004832
+        }
+      ],
+      "entered_chunks": [],
+      "exited_chunks": [],
+      "diagnostics": {
+        "grade2_chunks_displaced": 0,
+        "grade0_chunks_entering": 0,
+        "grade2_chunks_entering": 0,
+        "potential_relevance_regression": false,
+        "displaced_grade2_chunk_ids": [],
+        "incoming_grade0_chunk_ids": []
+      }
+    },
+    {
+      "question_id": "HO-015",
+      "question": "Why is a successful credit bureau identity match insufficient to satisfy the formal identity-verification requirement?",
+      "original_ndcg": 0.96394,
+      "v2_ndcg": 1.0,
+      "ndcg_delta": 0.03606,
+      "top5_overlap": 5,
+      "entered_count": 0,
+      "exited_count": 0,
+      "original_top5_grade_sum": 3,
+      "v2_top5_grade_sum": 3,
+      "top5_grade_sum_delta": 0,
+      "original_top5": [
+        {
+          "rank": 1,
+          "status": "RETAINED",
+          "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "section": "6. Identity and Address Verification Interface",
+          "chunk_id": 20,
+          "dense_rank": 1,
+          "relevance_grade": 2,
+          "cross_encoder_score": 0.9085578322410583,
+          "text": "• Material name, date-of-birth or address differences shall be flagged for KYC review.\n\nSection: 6. Identity and Address Verification Interface\n\n• A successful credit bureau match does not replace formal identity verification.\n\nSection: 6. Identity and Address Verification Interface\n\n• Non-face-to-face applications may require additional verification under the applicable onboarding procedure.\n\nSection: 6. Identity and Address Verification Interface\n\n• Unresolved identity discrepancies block disbursement even where credit approval is otherwise valid."
+        },
+        {
+          "rank": 2,
+          "status": "RETAINED",
+          "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "section": "9. Credit Bureau Verification",
+          "chunk_id": 28,
+          "dense_rank": 3,
+          "relevance_grade": 0,
+          "cross_encoder_score": 0.20304518938064575,
+          "text": "Section: 9. Credit Bureau Verification\n\nA current bureau check shall be obtained where required by the product and matched to the applicant using approved identity attributes.\n\nSection: 9. Credit Bureau Verification\n\nOrigination teams are expected to preserve a clear stage-by-stage record and to return incomplete or changed cases to the correct control owner rather than work around the workflow. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 9. Credit Bureau Verification\n\nControl requirements\n\nSection: 9. Credit Bureau Verification\n\n• Capture bureau score, enquiry date, material liabilities, delinquencies and adverse history.\n\nSection: 9. Credit Bureau Verification\n\n• Bureau score below enterprise or product thresholds shall follow the applicable enhanced-review or exception route.\n\nSection: 9. Credit Bureau Verification\n\n• Discrepancies between bureau liabilities and declared obligations shall be resolved before affordability is finalized.\n\nSection: 9. Credit Bureau Verification"
+        },
+        {
+          "rank": 3,
+          "status": "RETAINED",
+          "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "section": "Appendix B — Core Documentation Reference",
+          "chunk_id": 84,
+          "dense_rank": 5,
+          "relevance_grade": 1,
+          "cross_encoder_score": 0.17416450381278992,
+          "text": "Table 5\nSection: Appendix B — Core Documentation Reference\n\nRow 1: Evidence category: Identity | Typical evidence / status: Approved identity/KYC evidence | Key caution: Bureau match alone is not identity verification\nRow 2: Evidence category: Income | Typical evidence / status: Salary evidence, bank credits, business documents | Key caution: Use verified/eligible income, not unsupported declarations\nRow 3: Evidence category: Bank conduct | Typical evidence / status: Bank statements / approved digital analysis | Key caution: Investigate obligations and unexplained patterns\nRow 4: Evidence category: Credit bureau | Typical evidence / status: Current bureau report | Key caution: Resolve undisclosed liabilities and material discrepancies\nRow 5: Evidence category: Collateral | Typical evidence / status: Valuation/security docs where relevant | Key caution: Collateral is secondary to repayment capacity\nRow 6: Evidence category: Fraud | Typical evidence / status: Fraud-screen result / case clearance | Key caution: High score does not override fraud concern\nRow 7: Evidence category: Exceptions | Typical evidence / status: CEP-006 approval | Key caution: Must be prospective and within authority"
+        },
+        {
+          "rank": 4,
+          "status": "RETAINED",
+          "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+          "section": "7. Credit Bureau and Credit Score Requirements",
+          "chunk_id": 23,
+          "dense_rank": 2,
+          "relevance_grade": 0,
+          "cross_encoder_score": 0.05484108254313469,
+          "text": "Section: 7. Credit Bureau and Credit Score Requirements\n\n• Absence of a score or a thin-file result requires alternative evidence and manual review where the product permits such customers.\n\nSection: 7. Credit Bureau and Credit Score Requirements\n\n• Bureau data shall be matched to the applicant using approved identity controls and material discrepancies investigated.\n\nSection: 7. Credit Bureau and Credit Score Requirements\n\n• A score obtained outside the product's permitted freshness period shall be refreshed before final decision."
+        },
+        {
+          "rank": 5,
+          "status": "RETAINED",
+          "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "section": "9. Credit Bureau Verification",
+          "chunk_id": 29,
+          "dense_rank": 4,
+          "relevance_grade": 0,
+          "cross_encoder_score": 0.010581480339169502,
+          "text": "• Discrepancies between bureau liabilities and declared obligations shall be resolved before affordability is finalized.\n\nSection: 9. Credit Bureau Verification\n\n• Multiple recent enquiries or concurrent Northstar applications shall be reviewed for leverage or fraud concerns.\n\nSection: 9. Credit Bureau Verification\n\n• A fresh bureau check may be required where approval validity expires or material time passes before disbursement."
+        }
+      ],
+      "v2_top5": [
+        {
+          "rank": 1,
+          "status": "RETAINED",
+          "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "section": "6. Identity and Address Verification Interface",
+          "chunk_id": 20,
+          "dense_rank": 1,
+          "relevance_grade": 2,
+          "cross_encoder_score": 0.9085578322410583,
+          "text": "• Material name, date-of-birth or address differences shall be flagged for KYC review.\n\nSection: 6. Identity and Address Verification Interface\n\n• A successful credit bureau match does not replace formal identity verification.\n\nSection: 6. Identity and Address Verification Interface\n\n• Non-face-to-face applications may require additional verification under the applicable onboarding procedure.\n\nSection: 6. Identity and Address Verification Interface\n\n• Unresolved identity discrepancies block disbursement even where credit approval is otherwise valid."
+        },
+        {
+          "rank": 2,
+          "status": "RETAINED",
+          "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "section": "Appendix B — Core Documentation Reference",
+          "chunk_id": 84,
+          "dense_rank": 5,
+          "relevance_grade": 1,
+          "cross_encoder_score": 0.17416450381278992,
+          "text": "Table 5\nSection: Appendix B — Core Documentation Reference\n\nRow 1: Evidence category: Identity | Typical evidence / status: Approved identity/KYC evidence | Key caution: Bureau match alone is not identity verification\nRow 2: Evidence category: Income | Typical evidence / status: Salary evidence, bank credits, business documents | Key caution: Use verified/eligible income, not unsupported declarations\nRow 3: Evidence category: Bank conduct | Typical evidence / status: Bank statements / approved digital analysis | Key caution: Investigate obligations and unexplained patterns\nRow 4: Evidence category: Credit bureau | Typical evidence / status: Current bureau report | Key caution: Resolve undisclosed liabilities and material discrepancies\nRow 5: Evidence category: Collateral | Typical evidence / status: Valuation/security docs where relevant | Key caution: Collateral is secondary to repayment capacity\nRow 6: Evidence category: Fraud | Typical evidence / status: Fraud-screen result / case clearance | Key caution: High score does not override fraud concern\nRow 7: Evidence category: Exceptions | Typical evidence / status: CEP-006 approval | Key caution: Must be prospective and within authority"
+        },
+        {
+          "rank": 3,
+          "status": "RETAINED",
+          "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "section": "9. Credit Bureau Verification",
+          "chunk_id": 28,
+          "dense_rank": 3,
+          "relevance_grade": 0,
+          "cross_encoder_score": 0.16172070801258087,
+          "text": "Section: 9. Credit Bureau Verification\n\nA current bureau check shall be obtained where required by the product and matched to the applicant using approved identity attributes.\n\nSection: 9. Credit Bureau Verification\n\nOrigination teams are expected to preserve a clear stage-by-stage record and to return incomplete or changed cases to the correct control owner rather than work around the workflow. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 9. Credit Bureau Verification\n\nControl requirements\n\nSection: 9. Credit Bureau Verification\n\n• Capture bureau score, enquiry date, material liabilities, delinquencies and adverse history.\n\nSection: 9. Credit Bureau Verification\n\n• Bureau score below enterprise or product thresholds shall follow the applicable enhanced-review or exception route.\n\nSection: 9. Credit Bureau Verification\n\n• Discrepancies between bureau liabilities and declared obligations shall be resolved before affordability is finalized.\n\nSection: 9. Credit Bureau Verification"
+        },
+        {
+          "rank": 4,
+          "status": "RETAINED",
+          "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+          "section": "7. Credit Bureau and Credit Score Requirements",
+          "chunk_id": 23,
+          "dense_rank": 2,
+          "relevance_grade": 0,
+          "cross_encoder_score": 0.05484108254313469,
+          "text": "Section: 7. Credit Bureau and Credit Score Requirements\n\n• Absence of a score or a thin-file result requires alternative evidence and manual review where the product permits such customers.\n\nSection: 7. Credit Bureau and Credit Score Requirements\n\n• Bureau data shall be matched to the applicant using approved identity controls and material discrepancies investigated.\n\nSection: 7. Credit Bureau and Credit Score Requirements\n\n• A score obtained outside the product's permitted freshness period shall be refreshed before final decision."
+        },
+        {
+          "rank": 5,
+          "status": "RETAINED",
+          "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "section": "9. Credit Bureau Verification",
+          "chunk_id": 29,
+          "dense_rank": 4,
+          "relevance_grade": 0,
+          "cross_encoder_score": 0.010581480339169502,
+          "text": "• Discrepancies between bureau liabilities and declared obligations shall be resolved before affordability is finalized.\n\nSection: 9. Credit Bureau Verification\n\n• Multiple recent enquiries or concurrent Northstar applications shall be reviewed for leverage or fraud concerns.\n\nSection: 9. Credit Bureau Verification\n\n• A fresh bureau check may be required where approval validity expires or material time passes before disbursement."
+        }
+      ],
+      "retained_chunks": [
+        {
+          "rank": 1,
+          "status": "RETAINED",
+          "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "section": "6. Identity and Address Verification Interface",
+          "chunk_id": 20,
+          "dense_rank": 1,
+          "relevance_grade": 2,
+          "cross_encoder_score": 0.9085578322410583,
+          "text": "• Material name, date-of-birth or address differences shall be flagged for KYC review.\n\nSection: 6. Identity and Address Verification Interface\n\n• A successful credit bureau match does not replace formal identity verification.\n\nSection: 6. Identity and Address Verification Interface\n\n• Non-face-to-face applications may require additional verification under the applicable onboarding procedure.\n\nSection: 6. Identity and Address Verification Interface\n\n• Unresolved identity discrepancies block disbursement even where credit approval is otherwise valid.",
+          "other_rank": 1,
+          "rank_change": 0,
+          "other_cross_encoder_score": 0.9085578322410583,
+          "score_change": 0.0
+        },
+        {
+          "rank": 2,
+          "status": "RETAINED",
+          "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "section": "9. Credit Bureau Verification",
+          "chunk_id": 28,
+          "dense_rank": 3,
+          "relevance_grade": 0,
+          "cross_encoder_score": 0.20304518938064575,
+          "text": "Section: 9. Credit Bureau Verification\n\nA current bureau check shall be obtained where required by the product and matched to the applicant using approved identity attributes.\n\nSection: 9. Credit Bureau Verification\n\nOrigination teams are expected to preserve a clear stage-by-stage record and to return incomplete or changed cases to the correct control owner rather than work around the workflow. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 9. Credit Bureau Verification\n\nControl requirements\n\nSection: 9. Credit Bureau Verification\n\n• Capture bureau score, enquiry date, material liabilities, delinquencies and adverse history.\n\nSection: 9. Credit Bureau Verification\n\n• Bureau score below enterprise or product thresholds shall follow the applicable enhanced-review or exception route.\n\nSection: 9. Credit Bureau Verification\n\n• Discrepancies between bureau liabilities and declared obligations shall be resolved before affordability is finalized.\n\nSection: 9. Credit Bureau Verification",
+          "other_rank": 3,
+          "rank_change": 1,
+          "other_cross_encoder_score": 0.16172070801258087,
+          "score_change": -0.041324
+        },
+        {
+          "rank": 3,
+          "status": "RETAINED",
+          "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "section": "Appendix B — Core Documentation Reference",
+          "chunk_id": 84,
+          "dense_rank": 5,
+          "relevance_grade": 1,
+          "cross_encoder_score": 0.17416450381278992,
+          "text": "Table 5\nSection: Appendix B — Core Documentation Reference\n\nRow 1: Evidence category: Identity | Typical evidence / status: Approved identity/KYC evidence | Key caution: Bureau match alone is not identity verification\nRow 2: Evidence category: Income | Typical evidence / status: Salary evidence, bank credits, business documents | Key caution: Use verified/eligible income, not unsupported declarations\nRow 3: Evidence category: Bank conduct | Typical evidence / status: Bank statements / approved digital analysis | Key caution: Investigate obligations and unexplained patterns\nRow 4: Evidence category: Credit bureau | Typical evidence / status: Current bureau report | Key caution: Resolve undisclosed liabilities and material discrepancies\nRow 5: Evidence category: Collateral | Typical evidence / status: Valuation/security docs where relevant | Key caution: Collateral is secondary to repayment capacity\nRow 6: Evidence category: Fraud | Typical evidence / status: Fraud-screen result / case clearance | Key caution: High score does not override fraud concern\nRow 7: Evidence category: Exceptions | Typical evidence / status: CEP-006 approval | Key caution: Must be prospective and within authority",
+          "other_rank": 2,
+          "rank_change": -1,
+          "other_cross_encoder_score": 0.17416450381278992,
+          "score_change": 0.0
+        },
+        {
+          "rank": 4,
+          "status": "RETAINED",
+          "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+          "section": "7. Credit Bureau and Credit Score Requirements",
+          "chunk_id": 23,
+          "dense_rank": 2,
+          "relevance_grade": 0,
+          "cross_encoder_score": 0.05484108254313469,
+          "text": "Section: 7. Credit Bureau and Credit Score Requirements\n\n• Absence of a score or a thin-file result requires alternative evidence and manual review where the product permits such customers.\n\nSection: 7. Credit Bureau and Credit Score Requirements\n\n• Bureau data shall be matched to the applicant using approved identity controls and material discrepancies investigated.\n\nSection: 7. Credit Bureau and Credit Score Requirements\n\n• A score obtained outside the product's permitted freshness period shall be refreshed before final decision.",
+          "other_rank": 4,
+          "rank_change": 0,
+          "other_cross_encoder_score": 0.05484108254313469,
+          "score_change": 0.0
+        },
+        {
+          "rank": 5,
+          "status": "RETAINED",
+          "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "section": "9. Credit Bureau Verification",
+          "chunk_id": 29,
+          "dense_rank": 4,
+          "relevance_grade": 0,
+          "cross_encoder_score": 0.010581480339169502,
+          "text": "• Discrepancies between bureau liabilities and declared obligations shall be resolved before affordability is finalized.\n\nSection: 9. Credit Bureau Verification\n\n• Multiple recent enquiries or concurrent Northstar applications shall be reviewed for leverage or fraud concerns.\n\nSection: 9. Credit Bureau Verification\n\n• A fresh bureau check may be required where approval validity expires or material time passes before disbursement.",
+          "other_rank": 5,
+          "rank_change": 0,
+          "other_cross_encoder_score": 0.010581480339169502,
+          "score_change": 0.0
+        }
+      ],
+      "entered_chunks": [],
+      "exited_chunks": [],
+      "diagnostics": {
+        "grade2_chunks_displaced": 0,
+        "grade0_chunks_entering": 0,
+        "grade2_chunks_entering": 0,
+        "potential_relevance_regression": false,
+        "displaced_grade2_chunk_ids": [],
+        "incoming_grade0_chunk_ids": []
+      }
+    },
+    {
+      "question_id": "HO-020",
+      "question": "What is the difference between an application being credit-approved and being ready for disbursement?",
+      "original_ndcg": 0.853932,
+      "v2_ndcg": 0.868795,
+      "ndcg_delta": 0.014863,
+      "top5_overlap": 5,
+      "entered_count": 0,
+      "exited_count": 0,
+      "original_top5_grade_sum": 8,
+      "v2_top5_grade_sum": 8,
+      "top5_grade_sum_delta": 0,
+      "original_top5": [
+        {
+          "rank": 1,
+          "status": "RETAINED",
+          "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "section": "Appendix D — Application Status Codes",
+          "chunk_id": 86,
+          "dense_rank": 6,
+          "relevance_grade": 2,
+          "cross_encoder_score": 0.9078720808029175,
+          "text": "Table 7\nSection: Appendix D — Application Status Codes\n\nRow 1: Status: Draft | Meaning: Application started but not submitted\nRow 2: Status: Submitted | Meaning: Minimum intake complete\nRow 3: Status: Pending Documents | Meaning: Required customer evidence outstanding\nRow 4: Status: Under Review | Meaning: Verification / underwriting active\nRow 5: Status: Exception Pending | Meaning: Awaiting CEP-006 decision\nRow 6: Status: Approved — Conditions Outstanding | Meaning: Credit approved; not ready to disburse\nRow 7: Status: Ready for Disbursement | Meaning: LDP-013 readiness complete\nRow 8: Status: Disbursed | Meaning: Funds released and booking confirmed\nRow 9: Status: Declined | Meaning: Final credit decline\nRow 10: Status: Withdrawn | Meaning: Customer withdrew before booking\nRow 11: Status: Expired | Meaning: Approval/application validity ended\nRow 12: Status: Duplicate Closed | Meaning: Closed in favor of linked active application"
+        },
+        {
+          "rank": 2,
+          "status": "RETAINED",
+          "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "section": "1. Purpose and Origination Control Objectives",
+          "chunk_id": 5,
+          "dense_rank": 7,
+          "relevance_grade": 2,
+          "cross_encoder_score": 0.864107072353363,
+          "text": "Section: 1. Purpose and Origination Control Objectives\n\n• No application may proceed to final approval with unresolved mandatory identity, fraud or credit-control checks.\n\nSection: 1. Purpose and Origination Control Objectives\n\n• Sales ownership and credit approval shall remain distinct where independent credit review is required.\n\nSection: 1. Purpose and Origination Control Objectives\n\n• Approval does not mean the case is ready for disbursement; LDP-013 applies a separate readiness decision.\n\nSection: 1. Purpose and Origination Control Objectives\n\n• Material changes after approval shall be re-assessed before funds are released."
+        },
+        {
+          "rank": 3,
+          "status": "RETAINED",
+          "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "section": "18. Pre-Disbursement Readiness",
+          "chunk_id": 56,
+          "dense_rank": 2,
+          "relevance_grade": 2,
+          "cross_encoder_score": 0.6153623461723328,
+          "text": "Section: 18. Pre-Disbursement Readiness\n\n• Bank account or beneficiary details must be captured through the approved process.\n\nSection: 18. Pre-Disbursement Readiness\n\n• The handover shall state outstanding items that Operations is expected to verify rather than assume approval equals readiness."
+        },
+        {
+          "rank": 4,
+          "status": "RETAINED",
+          "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "section": "19. Disbursement Handover",
+          "chunk_id": 59,
+          "dense_rank": 4,
+          "relevance_grade": 0,
+          "cross_encoder_score": 0.28694260120391846,
+          "text": "Section: 19. Disbursement Handover\n\n• Payment execution requires maker-checker controls independent of credit approval.\n\nSection: 19. Disbursement Handover\n\n• The final disbursement record shall link to the approval and application."
+        },
+        {
+          "rank": 5,
+          "status": "RETAINED",
+          "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "section": "18. Pre-Disbursement Readiness",
+          "chunk_id": 55,
+          "dense_rank": 5,
+          "relevance_grade": 2,
+          "cross_encoder_score": 0.2706577479839325,
+          "text": "Section: 18. Pre-Disbursement Readiness\n\nBefore handover to Operations, origination shall confirm that the approved case has enough completed evidence for LDP-013 to perform an independent readiness check.\n\nSection: 18. Pre-Disbursement Readiness\n\nOrigination teams are expected to preserve a clear stage-by-stage record and to return incomplete or changed cases to the correct control owner rather than work around the workflow. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 18. Pre-Disbursement Readiness\n\nControl requirements\n\nSection: 18. Pre-Disbursement Readiness\n\n• Final approval must be valid and within authority.\n\nSection: 18. Pre-Disbursement Readiness\n\n• Mandatory identity, KYC, AML and fraud statuses must be cleared or supported by an explicitly permitted condition.\n\nSection: 18. Pre-Disbursement Readiness\n\n• Credit exceptions and pre-disbursement conditions must be visible and linked.\n\nSection: 18. Pre-Disbursement Readiness\n\n• Bank account or beneficiary details must be captured through the approved process.\n\nSection: 18. Pre-Disbursement Readiness"
+        }
+      ],
+      "v2_top5": [
+        {
+          "rank": 1,
+          "status": "RETAINED",
+          "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "section": "Appendix D — Application Status Codes",
+          "chunk_id": 86,
+          "dense_rank": 6,
+          "relevance_grade": 2,
+          "cross_encoder_score": 0.9078720808029175,
+          "text": "Table 7\nSection: Appendix D — Application Status Codes\n\nRow 1: Status: Draft | Meaning: Application started but not submitted\nRow 2: Status: Submitted | Meaning: Minimum intake complete\nRow 3: Status: Pending Documents | Meaning: Required customer evidence outstanding\nRow 4: Status: Under Review | Meaning: Verification / underwriting active\nRow 5: Status: Exception Pending | Meaning: Awaiting CEP-006 decision\nRow 6: Status: Approved — Conditions Outstanding | Meaning: Credit approved; not ready to disburse\nRow 7: Status: Ready for Disbursement | Meaning: LDP-013 readiness complete\nRow 8: Status: Disbursed | Meaning: Funds released and booking confirmed\nRow 9: Status: Declined | Meaning: Final credit decline\nRow 10: Status: Withdrawn | Meaning: Customer withdrew before booking\nRow 11: Status: Expired | Meaning: Approval/application validity ended\nRow 12: Status: Duplicate Closed | Meaning: Closed in favor of linked active application"
+        },
+        {
+          "rank": 2,
+          "status": "RETAINED",
+          "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "section": "1. Purpose and Origination Control Objectives",
+          "chunk_id": 5,
+          "dense_rank": 7,
+          "relevance_grade": 2,
+          "cross_encoder_score": 0.864107072353363,
+          "text": "Section: 1. Purpose and Origination Control Objectives\n\n• No application may proceed to final approval with unresolved mandatory identity, fraud or credit-control checks.\n\nSection: 1. Purpose and Origination Control Objectives\n\n• Sales ownership and credit approval shall remain distinct where independent credit review is required.\n\nSection: 1. Purpose and Origination Control Objectives\n\n• Approval does not mean the case is ready for disbursement; LDP-013 applies a separate readiness decision.\n\nSection: 1. Purpose and Origination Control Objectives\n\n• Material changes after approval shall be re-assessed before funds are released."
+        },
+        {
+          "rank": 3,
+          "status": "RETAINED",
+          "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "section": "18. Pre-Disbursement Readiness",
+          "chunk_id": 56,
+          "dense_rank": 2,
+          "relevance_grade": 2,
+          "cross_encoder_score": 0.6153623461723328,
+          "text": "Section: 18. Pre-Disbursement Readiness\n\n• Bank account or beneficiary details must be captured through the approved process.\n\nSection: 18. Pre-Disbursement Readiness\n\n• The handover shall state outstanding items that Operations is expected to verify rather than assume approval equals readiness."
+        },
+        {
+          "rank": 4,
+          "status": "RETAINED",
+          "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "section": "18. Pre-Disbursement Readiness",
+          "chunk_id": 55,
+          "dense_rank": 5,
+          "relevance_grade": 2,
+          "cross_encoder_score": 0.32762858271598816,
+          "text": "Section: 18. Pre-Disbursement Readiness\n\nBefore handover to Operations, origination shall confirm that the approved case has enough completed evidence for LDP-013 to perform an independent readiness check.\n\nSection: 18. Pre-Disbursement Readiness\n\nOrigination teams are expected to preserve a clear stage-by-stage record and to return incomplete or changed cases to the correct control owner rather than work around the workflow. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 18. Pre-Disbursement Readiness\n\nControl requirements\n\nSection: 18. Pre-Disbursement Readiness\n\n• Final approval must be valid and within authority.\n\nSection: 18. Pre-Disbursement Readiness\n\n• Mandatory identity, KYC, AML and fraud statuses must be cleared or supported by an explicitly permitted condition.\n\nSection: 18. Pre-Disbursement Readiness\n\n• Credit exceptions and pre-disbursement conditions must be visible and linked.\n\nSection: 18. Pre-Disbursement Readiness\n\n• Bank account or beneficiary details must be captured through the approved process.\n\nSection: 18. Pre-Disbursement Readiness"
+        },
+        {
+          "rank": 5,
+          "status": "RETAINED",
+          "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "section": "19. Disbursement Handover",
+          "chunk_id": 59,
+          "dense_rank": 4,
+          "relevance_grade": 0,
+          "cross_encoder_score": 0.28694260120391846,
+          "text": "Section: 19. Disbursement Handover\n\n• Payment execution requires maker-checker controls independent of credit approval.\n\nSection: 19. Disbursement Handover\n\n• The final disbursement record shall link to the approval and application."
+        }
+      ],
+      "retained_chunks": [
+        {
+          "rank": 1,
+          "status": "RETAINED",
+          "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "section": "Appendix D — Application Status Codes",
+          "chunk_id": 86,
+          "dense_rank": 6,
+          "relevance_grade": 2,
+          "cross_encoder_score": 0.9078720808029175,
+          "text": "Table 7\nSection: Appendix D — Application Status Codes\n\nRow 1: Status: Draft | Meaning: Application started but not submitted\nRow 2: Status: Submitted | Meaning: Minimum intake complete\nRow 3: Status: Pending Documents | Meaning: Required customer evidence outstanding\nRow 4: Status: Under Review | Meaning: Verification / underwriting active\nRow 5: Status: Exception Pending | Meaning: Awaiting CEP-006 decision\nRow 6: Status: Approved — Conditions Outstanding | Meaning: Credit approved; not ready to disburse\nRow 7: Status: Ready for Disbursement | Meaning: LDP-013 readiness complete\nRow 8: Status: Disbursed | Meaning: Funds released and booking confirmed\nRow 9: Status: Declined | Meaning: Final credit decline\nRow 10: Status: Withdrawn | Meaning: Customer withdrew before booking\nRow 11: Status: Expired | Meaning: Approval/application validity ended\nRow 12: Status: Duplicate Closed | Meaning: Closed in favor of linked active application",
+          "other_rank": 1,
+          "rank_change": 0,
+          "other_cross_encoder_score": 0.9078720808029175,
+          "score_change": 0.0
+        },
+        {
+          "rank": 2,
+          "status": "RETAINED",
+          "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "section": "1. Purpose and Origination Control Objectives",
+          "chunk_id": 5,
+          "dense_rank": 7,
+          "relevance_grade": 2,
+          "cross_encoder_score": 0.864107072353363,
+          "text": "Section: 1. Purpose and Origination Control Objectives\n\n• No application may proceed to final approval with unresolved mandatory identity, fraud or credit-control checks.\n\nSection: 1. Purpose and Origination Control Objectives\n\n• Sales ownership and credit approval shall remain distinct where independent credit review is required.\n\nSection: 1. Purpose and Origination Control Objectives\n\n• Approval does not mean the case is ready for disbursement; LDP-013 applies a separate readiness decision.\n\nSection: 1. Purpose and Origination Control Objectives\n\n• Material changes after approval shall be re-assessed before funds are released.",
+          "other_rank": 2,
+          "rank_change": 0,
+          "other_cross_encoder_score": 0.864107072353363,
+          "score_change": 0.0
+        },
+        {
+          "rank": 3,
+          "status": "RETAINED",
+          "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "section": "18. Pre-Disbursement Readiness",
+          "chunk_id": 56,
+          "dense_rank": 2,
+          "relevance_grade": 2,
+          "cross_encoder_score": 0.6153623461723328,
+          "text": "Section: 18. Pre-Disbursement Readiness\n\n• Bank account or beneficiary details must be captured through the approved process.\n\nSection: 18. Pre-Disbursement Readiness\n\n• The handover shall state outstanding items that Operations is expected to verify rather than assume approval equals readiness.",
+          "other_rank": 3,
+          "rank_change": 0,
+          "other_cross_encoder_score": 0.6153623461723328,
+          "score_change": 0.0
+        },
+        {
+          "rank": 4,
+          "status": "RETAINED",
+          "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "section": "19. Disbursement Handover",
+          "chunk_id": 59,
+          "dense_rank": 4,
+          "relevance_grade": 0,
+          "cross_encoder_score": 0.28694260120391846,
+          "text": "Section: 19. Disbursement Handover\n\n• Payment execution requires maker-checker controls independent of credit approval.\n\nSection: 19. Disbursement Handover\n\n• The final disbursement record shall link to the approval and application.",
+          "other_rank": 5,
+          "rank_change": 1,
+          "other_cross_encoder_score": 0.28694260120391846,
+          "score_change": 0.0
+        },
+        {
+          "rank": 5,
+          "status": "RETAINED",
+          "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "section": "18. Pre-Disbursement Readiness",
+          "chunk_id": 55,
+          "dense_rank": 5,
+          "relevance_grade": 2,
+          "cross_encoder_score": 0.2706577479839325,
+          "text": "Section: 18. Pre-Disbursement Readiness\n\nBefore handover to Operations, origination shall confirm that the approved case has enough completed evidence for LDP-013 to perform an independent readiness check.\n\nSection: 18. Pre-Disbursement Readiness\n\nOrigination teams are expected to preserve a clear stage-by-stage record and to return incomplete or changed cases to the correct control owner rather than work around the workflow. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 18. Pre-Disbursement Readiness\n\nControl requirements\n\nSection: 18. Pre-Disbursement Readiness\n\n• Final approval must be valid and within authority.\n\nSection: 18. Pre-Disbursement Readiness\n\n• Mandatory identity, KYC, AML and fraud statuses must be cleared or supported by an explicitly permitted condition.\n\nSection: 18. Pre-Disbursement Readiness\n\n• Credit exceptions and pre-disbursement conditions must be visible and linked.\n\nSection: 18. Pre-Disbursement Readiness\n\n• Bank account or beneficiary details must be captured through the approved process.\n\nSection: 18. Pre-Disbursement Readiness",
+          "other_rank": 4,
+          "rank_change": -1,
+          "other_cross_encoder_score": 0.32762858271598816,
+          "score_change": 0.056971
+        }
+      ],
+      "entered_chunks": [],
+      "exited_chunks": [],
+      "diagnostics": {
+        "grade2_chunks_displaced": 0,
+        "grade0_chunks_entering": 0,
+        "grade2_chunks_entering": 0,
+        "potential_relevance_regression": false,
+        "displaced_grade2_chunk_ids": [],
+        "incoming_grade0_chunk_ids": []
+      }
+    },
+    {
+      "question_id": "HO-021",
+      "question": "How should a system-generated approval be handled when critical application data is missing or the result falls outside the approved ruleset?",
+      "original_ndcg": 0.732234,
+      "v2_ndcg": 0.678582,
+      "ndcg_delta": -0.053652,
+      "top5_overlap": 4,
+      "entered_count": 1,
+      "exited_count": 1,
+      "original_top5_grade_sum": 5,
+      "v2_top5_grade_sum": 4,
+      "top5_grade_sum_delta": -1,
+      "original_top5": [
+        {
+          "rank": 1,
+          "status": "RETAINED",
+          "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "section": "13. Automated Decisioning",
+          "chunk_id": 40,
+          "dense_rank": 1,
+          "relevance_grade": 2,
+          "cross_encoder_score": 0.8090094923973083,
+          "text": "Section: 13. Automated Decisioning\n\nAutomated decisioning may be used for cases within an approved product rule set, data-quality standard and risk band. A system result is valid only when all required inputs and controls were successfully completed.\n\nSection: 13. Automated Decisioning\n\nOrigination teams are expected to preserve a clear stage-by-stage record and to return incomplete or changed cases to the correct control owner rather than work around the workflow. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 13. Automated Decisioning\n\nControl requirements\n\nSection: 13. Automated Decisioning\n\n• Straight-through approval is limited to approved score, DTI, FOIR, amount, fraud and data-quality bands.\n\nSection: 13. Automated Decisioning\n\n• A system error, missing critical data or out-of-range result shall route to manual review rather than default approval.\n\nSection: 13. Automated Decisioning\n\n• The decision record shall retain ruleset/model version and outcome reason codes.\n\nSection: 13. Automated Decisioning"
+        },
+        {
+          "rank": 2,
+          "status": "RETAINED",
+          "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+          "section": "14. Credit Exceptions, Overrides and Manual Underwriting",
+          "chunk_id": 43,
+          "dense_rank": 33,
+          "relevance_grade": 2,
+          "cross_encoder_score": 0.10994355380535126,
+          "text": "Section: 14. Credit Exceptions, Overrides and Manual Underwriting\n\nAn exception is a conscious departure from a stated credit rule; an override is a change to a system-generated outcome within an approved judgement framework. Both require transparent rationale and traceability.\n\nSection: 14. Credit Exceptions, Overrides and Manual Underwriting\n\nCredit Risk expects documented judgement, clear ownership and evidence that can be reconstructed after the decision. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 14. Credit Exceptions, Overrides and Manual Underwriting\n\nControl requirements\n\nSection: 14. Credit Exceptions, Overrides and Manual Underwriting\n\n• Exceptions shall be approved prospectively under CEP-006; retrospective approval does not cure an already executed policy breach.\n\nSection: 14. Credit Exceptions, Overrides and Manual Underwriting\n\n• Repeated exceptions for the same rule or sourcing channel shall be analyzed for pattern and may trigger product-policy review.\n\nSection: 14. Credit Exceptions, Overrides and Manual Underwriting"
+        },
+        {
+          "rank": 3,
+          "status": "RETAINED",
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "2. Scope and Exclusions",
+          "chunk_id": 8,
+          "dense_rank": 26,
+          "relevance_grade": 0,
+          "cross_encoder_score": 0.052193786948919296,
+          "text": "Section: 2. Scope and Exclusions\n\n• Post-disbursement servicing adjustments are outside scope unless they modify a condition imposed at origination.\n\nSection: 2. Scope and Exclusions\n\n• A system error that caused a rule to be bypassed without approval is a breach, even if the case would probably have been approved as an exception.\n\nSection: 2. Scope and Exclusions\n\n• Multiple small deviations may be aggregated into a higher exception class where their combined effect is material."
+        },
+        {
+          "rank": 4,
+          "status": "RETAINED",
+          "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "section": "23. Recordkeeping and Data Quality",
+          "chunk_id": 70,
+          "dense_rank": 7,
+          "relevance_grade": 0,
+          "cross_encoder_score": 0.051143329590559006,
+          "text": "Section: 23. Recordkeeping and Data Quality\n\nOrigination records shall permit reconstruction of what the customer provided, what Northstar verified, what the system calculated and who made the decision.\n\nSection: 23. Recordkeeping and Data Quality\n\nOrigination teams are expected to preserve a clear stage-by-stage record and to return incomplete or changed cases to the correct control owner rather than work around the workflow. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 23. Recordkeeping and Data Quality\n\nControl requirements\n\nSection: 23. Recordkeeping and Data Quality\n\n• Material documents shall be linked to the correct application and version.\n\nSection: 23. Recordkeeping and Data Quality\n\n• Critical underwriting inputs shall not be overwritten without retaining change history.\n\nSection: 23. Recordkeeping and Data Quality\n\n• Data corrections after decision shall identify who changed the field, why and whether reapproval was required.\n\nSection: 23. Recordkeeping and Data Quality"
+        },
+        {
+          "rank": 5,
+          "status": "EXITED",
+          "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "section": "14. Manual Underwriting",
+          "chunk_id": 43,
+          "dense_rank": 11,
+          "relevance_grade": 1,
+          "cross_encoder_score": 0.04079461470246315,
+          "text": "Section: 14. Manual Underwriting\n\nManual underwriting applies where the product requires judgement, the case falls outside straight-through criteria or a material discrepancy needs resolution.\n\nSection: 14. Manual Underwriting\n\nOrigination teams are expected to preserve a clear stage-by-stage record and to return incomplete or changed cases to the correct control owner rather than work around the workflow. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 14. Manual Underwriting\n\nControl requirements\n\nSection: 14. Manual Underwriting\n\n• Underwriters shall consider income stability, obligations, bureau history, requested structure, fraud flags and any material adverse information.\n\nSection: 14. Manual Underwriting\n\n• Manual review must not treat automated decline as an error merely because a sales team requests reconsideration.\n\nSection: 14. Manual Underwriting\n\n• Where an exception is proposed, the underwriter shall identify the rule and initiate CEP-006 before approval.\n\nSection: 14. Manual Underwriting"
+        }
+      ],
+      "v2_top5": [
+        {
+          "rank": 1,
+          "status": "RETAINED",
+          "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "section": "13. Automated Decisioning",
+          "chunk_id": 40,
+          "dense_rank": 1,
+          "relevance_grade": 2,
+          "cross_encoder_score": 0.8141525983810425,
+          "text": "Section: 13. Automated Decisioning\n\nAutomated decisioning may be used for cases within an approved product rule set, data-quality standard and risk band. A system result is valid only when all required inputs and controls were successfully completed.\n\nSection: 13. Automated Decisioning\n\nOrigination teams are expected to preserve a clear stage-by-stage record and to return incomplete or changed cases to the correct control owner rather than work around the workflow. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 13. Automated Decisioning\n\nControl requirements\n\nSection: 13. Automated Decisioning\n\n• Straight-through approval is limited to approved score, DTI, FOIR, amount, fraud and data-quality bands.\n\nSection: 13. Automated Decisioning\n\n• A system error, missing critical data or out-of-range result shall route to manual review rather than default approval.\n\nSection: 13. Automated Decisioning\n\n• The decision record shall retain ruleset/model version and outcome reason codes.\n\nSection: 13. Automated Decisioning"
+        },
+        {
+          "rank": 2,
+          "status": "RETAINED",
+          "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+          "section": "14. Credit Exceptions, Overrides and Manual Underwriting",
+          "chunk_id": 43,
+          "dense_rank": 33,
+          "relevance_grade": 2,
+          "cross_encoder_score": 0.0866568386554718,
+          "text": "Section: 14. Credit Exceptions, Overrides and Manual Underwriting\n\nAn exception is a conscious departure from a stated credit rule; an override is a change to a system-generated outcome within an approved judgement framework. Both require transparent rationale and traceability.\n\nSection: 14. Credit Exceptions, Overrides and Manual Underwriting\n\nCredit Risk expects documented judgement, clear ownership and evidence that can be reconstructed after the decision. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 14. Credit Exceptions, Overrides and Manual Underwriting\n\nControl requirements\n\nSection: 14. Credit Exceptions, Overrides and Manual Underwriting\n\n• Exceptions shall be approved prospectively under CEP-006; retrospective approval does not cure an already executed policy breach.\n\nSection: 14. Credit Exceptions, Overrides and Manual Underwriting\n\n• Repeated exceptions for the same rule or sourcing channel shall be analyzed for pattern and may trigger product-policy review.\n\nSection: 14. Credit Exceptions, Overrides and Manual Underwriting"
+        },
+        {
+          "rank": 3,
+          "status": "RETAINED",
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "2. Scope and Exclusions",
+          "chunk_id": 8,
+          "dense_rank": 26,
+          "relevance_grade": 0,
+          "cross_encoder_score": 0.052193786948919296,
+          "text": "Section: 2. Scope and Exclusions\n\n• Post-disbursement servicing adjustments are outside scope unless they modify a condition imposed at origination.\n\nSection: 2. Scope and Exclusions\n\n• A system error that caused a rule to be bypassed without approval is a breach, even if the case would probably have been approved as an exception.\n\nSection: 2. Scope and Exclusions\n\n• Multiple small deviations may be aggregated into a higher exception class where their combined effect is material."
+        },
+        {
+          "rank": 4,
+          "status": "ENTERED",
+          "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+          "section": "7. Credit Bureau and Credit Score Requirements",
+          "chunk_id": 23,
+          "dense_rank": 38,
+          "relevance_grade": 0,
+          "cross_encoder_score": 0.02776920236647129,
+          "text": "Section: 7. Credit Bureau and Credit Score Requirements\n\n• Absence of a score or a thin-file result requires alternative evidence and manual review where the product permits such customers.\n\nSection: 7. Credit Bureau and Credit Score Requirements\n\n• Bureau data shall be matched to the applicant using approved identity controls and material discrepancies investigated.\n\nSection: 7. Credit Bureau and Credit Score Requirements\n\n• A score obtained outside the product's permitted freshness period shall be refreshed before final decision."
+        },
+        {
+          "rank": 5,
+          "status": "RETAINED",
+          "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "section": "23. Recordkeeping and Data Quality",
+          "chunk_id": 70,
+          "dense_rank": 7,
+          "relevance_grade": 0,
+          "cross_encoder_score": 0.02147131785750389,
+          "text": "Section: 23. Recordkeeping and Data Quality\n\nOrigination records shall permit reconstruction of what the customer provided, what Northstar verified, what the system calculated and who made the decision.\n\nSection: 23. Recordkeeping and Data Quality\n\nOrigination teams are expected to preserve a clear stage-by-stage record and to return incomplete or changed cases to the correct control owner rather than work around the workflow. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 23. Recordkeeping and Data Quality\n\nControl requirements\n\nSection: 23. Recordkeeping and Data Quality\n\n• Material documents shall be linked to the correct application and version.\n\nSection: 23. Recordkeeping and Data Quality\n\n• Critical underwriting inputs shall not be overwritten without retaining change history.\n\nSection: 23. Recordkeeping and Data Quality\n\n• Data corrections after decision shall identify who changed the field, why and whether reapproval was required.\n\nSection: 23. Recordkeeping and Data Quality"
+        }
+      ],
+      "retained_chunks": [
+        {
+          "rank": 1,
+          "status": "RETAINED",
+          "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "section": "13. Automated Decisioning",
+          "chunk_id": 40,
+          "dense_rank": 1,
+          "relevance_grade": 2,
+          "cross_encoder_score": 0.8090094923973083,
+          "text": "Section: 13. Automated Decisioning\n\nAutomated decisioning may be used for cases within an approved product rule set, data-quality standard and risk band. A system result is valid only when all required inputs and controls were successfully completed.\n\nSection: 13. Automated Decisioning\n\nOrigination teams are expected to preserve a clear stage-by-stage record and to return incomplete or changed cases to the correct control owner rather than work around the workflow. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 13. Automated Decisioning\n\nControl requirements\n\nSection: 13. Automated Decisioning\n\n• Straight-through approval is limited to approved score, DTI, FOIR, amount, fraud and data-quality bands.\n\nSection: 13. Automated Decisioning\n\n• A system error, missing critical data or out-of-range result shall route to manual review rather than default approval.\n\nSection: 13. Automated Decisioning\n\n• The decision record shall retain ruleset/model version and outcome reason codes.\n\nSection: 13. Automated Decisioning",
+          "other_rank": 1,
+          "rank_change": 0,
+          "other_cross_encoder_score": 0.8141525983810425,
+          "score_change": 0.005143
+        },
+        {
+          "rank": 2,
+          "status": "RETAINED",
+          "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+          "section": "14. Credit Exceptions, Overrides and Manual Underwriting",
+          "chunk_id": 43,
+          "dense_rank": 33,
+          "relevance_grade": 2,
+          "cross_encoder_score": 0.10994355380535126,
+          "text": "Section: 14. Credit Exceptions, Overrides and Manual Underwriting\n\nAn exception is a conscious departure from a stated credit rule; an override is a change to a system-generated outcome within an approved judgement framework. Both require transparent rationale and traceability.\n\nSection: 14. Credit Exceptions, Overrides and Manual Underwriting\n\nCredit Risk expects documented judgement, clear ownership and evidence that can be reconstructed after the decision. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 14. Credit Exceptions, Overrides and Manual Underwriting\n\nControl requirements\n\nSection: 14. Credit Exceptions, Overrides and Manual Underwriting\n\n• Exceptions shall be approved prospectively under CEP-006; retrospective approval does not cure an already executed policy breach.\n\nSection: 14. Credit Exceptions, Overrides and Manual Underwriting\n\n• Repeated exceptions for the same rule or sourcing channel shall be analyzed for pattern and may trigger product-policy review.\n\nSection: 14. Credit Exceptions, Overrides and Manual Underwriting",
+          "other_rank": 2,
+          "rank_change": 0,
+          "other_cross_encoder_score": 0.0866568386554718,
+          "score_change": -0.023287
+        },
+        {
+          "rank": 3,
+          "status": "RETAINED",
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "2. Scope and Exclusions",
+          "chunk_id": 8,
+          "dense_rank": 26,
+          "relevance_grade": 0,
+          "cross_encoder_score": 0.052193786948919296,
+          "text": "Section: 2. Scope and Exclusions\n\n• Post-disbursement servicing adjustments are outside scope unless they modify a condition imposed at origination.\n\nSection: 2. Scope and Exclusions\n\n• A system error that caused a rule to be bypassed without approval is a breach, even if the case would probably have been approved as an exception.\n\nSection: 2. Scope and Exclusions\n\n• Multiple small deviations may be aggregated into a higher exception class where their combined effect is material.",
+          "other_rank": 3,
+          "rank_change": 0,
+          "other_cross_encoder_score": 0.052193786948919296,
+          "score_change": 0.0
+        },
+        {
+          "rank": 4,
+          "status": "RETAINED",
+          "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "section": "23. Recordkeeping and Data Quality",
+          "chunk_id": 70,
+          "dense_rank": 7,
+          "relevance_grade": 0,
+          "cross_encoder_score": 0.051143329590559006,
+          "text": "Section: 23. Recordkeeping and Data Quality\n\nOrigination records shall permit reconstruction of what the customer provided, what Northstar verified, what the system calculated and who made the decision.\n\nSection: 23. Recordkeeping and Data Quality\n\nOrigination teams are expected to preserve a clear stage-by-stage record and to return incomplete or changed cases to the correct control owner rather than work around the workflow. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 23. Recordkeeping and Data Quality\n\nControl requirements\n\nSection: 23. Recordkeeping and Data Quality\n\n• Material documents shall be linked to the correct application and version.\n\nSection: 23. Recordkeeping and Data Quality\n\n• Critical underwriting inputs shall not be overwritten without retaining change history.\n\nSection: 23. Recordkeeping and Data Quality\n\n• Data corrections after decision shall identify who changed the field, why and whether reapproval was required.\n\nSection: 23. Recordkeeping and Data Quality",
+          "other_rank": 5,
+          "rank_change": 1,
+          "other_cross_encoder_score": 0.02147131785750389,
+          "score_change": -0.029672
+        }
+      ],
+      "entered_chunks": [
+        {
+          "rank": 4,
+          "status": "ENTERED",
+          "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+          "section": "7. Credit Bureau and Credit Score Requirements",
+          "chunk_id": 23,
+          "dense_rank": 38,
+          "relevance_grade": 0,
+          "cross_encoder_score": 0.02776920236647129,
+          "text": "Section: 7. Credit Bureau and Credit Score Requirements\n\n• Absence of a score or a thin-file result requires alternative evidence and manual review where the product permits such customers.\n\nSection: 7. Credit Bureau and Credit Score Requirements\n\n• Bureau data shall be matched to the applicant using approved identity controls and material discrepancies investigated.\n\nSection: 7. Credit Bureau and Credit Score Requirements\n\n• A score obtained outside the product's permitted freshness period shall be refreshed before final decision."
+        }
+      ],
+      "exited_chunks": [
+        {
+          "rank": 5,
+          "status": "EXITED",
+          "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "section": "14. Manual Underwriting",
+          "chunk_id": 43,
+          "dense_rank": 11,
+          "relevance_grade": 1,
+          "cross_encoder_score": 0.04079461470246315,
+          "text": "Section: 14. Manual Underwriting\n\nManual underwriting applies where the product requires judgement, the case falls outside straight-through criteria or a material discrepancy needs resolution.\n\nSection: 14. Manual Underwriting\n\nOrigination teams are expected to preserve a clear stage-by-stage record and to return incomplete or changed cases to the correct control owner rather than work around the workflow. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 14. Manual Underwriting\n\nControl requirements\n\nSection: 14. Manual Underwriting\n\n• Underwriters shall consider income stability, obligations, bureau history, requested structure, fraud flags and any material adverse information.\n\nSection: 14. Manual Underwriting\n\n• Manual review must not treat automated decline as an error merely because a sales team requests reconsideration.\n\nSection: 14. Manual Underwriting\n\n• Where an exception is proposed, the underwriter shall identify the rule and initiate CEP-006 before approval.\n\nSection: 14. Manual Underwriting"
+        }
+      ],
+      "diagnostics": {
+        "grade2_chunks_displaced": 0,
+        "grade0_chunks_entering": 1,
+        "grade2_chunks_entering": 0,
+        "potential_relevance_regression": true,
+        "displaced_grade2_chunk_ids": [],
+        "incoming_grade0_chunk_ids": [
+          23
+        ]
+      }
+    },
+    {
+      "question_id": "HO-024",
+      "question": "What evidence and controls must be preserved when a material underwriting input is corrected after a credit decision?",
+      "original_ndcg": 0.485229,
+      "v2_ndcg": 0.616434,
+      "ndcg_delta": 0.131205,
+      "top5_overlap": 4,
+      "entered_count": 1,
+      "exited_count": 1,
+      "original_top5_grade_sum": 4,
+      "v2_top5_grade_sum": 6,
+      "top5_grade_sum_delta": 2,
+      "original_top5": [
+        {
+          "rank": 1,
+          "status": "RETAINED",
+          "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "section": "23. Recordkeeping and Data Quality",
+          "chunk_id": 70,
+          "dense_rank": 22,
+          "relevance_grade": 2,
+          "cross_encoder_score": 0.6172672510147095,
+          "text": "Section: 23. Recordkeeping and Data Quality\n\nOrigination records shall permit reconstruction of what the customer provided, what Northstar verified, what the system calculated and who made the decision.\n\nSection: 23. Recordkeeping and Data Quality\n\nOrigination teams are expected to preserve a clear stage-by-stage record and to return incomplete or changed cases to the correct control owner rather than work around the workflow. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 23. Recordkeeping and Data Quality\n\nControl requirements\n\nSection: 23. Recordkeeping and Data Quality\n\n• Material documents shall be linked to the correct application and version.\n\nSection: 23. Recordkeeping and Data Quality\n\n• Critical underwriting inputs shall not be overwritten without retaining change history.\n\nSection: 23. Recordkeeping and Data Quality\n\n• Data corrections after decision shall identify who changed the field, why and whether reapproval was required.\n\nSection: 23. Recordkeeping and Data Quality"
+        },
+        {
+          "rank": 2,
+          "status": "RETAINED",
+          "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "section": "19. Disbursement Handover",
+          "chunk_id": 58,
+          "dense_rank": 44,
+          "relevance_grade": 0,
+          "cross_encoder_score": 0.42338472604751587,
+          "text": "Section: 19. Disbursement Handover\n\nThe origination team hands an approved case to Credit Operations; Operations independently verifies release conditions under LDP-013 and does not repeat the substantive credit decision unless facts have changed.\n\nSection: 19. Disbursement Handover\n\nOrigination teams are expected to preserve a clear stage-by-stage record and to return incomplete or changed cases to the correct control owner rather than work around the workflow. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 19. Disbursement Handover\n\nControl requirements\n\nSection: 19. Disbursement Handover\n\n• Operations may reject the handover as incomplete without declining the credit application.\n\nSection: 19. Disbursement Handover\n\n• A stale or expired approval must be revalidated before payment.\n\nSection: 19. Disbursement Handover\n\n• Material changed facts discovered during readiness checking shall be returned to underwriting.\n\nSection: 19. Disbursement Handover\n\n• Payment execution requires maker-checker controls independent of credit approval."
+        },
+        {
+          "rank": 3,
+          "status": "RETAINED",
+          "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+          "section": "14. Credit Exceptions, Overrides and Manual Underwriting",
+          "chunk_id": 43,
+          "dense_rank": 3,
+          "relevance_grade": 0,
+          "cross_encoder_score": 0.3087417781352997,
+          "text": "Section: 14. Credit Exceptions, Overrides and Manual Underwriting\n\nAn exception is a conscious departure from a stated credit rule; an override is a change to a system-generated outcome within an approved judgement framework. Both require transparent rationale and traceability.\n\nSection: 14. Credit Exceptions, Overrides and Manual Underwriting\n\nCredit Risk expects documented judgement, clear ownership and evidence that can be reconstructed after the decision. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 14. Credit Exceptions, Overrides and Manual Underwriting\n\nControl requirements\n\nSection: 14. Credit Exceptions, Overrides and Manual Underwriting\n\n• Exceptions shall be approved prospectively under CEP-006; retrospective approval does not cure an already executed policy breach.\n\nSection: 14. Credit Exceptions, Overrides and Manual Underwriting\n\n• Repeated exceptions for the same rule or sourcing channel shall be analyzed for pattern and may trigger product-policy review.\n\nSection: 14. Credit Exceptions, Overrides and Manual Underwriting"
+        },
+        {
+          "rank": 4,
+          "status": "RETAINED",
+          "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "section": "7. Income and Employment Verification",
+          "chunk_id": 22,
+          "dense_rank": 14,
+          "relevance_grade": 2,
+          "cross_encoder_score": 0.25394803285598755,
+          "text": "Section: 7. Income and Employment Verification\n\nIncome used for affordability shall be supported by the product's required evidence and checked for consistency with employment or business information.\n\nSection: 7. Income and Employment Verification\n\nOrigination teams are expected to preserve a clear stage-by-stage record and to return incomplete or changed cases to the correct control owner rather than work around the workflow. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 7. Income and Employment Verification\n\nControl requirements\n\nSection: 7. Income and Employment Verification\n\n• Salaried customers shall provide or authorize the evidence specified in the underwriting procedure.\n\nSection: 7. Income and Employment Verification\n\n• Material differences between salary documents and bank credits require explanation.\n\nSection: 7. Income and Employment Verification\n\n• Recent job changes, probation or irregular salary credits shall be referred for manual underwriting where required.\n\nSection: 7. Income and Employment Verification"
+        },
+        {
+          "rank": 5,
+          "status": "EXITED",
+          "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+          "section": "14. Credit Exceptions, Overrides and Manual Underwriting > Records and control evidence",
+          "chunk_id": 45,
+          "dense_rank": 2,
+          "relevance_grade": 0,
+          "cross_encoder_score": 0.23863151669502258,
+          "text": "Section: 14. Credit Exceptions, Overrides and Manual Underwriting > Records and control evidence\n\n• Exception request; compensating-factor evidence; override log; trend report."
+        }
+      ],
+      "v2_top5": [
+        {
+          "rank": 1,
+          "status": "RETAINED",
+          "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "section": "23. Recordkeeping and Data Quality",
+          "chunk_id": 70,
+          "dense_rank": 22,
+          "relevance_grade": 2,
+          "cross_encoder_score": 0.5809494853019714,
+          "text": "Section: 23. Recordkeeping and Data Quality\n\nOrigination records shall permit reconstruction of what the customer provided, what Northstar verified, what the system calculated and who made the decision.\n\nSection: 23. Recordkeeping and Data Quality\n\nOrigination teams are expected to preserve a clear stage-by-stage record and to return incomplete or changed cases to the correct control owner rather than work around the workflow. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 23. Recordkeeping and Data Quality\n\nControl requirements\n\nSection: 23. Recordkeeping and Data Quality\n\n• Material documents shall be linked to the correct application and version.\n\nSection: 23. Recordkeeping and Data Quality\n\n• Critical underwriting inputs shall not be overwritten without retaining change history.\n\nSection: 23. Recordkeeping and Data Quality\n\n• Data corrections after decision shall identify who changed the field, why and whether reapproval was required.\n\nSection: 23. Recordkeeping and Data Quality"
+        },
+        {
+          "rank": 2,
+          "status": "RETAINED",
+          "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "section": "19. Disbursement Handover",
+          "chunk_id": 58,
+          "dense_rank": 44,
+          "relevance_grade": 0,
+          "cross_encoder_score": 0.4186285734176636,
+          "text": "Section: 19. Disbursement Handover\n\nThe origination team hands an approved case to Credit Operations; Operations independently verifies release conditions under LDP-013 and does not repeat the substantive credit decision unless facts have changed.\n\nSection: 19. Disbursement Handover\n\nOrigination teams are expected to preserve a clear stage-by-stage record and to return incomplete or changed cases to the correct control owner rather than work around the workflow. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 19. Disbursement Handover\n\nControl requirements\n\nSection: 19. Disbursement Handover\n\n• Operations may reject the handover as incomplete without declining the credit application.\n\nSection: 19. Disbursement Handover\n\n• A stale or expired approval must be revalidated before payment.\n\nSection: 19. Disbursement Handover\n\n• Material changed facts discovered during readiness checking shall be returned to underwriting.\n\nSection: 19. Disbursement Handover\n\n• Payment execution requires maker-checker controls independent of credit approval."
+        },
+        {
+          "rank": 3,
+          "status": "RETAINED",
+          "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+          "section": "14. Credit Exceptions, Overrides and Manual Underwriting",
+          "chunk_id": 43,
+          "dense_rank": 3,
+          "relevance_grade": 0,
+          "cross_encoder_score": 0.27825474739074707,
+          "text": "Section: 14. Credit Exceptions, Overrides and Manual Underwriting\n\nAn exception is a conscious departure from a stated credit rule; an override is a change to a system-generated outcome within an approved judgement framework. Both require transparent rationale and traceability.\n\nSection: 14. Credit Exceptions, Overrides and Manual Underwriting\n\nCredit Risk expects documented judgement, clear ownership and evidence that can be reconstructed after the decision. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 14. Credit Exceptions, Overrides and Manual Underwriting\n\nControl requirements\n\nSection: 14. Credit Exceptions, Overrides and Manual Underwriting\n\n• Exceptions shall be approved prospectively under CEP-006; retrospective approval does not cure an already executed policy breach.\n\nSection: 14. Credit Exceptions, Overrides and Manual Underwriting\n\n• Repeated exceptions for the same rule or sourcing channel shall be analyzed for pattern and may trigger product-policy review.\n\nSection: 14. Credit Exceptions, Overrides and Manual Underwriting"
+        },
+        {
+          "rank": 4,
+          "status": "RETAINED",
+          "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "section": "7. Income and Employment Verification",
+          "chunk_id": 22,
+          "dense_rank": 14,
+          "relevance_grade": 2,
+          "cross_encoder_score": 0.27101659774780273,
+          "text": "Section: 7. Income and Employment Verification\n\nIncome used for affordability shall be supported by the product's required evidence and checked for consistency with employment or business information.\n\nSection: 7. Income and Employment Verification\n\nOrigination teams are expected to preserve a clear stage-by-stage record and to return incomplete or changed cases to the correct control owner rather than work around the workflow. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 7. Income and Employment Verification\n\nControl requirements\n\nSection: 7. Income and Employment Verification\n\n• Salaried customers shall provide or authorize the evidence specified in the underwriting procedure.\n\nSection: 7. Income and Employment Verification\n\n• Material differences between salary documents and bank credits require explanation.\n\nSection: 7. Income and Employment Verification\n\n• Recent job changes, probation or irregular salary credits shall be referred for manual underwriting where required.\n\nSection: 7. Income and Employment Verification"
+        },
+        {
+          "rank": 5,
+          "status": "ENTERED",
+          "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "section": "17. Amended Applications and Exceptions",
+          "chunk_id": 52,
+          "dense_rank": 18,
+          "relevance_grade": 2,
+          "cross_encoder_score": 0.24893920123577118,
+          "text": "Section: 17. Amended Applications and Exceptions\n\nMaterial application changes require controlled reassessment because the original underwriting outcome may no longer represent the requested exposure.\n\nSection: 17. Amended Applications and Exceptions\n\nOrigination teams are expected to preserve a clear stage-by-stage record and to return incomplete or changed cases to the correct control owner rather than work around the workflow. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 17. Amended Applications and Exceptions\n\nControl requirements\n\nSection: 17. Amended Applications and Exceptions\n\n• Increases in amount or tenor require recalculation of affordability and re-check of authority.\n\nSection: 17. Amended Applications and Exceptions\n\n• A lower amount may be accepted without full reapproval only where the product process permits and no risk metric worsens.\n\nSection: 17. Amended Applications and Exceptions\n\n• A new employer, reduced income, additional obligation or adverse bureau event requires re-underwriting.\n\nSection: 17. Amended Applications and Exceptions"
+        }
+      ],
+      "retained_chunks": [
+        {
+          "rank": 1,
+          "status": "RETAINED",
+          "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "section": "23. Recordkeeping and Data Quality",
+          "chunk_id": 70,
+          "dense_rank": 22,
+          "relevance_grade": 2,
+          "cross_encoder_score": 0.6172672510147095,
+          "text": "Section: 23. Recordkeeping and Data Quality\n\nOrigination records shall permit reconstruction of what the customer provided, what Northstar verified, what the system calculated and who made the decision.\n\nSection: 23. Recordkeeping and Data Quality\n\nOrigination teams are expected to preserve a clear stage-by-stage record and to return incomplete or changed cases to the correct control owner rather than work around the workflow. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 23. Recordkeeping and Data Quality\n\nControl requirements\n\nSection: 23. Recordkeeping and Data Quality\n\n• Material documents shall be linked to the correct application and version.\n\nSection: 23. Recordkeeping and Data Quality\n\n• Critical underwriting inputs shall not be overwritten without retaining change history.\n\nSection: 23. Recordkeeping and Data Quality\n\n• Data corrections after decision shall identify who changed the field, why and whether reapproval was required.\n\nSection: 23. Recordkeeping and Data Quality",
+          "other_rank": 1,
+          "rank_change": 0,
+          "other_cross_encoder_score": 0.5809494853019714,
+          "score_change": -0.036318
+        },
+        {
+          "rank": 2,
+          "status": "RETAINED",
+          "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "section": "19. Disbursement Handover",
+          "chunk_id": 58,
+          "dense_rank": 44,
+          "relevance_grade": 0,
+          "cross_encoder_score": 0.42338472604751587,
+          "text": "Section: 19. Disbursement Handover\n\nThe origination team hands an approved case to Credit Operations; Operations independently verifies release conditions under LDP-013 and does not repeat the substantive credit decision unless facts have changed.\n\nSection: 19. Disbursement Handover\n\nOrigination teams are expected to preserve a clear stage-by-stage record and to return incomplete or changed cases to the correct control owner rather than work around the workflow. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 19. Disbursement Handover\n\nControl requirements\n\nSection: 19. Disbursement Handover\n\n• Operations may reject the handover as incomplete without declining the credit application.\n\nSection: 19. Disbursement Handover\n\n• A stale or expired approval must be revalidated before payment.\n\nSection: 19. Disbursement Handover\n\n• Material changed facts discovered during readiness checking shall be returned to underwriting.\n\nSection: 19. Disbursement Handover\n\n• Payment execution requires maker-checker controls independent of credit approval.",
+          "other_rank": 2,
+          "rank_change": 0,
+          "other_cross_encoder_score": 0.4186285734176636,
+          "score_change": -0.004756
+        },
+        {
+          "rank": 3,
+          "status": "RETAINED",
+          "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+          "section": "14. Credit Exceptions, Overrides and Manual Underwriting",
+          "chunk_id": 43,
+          "dense_rank": 3,
+          "relevance_grade": 0,
+          "cross_encoder_score": 0.3087417781352997,
+          "text": "Section: 14. Credit Exceptions, Overrides and Manual Underwriting\n\nAn exception is a conscious departure from a stated credit rule; an override is a change to a system-generated outcome within an approved judgement framework. Both require transparent rationale and traceability.\n\nSection: 14. Credit Exceptions, Overrides and Manual Underwriting\n\nCredit Risk expects documented judgement, clear ownership and evidence that can be reconstructed after the decision. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 14. Credit Exceptions, Overrides and Manual Underwriting\n\nControl requirements\n\nSection: 14. Credit Exceptions, Overrides and Manual Underwriting\n\n• Exceptions shall be approved prospectively under CEP-006; retrospective approval does not cure an already executed policy breach.\n\nSection: 14. Credit Exceptions, Overrides and Manual Underwriting\n\n• Repeated exceptions for the same rule or sourcing channel shall be analyzed for pattern and may trigger product-policy review.\n\nSection: 14. Credit Exceptions, Overrides and Manual Underwriting",
+          "other_rank": 3,
+          "rank_change": 0,
+          "other_cross_encoder_score": 0.27825474739074707,
+          "score_change": -0.030487
+        },
+        {
+          "rank": 4,
+          "status": "RETAINED",
+          "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "section": "7. Income and Employment Verification",
+          "chunk_id": 22,
+          "dense_rank": 14,
+          "relevance_grade": 2,
+          "cross_encoder_score": 0.25394803285598755,
+          "text": "Section: 7. Income and Employment Verification\n\nIncome used for affordability shall be supported by the product's required evidence and checked for consistency with employment or business information.\n\nSection: 7. Income and Employment Verification\n\nOrigination teams are expected to preserve a clear stage-by-stage record and to return incomplete or changed cases to the correct control owner rather than work around the workflow. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 7. Income and Employment Verification\n\nControl requirements\n\nSection: 7. Income and Employment Verification\n\n• Salaried customers shall provide or authorize the evidence specified in the underwriting procedure.\n\nSection: 7. Income and Employment Verification\n\n• Material differences between salary documents and bank credits require explanation.\n\nSection: 7. Income and Employment Verification\n\n• Recent job changes, probation or irregular salary credits shall be referred for manual underwriting where required.\n\nSection: 7. Income and Employment Verification",
+          "other_rank": 4,
+          "rank_change": 0,
+          "other_cross_encoder_score": 0.27101659774780273,
+          "score_change": 0.017069
+        }
+      ],
+      "entered_chunks": [
+        {
+          "rank": 5,
+          "status": "ENTERED",
+          "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "section": "17. Amended Applications and Exceptions",
+          "chunk_id": 52,
+          "dense_rank": 18,
+          "relevance_grade": 2,
+          "cross_encoder_score": 0.24893920123577118,
+          "text": "Section: 17. Amended Applications and Exceptions\n\nMaterial application changes require controlled reassessment because the original underwriting outcome may no longer represent the requested exposure.\n\nSection: 17. Amended Applications and Exceptions\n\nOrigination teams are expected to preserve a clear stage-by-stage record and to return incomplete or changed cases to the correct control owner rather than work around the workflow. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 17. Amended Applications and Exceptions\n\nControl requirements\n\nSection: 17. Amended Applications and Exceptions\n\n• Increases in amount or tenor require recalculation of affordability and re-check of authority.\n\nSection: 17. Amended Applications and Exceptions\n\n• A lower amount may be accepted without full reapproval only where the product process permits and no risk metric worsens.\n\nSection: 17. Amended Applications and Exceptions\n\n• A new employer, reduced income, additional obligation or adverse bureau event requires re-underwriting.\n\nSection: 17. Amended Applications and Exceptions"
+        }
+      ],
+      "exited_chunks": [
+        {
+          "rank": 5,
+          "status": "EXITED",
+          "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+          "section": "14. Credit Exceptions, Overrides and Manual Underwriting > Records and control evidence",
+          "chunk_id": 45,
+          "dense_rank": 2,
+          "relevance_grade": 0,
+          "cross_encoder_score": 0.23863151669502258,
+          "text": "Section: 14. Credit Exceptions, Overrides and Manual Underwriting > Records and control evidence\n\n• Exception request; compensating-factor evidence; override log; trend report."
+        }
+      ],
+      "diagnostics": {
+        "grade2_chunks_displaced": 0,
+        "grade0_chunks_entering": 0,
+        "grade2_chunks_entering": 1,
+        "potential_relevance_regression": false,
+        "displaced_grade2_chunk_ids": [],
+        "incoming_grade0_chunk_ids": []
+      }
+    }
+  ],
+  "summary": {
+    "questions_audited": 7,
+    "total_entered": 3,
+    "total_exited": 3,
+    "questions_with_grade2_displacement": [],
+    "questions_with_grade0_entry": [
+      "HO-021"
+    ]
+  }
+}

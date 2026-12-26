@@ -1,0 +1,148 @@
+{
+    "metadata": {
+        "version": "2.0",
+        "purpose": "Full 20-question comparison of single-query, mean-facet and max-facet BGE reranking",
+        "questions": 20
+    },
+    "questions": [
+        {
+            "id": "FP-001",
+            "facets": [
+                "What is the standard maximum DTI permitted for personal loans under the current credit risk policy?"
+            ]
+        },
+        {
+            "id": "FP-002",
+            "facets": [
+                "Which personal-loan DTI exception category covers an applicant with a DTI of 46%?",
+                "What approval authority is required for a personal-loan application in that DTI exception category?"
+            ]
+        },
+        {
+            "id": "FP-003",
+            "facets": [
+                "Which personal-loan DTI exception band applies to an applicant with a DTI of 47%?",
+                "What approvals must be obtained before an application in this exception band can proceed?"
+            ]
+        },
+        {
+            "id": "FP-004",
+            "facets": [
+                "How must a personal-loan application exceeding 48% DTI be classified?",
+                "What restrictions or escalation requirements apply to personal-loan applications above 48% DTI?"
+            ]
+        },
+        {
+            "id": "FP-005",
+            "facets": [
+                "What FOIR thresholds apply to personal-loan affordability assessments?",
+                "How should FOIR and DTI be applied together when assessing personal-loan affordability?"
+            ]
+        },
+        {
+            "id": "FP-006",
+            "facets": [
+                "Under what conditions can an applicant use the historical 50% personal-loan DTI threshold?",
+                "What application dates and transitional provisions determine whether the historical 50% threshold remains applicable?"
+            ]
+        },
+        {
+            "id": "FP-007",
+            "facets": [
+                "What is the standard personal-loan DTI limit effective from 1 June 2025 onward?",
+                "Which effective-date provisions establish the applicable personal-loan DTI standard from 1 June 2025?"
+            ]
+        },
+        {
+            "id": "FP-008",
+            "facets": [
+                "Does a legacy system configuration displaying a 50% DTI threshold establish eligibility for the historical transition?",
+                "What policy conditions must be satisfied for an application to qualify for the historical DTI transition?"
+            ]
+        },
+        {
+            "id": "FP-009",
+            "facets": [
+                "What is the standard personal-loan monetary approval limit delegated to CA1?",
+                "What is the standard personal-loan monetary approval limit delegated to CA2?"
+            ]
+        },
+        {
+            "id": "FP-010",
+            "facets": [
+                "What monetary approval authority must an approver hold to approve a credit exception?",
+                "What separate exception approval authority or delegated exception rights must the approver hold?"
+            ]
+        },
+        {
+            "id": "FP-011",
+            "facets": [
+                "What monetary approval limit applies to CA2 for standard personal loans?",
+                "Does system permission override delegated monetary approval authority for a personal loan above ₹20 lakh?"
+            ]
+        },
+        {
+            "id": "FP-012",
+            "facets": [
+                "How should the total exposure be calculated when assessing delegated authority for a personal-loan top-up?",
+                "Which delegated approval authority must be applied to the assessed personal-loan top-up exposure?"
+            ]
+        },
+        {
+            "id": "FP-013",
+            "facets": [
+                "Can retrospective approval make an already executed non-standard credit action a valid exception?",
+                "How must a non-standard credit action executed without prior exception approval be classified?"
+            ]
+        },
+        {
+            "id": "FP-014",
+            "facets": [
+                "What happens when a credit exception is used after its validity period expires?",
+                "How must an action taken using an expired credit exception be classified or handled?"
+            ]
+        },
+        {
+            "id": "FP-015",
+            "facets": [
+                "Can a known financial obligation be excluded from an applicant's DTI calculation to qualify for a personal-loan exception band?",
+                "How must known or undeclared financial obligations be identified, included, and recorded in the affordability assessment?"
+            ]
+        },
+        {
+            "id": "FP-016",
+            "facets": [
+                "Which affordability outcome ordinarily governs when DTI and FOIR assessments produce different conclusions?",
+                "What policy rule applies when DTI and FOIR affordability assessments conflict?"
+            ]
+        },
+        {
+            "id": "FP-017",
+            "facets": [
+                "What applicant and financial factors must an underwriter assess during manual underwriting?",
+                "What additional policy, risk or supporting-evidence considerations are required during manual underwriting?"
+            ]
+        },
+        {
+            "id": "FP-018",
+            "facets": [
+                "What is the validity period of a personal-loan approval under the origination policy?",
+                "What conditions apply when a personal-loan approval expires before disbursement?"
+            ]
+        },
+        {
+            "id": "FP-019",
+            "facets": [
+                "What reassessment is required when a personal-loan applicant requests a higher loan amount or longer tenor after the original assessment?",
+                "Which changes in an applicant's circumstances require renewed underwriting or reassessment of the application?"
+            ]
+        },
+        {
+            "id": "FP-020",
+            "facets": [
+                "What reasons and supporting information must an officer record when overriding a system-generated credit outcome?",
+                "What approval and audit-trail information must be recorded for a system-generated credit outcome override?"
+            ]
+        }
+    ]
+}

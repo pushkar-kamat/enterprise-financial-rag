@@ -1,0 +1,294 @@
+[
+  {
+    "id": "FP-001",
+    "question": "What is the standard personal-loan DTI limit under the current credit risk policy?",
+    "category": "policy_factual",
+    "difficulty": "easy",
+    "expected_answer": "The standard personal-loan DTI limit is 45%.",
+    "relevant_documents": ["01_Credit_Risk_Policy_CRP-001_v2.0.docx"],
+    "relevant_sections": ["9. DTI, FOIR and Existing Obligations"],
+    "relevant_chunk_ids": [28],
+    "answerable": true
+  },
+  {
+    "id": "FP-002",
+    "question": "A personal-loan applicant has a DTI of 46%. What exception category applies and what approval is required?",
+    "category": "numerical_reasoning",
+    "difficulty": "medium",
+    "expected_answer": "A DTI of 46% falls within the 45.01–46.50% E2 exception band. It requires at least CA4 / Senior Credit Manager approval.",
+    "relevant_documents": [
+      "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+      "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx"
+    ],
+    "relevant_sections": [
+      "6. Personal-Loan DTI Exception Bands",
+      "8. Exception Authority"
+    ],
+    "relevant_chunk_ids": [19, 25],
+    "answerable": true
+  },
+  {
+    "id": "FP-003",
+    "question": "A personal-loan applicant has a DTI of 47%. What approvals are required before the application can proceed?",
+    "category": "numerical_reasoning",
+    "difficulty": "medium",
+    "expected_answer": "A DTI of 47% falls within the 46.51–48.00% E3 exception band. It requires CA4 approval and separate documented Credit Risk concurrence.",
+    "relevant_documents": [
+      "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+      "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx"
+    ],
+    "relevant_sections": [
+      "6. Personal-Loan DTI Exception Bands",
+      "9. Dual Approval and Independent Concurrence"
+    ],
+    "relevant_chunk_ids": [19, 28],
+    "answerable": true
+  },
+  {
+    "id": "FP-004",
+    "question": "How should a personal-loan application with a DTI above 48% be treated?",
+    "category": "numerical_reasoning",
+    "difficulty": "medium",
+    "expected_answer": "DTI above 48% is outside the normal personal-loan standard. Any consideration requires at least Head of Credit Risk authority and should ordinarily result in decline.",
+    "relevant_documents": [
+      "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+      "02_Credit_Exception_Procedure_CEP-006_v1.3.docx"
+    ],
+    "relevant_sections": [
+      "9. DTI, FOIR and Existing Obligations",
+      "6. Personal-Loan DTI Exception Bands"
+    ],
+    "relevant_chunk_ids": [28, 19, 20],
+    "answerable": true
+  },
+  {
+    "id": "FP-005",
+    "question": "What are the personal-loan FOIR thresholds, and how should FOIR be considered alongside DTI?",
+    "category": "policy_factual",
+    "difficulty": "medium",
+    "expected_answer": "FOIR above 50% requires heightened review, while FOIR above 55% is outside standard retail appetite. FOIR must be assessed separately; satisfying a DTI exception does not automatically resolve excessive FOIR.",
+    "relevant_documents": [
+      "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+      "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+      "02_Credit_Exception_Procedure_CEP-006_v1.3.docx"
+    ],
+    "relevant_sections": [
+      "9. DTI, FOIR and Existing Obligations",
+      "10. Affordability Assessment",
+      "6. Personal-Loan DTI Exception Bands"
+    ],
+    "relevant_chunk_ids": [29, 31, 32, 20],
+    "answerable": true
+  },
+  {
+    "id": "FP-006",
+    "question": "Can an applicant use the historical 50% personal-loan DTI threshold? What conditions must be met?",
+    "category": "temporal_policy_reasoning",
+    "difficulty": "hard",
+    "expected_answer": "The historical threshold may apply only to applications submitted before 1 April 2025, with evidence of the submission date, and final approval no later than 31 May 2025. It is not a general alternative to the current 45% standard.",
+    "relevant_documents": ["01_Credit_Risk_Policy_CRP-001_v2.0.docx"],
+    "relevant_sections": [
+      "Appendix C — Historical Threshold and Transition Record"
+    ],
+    "relevant_chunk_ids": [66, 73],
+    "answerable": true
+  },
+  {
+    "id": "FP-007",
+    "question": "What personal-loan DTI standard applies from 1 June 2025 onward?",
+    "category": "temporal_policy_reasoning",
+    "difficulty": "medium",
+    "expected_answer": "The 45% standard applies from 1 June 2025 onward. Any excess must follow the current exception route.",
+    "relevant_documents": ["01_Credit_Risk_Policy_CRP-001_v2.0.docx"],
+    "relevant_sections": [
+      "Appendix C — Historical Threshold and Transition Record"
+    ],
+    "relevant_chunk_ids": [73],
+    "answerable": true
+  },
+  {
+    "id": "FP-008",
+    "question": "Does an old system configuration showing a 50% DTI threshold automatically qualify an application for the historical transition?",
+    "category": "edge_case",
+    "difficulty": "hard",
+    "expected_answer": "No. A stale system threshold is not a transition provision. The historical treatment requires the specific application submission and final-approval conditions in the transition record.",
+    "relevant_documents": ["01_Credit_Risk_Policy_CRP-001_v2.0.docx"],
+    "relevant_sections": [
+      "Appendix C — Historical Threshold and Transition Record"
+    ],
+    "relevant_chunk_ids": [66, 73],
+    "answerable": true
+  },
+  {
+    "id": "FP-009",
+    "question": "What are the standard CA1 and CA2 approval limits for personal loans?",
+    "category": "policy_factual",
+    "difficulty": "easy",
+    "expected_answer": "CA1 may approve standard personal loans up to ₹10 lakh. CA2 may approve standard personal loans up to ₹20 lakh, subject to the standard product cap and any elevated authority requirements.",
+    "relevant_documents": [
+      "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+      "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx"
+    ],
+    "relevant_sections": [
+      "13. Credit Approval and Delegated Authority",
+      "4. Personal Loan Authority"
+    ],
+    "relevant_chunk_ids": [40, 13],
+    "answerable": true
+  },
+  {
+    "id": "FP-010",
+    "question": "Is sufficient monetary approval authority alone enough to approve a credit exception?",
+    "category": "cross_document_reasoning",
+    "difficulty": "hard",
+    "expected_answer": "No. Exception authority is cumulative with monetary authority. The case must satisfy both the amount authority and the required exception-class authority. It may need to be routed to separate approvers where necessary.",
+    "relevant_documents": [
+      "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+      "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx"
+    ],
+    "relevant_sections": [
+      "8. Approval Routing and Delegated Authority",
+      "8. Exception Authority"
+    ],
+    "relevant_chunk_ids": [25, 26],
+    "answerable": true
+  },
+  {
+    "id": "FP-011",
+    "question": "Can a CA2 approve a standard personal loan above ₹20 lakh if the system permits the transaction?",
+    "category": "edge_case",
+    "difficulty": "medium",
+    "expected_answer": "No. The standard personal-loan product cap is ₹20 lakh. System access does not create approval authority, and the standard product does not permit an amount above that cap.",
+    "relevant_documents": [
+      "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+      "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx"
+    ],
+    "relevant_sections": [
+      "13. Credit Approval and Delegated Authority",
+      "4. Personal Loan Authority"
+    ],
+    "relevant_chunk_ids": [40, 13],
+    "answerable": true
+  },
+  {
+    "id": "FP-012",
+    "question": "How should a personal-loan top-up be assessed for delegated authority?",
+    "category": "policy_factual",
+    "difficulty": "medium",
+    "expected_answer": "A top-up must be assessed using the aggregate exposure after the proposed increase, not merely the incremental amount.",
+    "relevant_documents": [
+      "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx"
+    ],
+    "relevant_sections": ["4. Personal Loan Authority"],
+    "relevant_chunk_ids": [14],
+    "answerable": true
+  },
+  {
+    "id": "FP-013",
+    "question": "If an exception is approved after a non-standard credit action has already been executed, does it become a valid exception?",
+    "category": "edge_case",
+    "difficulty": "medium",
+    "expected_answer": "No. Exceptions must be approved prospectively. Retrospective endorsement may support remediation or continued exposure, but the original action remains recorded as a breach.",
+    "relevant_documents": [
+      "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+      "02_Credit_Exception_Procedure_CEP-006_v1.3.docx"
+    ],
+    "relevant_sections": [
+      "14. Credit Exceptions, Overrides and Manual Underwriting",
+      "13. Breach versus Exception"
+    ],
+    "relevant_chunk_ids": [43, 40],
+    "answerable": true
+  },
+  {
+    "id": "FP-014",
+    "question": "What happens when an expired credit exception is used after its validity period?",
+    "category": "edge_case",
+    "difficulty": "medium",
+    "expected_answer": "Using an expired exception is a breach unless it was revalidated before the relevant action.",
+    "relevant_documents": ["02_Credit_Exception_Procedure_CEP-006_v1.3.docx"],
+    "relevant_sections": ["13. Breach versus Exception"],
+    "relevant_chunk_ids": [40],
+    "answerable": true
+  },
+  {
+    "id": "FP-015",
+    "question": "Can a known financial obligation be excluded from the DTI calculation to make an applicant qualify for an exception band?",
+    "category": "edge_case",
+    "difficulty": "medium",
+    "expected_answer": "No. A known obligation cannot be excluded solely to reduce the reported DTI. Reliable evidence of undeclared obligations must be included in the affordability assessment.",
+    "relevant_documents": [
+      "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+      "04_Loan_Origination_Policy_LOP-002_v2.3.docx"
+    ],
+    "relevant_sections": [
+      "6. Personal-Loan DTI Exception Bands",
+      "10. Affordability Assessment"
+    ],
+    "relevant_chunk_ids": [20, 32],
+    "answerable": true
+  },
+  {
+    "id": "FP-016",
+    "question": "If DTI and FOIR produce different affordability conclusions, which outcome should ordinarily govern?",
+    "category": "cross_document_reasoning",
+    "difficulty": "medium",
+    "expected_answer": "The more conservative affordability outcome should ordinarily govern. DTI and FOIR must be assessed separately where required.",
+    "relevant_documents": [
+      "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+      "04_Loan_Origination_Policy_LOP-002_v2.3.docx"
+    ],
+    "relevant_sections": [
+      "9. DTI, FOIR and Existing Obligations",
+      "10. Affordability Assessment"
+    ],
+    "relevant_chunk_ids": [29, 31, 32],
+    "answerable": true
+  },
+  {
+    "id": "FP-017",
+    "question": "What factors should an underwriter consider during manual underwriting?",
+    "category": "policy_factual",
+    "difficulty": "medium",
+    "expected_answer": "The underwriter should consider income stability, existing obligations, bureau history, requested loan structure, fraud flags and material adverse information. The rationale should distinguish observed facts, judgement and compensating factors.",
+    "relevant_documents": ["04_Loan_Origination_Policy_LOP-002_v2.3.docx"],
+    "relevant_sections": ["14. Manual Underwriting"],
+    "relevant_chunk_ids": [43, 44],
+    "answerable": true
+  },
+  {
+    "id": "FP-018",
+    "question": "How long is a personal-loan approval valid under the origination policy?",
+    "category": "policy_factual",
+    "difficulty": "easy",
+    "expected_answer": "A personal-loan approval is valid for 30 calendar days unless a shorter period is imposed.",
+    "relevant_documents": ["04_Loan_Origination_Policy_LOP-002_v2.3.docx"],
+    "relevant_sections": ["15. Approval and Conditions"],
+    "relevant_chunk_ids": [46, 47],
+    "answerable": true
+  },
+  {
+    "id": "FP-019",
+    "question": "What reassessment is required if a personal-loan applicant requests a higher loan amount or longer tenor after the original assessment?",
+    "category": "cross_document_reasoning",
+    "difficulty": "medium",
+    "expected_answer": "An increase in amount or tenor requires recalculation of affordability and a re-check of approval authority. Any new policy deviation must follow the exception procedure before approval.",
+    "relevant_documents": ["04_Loan_Origination_Policy_LOP-002_v2.3.docx"],
+    "relevant_sections": ["17. Amended Applications and Exceptions"],
+    "relevant_chunk_ids": [52, 53],
+    "answerable": true
+  },
+  {
+    "id": "FP-020",
+    "question": "What information must be recorded when an officer overrides a system-generated credit outcome?",
+    "category": "policy_factual",
+    "difficulty": "medium",
+    "expected_answer": "The override record must include the original outcome, final outcome, reason for the change and approving officer.",
+    "relevant_documents": ["01_Credit_Risk_Policy_CRP-001_v2.0.docx"],
+    "relevant_sections": [
+      "14. Credit Exceptions, Overrides and Manual Underwriting"
+    ],
+    "relevant_chunk_ids": [44],
+    "answerable": true
+  }
+]

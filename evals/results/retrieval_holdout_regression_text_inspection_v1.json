@@ -1,0 +1,517 @@
+[
+  {
+    "question_id": "HO-001",
+    "question": "What information must an exception request contain so that an approver can assess the deviation without reconstructing the entire application?",
+    "dense_top5": [
+      {
+        "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+        "section": "4. Request Preparation and Minimum Information",
+        "chunk_id": 14,
+        "dense_rank": 1,
+        "relevance_grade": 2,
+        "rank": 1,
+        "text": "• Include verified income, obligations, bureau score, risk grade, requested amount, tenor and collateral information where relevant.\n\nSection: 4. Request Preparation and Minimum Information\n\n• List material adverse facts and unresolved discrepancies; do not present only positive compensating factors.\n\nSection: 4. Request Preparation and Minimum Information\n\n• Describe the effect of the exception on DTI, FOIR, LTV, exposure or other applicable measure.\n\nSection: 4. Request Preparation and Minimum Information\n\n• Confirm whether the customer has other active exceptions or recent Northstar applications."
+      },
+      {
+        "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+        "section": "11. Post-Approval Changes > Records and control evidence",
+        "chunk_id": 36,
+        "dense_rank": 2,
+        "relevance_grade": 0,
+        "rank": 2,
+        "text": "Section: 11. Post-Approval Changes > Records and control evidence\n\n• Change request; before/after metrics; revised decision; original exception record."
+      },
+      {
+        "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+        "section": "12. Exception Register and Management Reporting",
+        "chunk_id": 37,
+        "dense_rank": 3,
+        "relevance_grade": 0,
+        "rank": 3,
+        "text": "Section: 12. Exception Register and Management Reporting\n\nAll approved, declined, withdrawn and expired exception requests shall be traceable in the Credit Exception Register to support portfolio analysis and assurance.\n\nSection: 12. Exception Register and Management Reporting\n\nCredit Governance requires the request, rationale, authority and outcome to remain reconstructable from the controlled record. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 12. Exception Register and Management Reporting\n\nControl requirements\n\nSection: 12. Exception Register and Management Reporting\n\n• The register shall include application ID, product, rule, class, actual value, standard limit, reason, approver, decision and date.\n\nSection: 12. Exception Register and Management Reporting\n\n• Approved exceptions shall be linked to the final credit decision and, where applicable, the disbursement record.\n\nSection: 12. Exception Register and Management Reporting\n\n• Management reporting shall distinguish exception requests from approved exceptions and from breaches."
+      },
+      {
+        "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+        "section": "17. Amended Applications and Exceptions > Records and control evidence",
+        "chunk_id": 54,
+        "dense_rank": 4,
+        "relevance_grade": 2,
+        "rank": 4,
+        "text": "Section: 17. Amended Applications and Exceptions > Records and control evidence\n\n• Amendment log; before/after values; revised underwriting; new exception/approval where applicable."
+      },
+      {
+        "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+        "section": "17. Amended Applications and Exceptions",
+        "chunk_id": 52,
+        "dense_rank": 5,
+        "relevance_grade": 0,
+        "rank": 5,
+        "text": "Section: 17. Amended Applications and Exceptions\n\nMaterial application changes require controlled reassessment because the original underwriting outcome may no longer represent the requested exposure.\n\nSection: 17. Amended Applications and Exceptions\n\nOrigination teams are expected to preserve a clear stage-by-stage record and to return incomplete or changed cases to the correct control owner rather than work around the workflow. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 17. Amended Applications and Exceptions\n\nControl requirements\n\nSection: 17. Amended Applications and Exceptions\n\n• Increases in amount or tenor require recalculation of affordability and re-check of authority.\n\nSection: 17. Amended Applications and Exceptions\n\n• A lower amount may be accepted without full reapproval only where the product process permits and no risk metric worsens.\n\nSection: 17. Amended Applications and Exceptions\n\n• A new employer, reduced income, additional obligation or adverse bureau event requires re-underwriting.\n\nSection: 17. Amended Applications and Exceptions"
+      }
+    ],
+    "crossencoder_top5": [
+      {
+        "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+        "section": "4. Request Preparation and Minimum Information",
+        "chunk_id": 13,
+        "dense_rank": 6,
+        "cross_encoder_score": 0.9760790467262268,
+        "relevance_grade": 2,
+        "rank": 1,
+        "text": "Section: 4. Request Preparation and Minimum Information\n\nA complete request should enable an approver to understand the normal rule, the proposed deviation, relevant adverse facts and the rationale without reconstructing the entire application from unstructured notes.\n\nSection: 4. Request Preparation and Minimum Information\n\nCredit Governance requires the request, rationale, authority and outcome to remain reconstructable from the controlled record. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 4. Request Preparation and Minimum Information\n\nControl requirements\n\nSection: 4. Request Preparation and Minimum Information\n\n• State the governing document and section, normal threshold, actual value and requested treatment.\n\nSection: 4. Request Preparation and Minimum Information\n\n• Include verified income, obligations, bureau score, risk grade, requested amount, tenor and collateral information where relevant.\n\nSection: 4. Request Preparation and Minimum Information"
+      },
+      {
+        "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+        "section": "13. Breach versus Exception",
+        "chunk_id": 40,
+        "dense_rank": 14,
+        "cross_encoder_score": 0.4215121269226074,
+        "relevance_grade": 0,
+        "rank": 2,
+        "text": "Section: 13. Breach versus Exception\n\nTiming determines whether a deviation is an exception or a breach. A valid exception is approved before the non-standard action; a breach exists when the requirement was bypassed without timely authority.\n\nSection: 13. Breach versus Exception\n\nCredit Governance requires the request, rationale, authority and outcome to remain reconstructable from the controlled record. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 13. Breach versus Exception\n\nControl requirements\n\nSection: 13. Breach versus Exception\n\n• A retrospective endorsement may approve remediation or continued exposure but shall remain recorded as a breach.\n\nSection: 13. Breach versus Exception\n\n• An expired exception used after its validity window is a breach unless it was revalidated before the action.\n\nSection: 13. Breach versus Exception\n\n• Incorrect classification of a breach as an exception shall be corrected in both registers.\n\nSection: 13. Breach versus Exception"
+      },
+      {
+        "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+        "section": "3. Exception Categories and Severity",
+        "chunk_id": 10,
+        "dense_rank": 43,
+        "cross_encoder_score": 0.3998757600784302,
+        "relevance_grade": 0,
+        "rank": 3,
+        "text": "Section: 3. Exception Categories and Severity\n\nExceptions are classified E1 to E4 based on the importance of the rule, degree of deviation, customer risk and potential portfolio effect. Classification determines approval and reporting requirements.\n\nSection: 3. Exception Categories and Severity\n\nCredit Governance requires the request, rationale, authority and outcome to remain reconstructable from the controlled record. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 3. Exception Categories and Severity\n\nControl requirements\n\nSection: 3. Exception Categories and Severity\n\n• E1 is a minor documentary or administrative deviation with limited risk effect and no relaxation of a core appetite limit.\n\nSection: 3. Exception Categories and Severity\n\n• E2 is a moderate departure from a product or underwriting parameter, including lower score bands or the lower personal-loan DTI exception band.\n\nSection: 3. Exception Categories and Severity"
+      },
+      {
+        "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+        "section": "12. Exception Register and Management Reporting",
+        "chunk_id": 37,
+        "dense_rank": 3,
+        "cross_encoder_score": 0.3961799144744873,
+        "relevance_grade": 0,
+        "rank": 4,
+        "text": "Section: 12. Exception Register and Management Reporting\n\nAll approved, declined, withdrawn and expired exception requests shall be traceable in the Credit Exception Register to support portfolio analysis and assurance.\n\nSection: 12. Exception Register and Management Reporting\n\nCredit Governance requires the request, rationale, authority and outcome to remain reconstructable from the controlled record. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 12. Exception Register and Management Reporting\n\nControl requirements\n\nSection: 12. Exception Register and Management Reporting\n\n• The register shall include application ID, product, rule, class, actual value, standard limit, reason, approver, decision and date.\n\nSection: 12. Exception Register and Management Reporting\n\n• Approved exceptions shall be linked to the final credit decision and, where applicable, the disbursement record.\n\nSection: 12. Exception Register and Management Reporting\n\n• Management reporting shall distinguish exception requests from approved exceptions and from breaches."
+      },
+      {
+        "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+        "section": "1. Purpose and Operating Principle",
+        "chunk_id": 4,
+        "dense_rank": 40,
+        "cross_encoder_score": 0.3753563463687897,
+        "relevance_grade": 2,
+        "rank": 5,
+        "text": "Section: 1. Purpose and Operating Principle\n\nThis Procedure defines how a lending case may be considered when one or more facts fall outside a current credit rule but the case is not automatically prohibited. It separates valid prospective exceptions from breaches that have already occurred.\n\nSection: 1. Purpose and Operating Principle\n\nCredit Governance requires the request, rationale, authority and outcome to remain reconstructable from the controlled record. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 1. Purpose and Operating Principle\n\nControl requirements\n\nSection: 1. Purpose and Operating Principle\n\n• An exception request must identify the exact breached rule, not merely state that the case is 'non-standard'.\n\nSection: 1. Purpose and Operating Principle\n\n• The requesting officer shall explain why the exception is appropriate for this borrower and why the proposed structure remains within an acceptable risk outcome.\n\nSection: 1. Purpose and Operating Principle"
+      }
+    ]
+  },
+  {
+    "question_id": "HO-005",
+    "question": "What is the required treatment for a personal-loan applicant with a score of 630, including the minimum approval authority?",
+    "dense_top5": [
+      {
+        "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+        "section": "7. Credit-Score and Thin-File Exceptions",
+        "chunk_id": 23,
+        "dense_rank": 1,
+        "relevance_grade": 2,
+        "rank": 1,
+        "text": "• A personal-loan score of 620–639 is an E2 exception and requires at least CA3 approval in addition to manual underwriting.\n\nSection: 7. Credit-Score and Thin-File Exceptions\n\n• A score below 620 is ineligible for standard personal loans unless a separately approved program expressly provides otherwise.\n\nSection: 7. Credit-Score and Thin-File Exceptions\n\n• Thin-file cases must use alternative evidence permitted by the product procedure; absence of a score is not a reason to invent an estimated score.\n\nSection: 7. Credit-Score and Thin-File Exceptions\n\n• Recent severe delinquency may make a case ineligible irrespective of a numerical score exception."
+      },
+      {
+        "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+        "section": "8. Exception Authority",
+        "chunk_id": 26,
+        "dense_rank": 2,
+        "relevance_grade": 2,
+        "rank": 2,
+        "text": "Section: 8. Exception Authority\n\n• E4 requires CA5, CA6 or committee approval depending on the rule and portfolio significance.\n\nSection: 8. Exception Authority\n\n• A low-score personal-loan exception for score 620–639 requires CA3 minimum.\n\nSection: 8. Exception Authority\n\n• No individual authority may waive a rule expressly stated to be non-exceptionable."
+      },
+      {
+        "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+        "section": "7. Credit-Score and Thin-File Exceptions",
+        "chunk_id": 22,
+        "dense_rank": 3,
+        "relevance_grade": 2,
+        "rank": 3,
+        "text": "Section: 7. Credit-Score and Thin-File Exceptions\n\nScore exceptions are product-specific because scorecards and approval pathways differ. For personal loans, PLU-011 defines the operational score bands while this Procedure sets approval discipline.\n\nSection: 7. Credit-Score and Thin-File Exceptions\n\nCredit Governance requires the request, rationale, authority and outcome to remain reconstructable from the controlled record. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 7. Credit-Score and Thin-File Exceptions\n\nControl requirements\n\nSection: 7. Credit-Score and Thin-File Exceptions\n\n• A personal-loan score of 640–649 requires manual underwriting but is not an exception solely because the enterprise enhanced-review trigger is below 650.\n\nSection: 7. Credit-Score and Thin-File Exceptions\n\n• A personal-loan score of 620–639 is an E2 exception and requires at least CA3 approval in addition to manual underwriting.\n\nSection: 7. Credit-Score and Thin-File Exceptions"
+      },
+      {
+        "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+        "section": "4. Personal Loan Authority",
+        "chunk_id": 14,
+        "dense_rank": 4,
+        "relevance_grade": 1,
+        "rank": 4,
+        "text": "Section: 4. Personal Loan Authority\n\n• DTI exceptions, low-score exceptions and Risk Grade 4 cases may require a higher authority than the amount alone.\n\nSection: 4. Personal Loan Authority\n\n• A top-up shall be assessed on aggregate exposure after the proposed increase, not only the incremental amount."
+      },
+      {
+        "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+        "section": "4. Personal Loan Authority",
+        "chunk_id": 13,
+        "dense_rank": 5,
+        "relevance_grade": 1,
+        "rank": 5,
+        "text": "Section: 4. Personal Loan Authority\n\nStandard personal loans retain the general CA1 and CA2 retail limits but remain subject to the product cap and any elevated authority triggered by risk or exception status.\n\nSection: 4. Personal Loan Authority\n\nAuthority administration treats the controlled schedule as the source of decision rights; workflow permissions are supporting evidence only. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 4. Personal Loan Authority\n\nControl requirements\n\nSection: 4. Personal Loan Authority\n\n• CA1 may approve standard personal loans up to ₹10 lakh.\n\nSection: 4. Personal Loan Authority\n\n• CA2 may approve standard personal loans up to the standard product cap of ₹20 lakh.\n\nSection: 4. Personal Loan Authority\n\n• CA3 and above may approve within their general monetary limit only where a separately approved personal-loan program permits an amount above ₹20 lakh; the standard product does not.\n\nSection: 4. Personal Loan Authority\n\n• DTI exceptions, low-score exceptions and Risk Grade 4 cases may require a higher authority than the amount alone."
+      }
+    ],
+    "crossencoder_top5": [
+      {
+        "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+        "section": "8. Exception Authority",
+        "chunk_id": 26,
+        "dense_rank": 2,
+        "cross_encoder_score": 0.5459897518157959,
+        "relevance_grade": 2,
+        "rank": 1,
+        "text": "Section: 8. Exception Authority\n\n• E4 requires CA5, CA6 or committee approval depending on the rule and portfolio significance.\n\nSection: 8. Exception Authority\n\n• A low-score personal-loan exception for score 620–639 requires CA3 minimum.\n\nSection: 8. Exception Authority\n\n• No individual authority may waive a rule expressly stated to be non-exceptionable."
+      },
+      {
+        "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+        "section": "7. Credit-Score and Thin-File Exceptions",
+        "chunk_id": 22,
+        "dense_rank": 3,
+        "cross_encoder_score": 0.43121206760406494,
+        "relevance_grade": 2,
+        "rank": 2,
+        "text": "Section: 7. Credit-Score and Thin-File Exceptions\n\nScore exceptions are product-specific because scorecards and approval pathways differ. For personal loans, PLU-011 defines the operational score bands while this Procedure sets approval discipline.\n\nSection: 7. Credit-Score and Thin-File Exceptions\n\nCredit Governance requires the request, rationale, authority and outcome to remain reconstructable from the controlled record. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 7. Credit-Score and Thin-File Exceptions\n\nControl requirements\n\nSection: 7. Credit-Score and Thin-File Exceptions\n\n• A personal-loan score of 640–649 requires manual underwriting but is not an exception solely because the enterprise enhanced-review trigger is below 650.\n\nSection: 7. Credit-Score and Thin-File Exceptions\n\n• A personal-loan score of 620–639 is an E2 exception and requires at least CA3 approval in addition to manual underwriting.\n\nSection: 7. Credit-Score and Thin-File Exceptions"
+      },
+      {
+        "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+        "section": "7. Credit-Score and Thin-File Exceptions",
+        "chunk_id": 23,
+        "dense_rank": 1,
+        "cross_encoder_score": 0.3319302499294281,
+        "relevance_grade": 2,
+        "rank": 3,
+        "text": "• A personal-loan score of 620–639 is an E2 exception and requires at least CA3 approval in addition to manual underwriting.\n\nSection: 7. Credit-Score and Thin-File Exceptions\n\n• A score below 620 is ineligible for standard personal loans unless a separately approved program expressly provides otherwise.\n\nSection: 7. Credit-Score and Thin-File Exceptions\n\n• Thin-file cases must use alternative evidence permitted by the product procedure; absence of a score is not a reason to invent an estimated score.\n\nSection: 7. Credit-Score and Thin-File Exceptions\n\n• Recent severe delinquency may make a case ineligible irrespective of a numerical score exception."
+      },
+      {
+        "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+        "section": "Appendix C — Approval Examples",
+        "chunk_id": 55,
+        "dense_rank": 6,
+        "cross_encoder_score": 0.2269424945116043,
+        "relevance_grade": 1,
+        "rank": 4,
+        "text": "Table 6\nSection: Appendix C — Approval Examples\n\nRow 1: Case: ₹9L standard personal loan, Risk Grade 2 | Required authority: CA1\nRow 2: Case: ₹9L new-vehicle loan | Required authority: CA2 because CA1 vehicle cap is ₹8L\nRow 3: Case: ₹7L used-vehicle loan | Required authority: CA2 because CA1 used-vehicle cap is ₹6L\nRow 4: Case: ₹8L SME facility | Required authority: CA2 because CA1 SME cap is ₹5L\nRow 5: Case: ₹8L PL at 46.0% DTI | Required authority: CA4 due DTI exception, despite low amount\nRow 6: Case: ₹15L PL score 635 | Required authority: CA3 minimum for score exception; amount also within CA2, so CA3 governs\nRow 7: Case: ₹30L standard personal loan under ordinary product | Required authority: Not approvable under standard ₹20L product cap merely by using CA3"
+      },
+      {
+        "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+        "section": "Appendix B — Personal-Loan DTI Routing",
+        "chunk_id": 57,
+        "dense_rank": 22,
+        "cross_encoder_score": 0.09541972726583481,
+        "relevance_grade": 0,
+        "rank": 5,
+        "text": "Table 5\nSection: Appendix B — Personal-Loan DTI Routing\n\nRow 1: DTI: ≤45.00% | Status: Standard | Exception class: None for DTI alone | Minimum approval: Normal amount/risk authority\nRow 2: DTI: 45.01–46.50% | Status: Permitted only by exception | Exception class: E2 | Minimum approval: CA4 / Senior Credit Manager\nRow 3: DTI: 46.51–48.00% | Status: Permitted only by exception | Exception class: E3 | Minimum approval: CA4 + Credit Risk concurrence\nRow 4: DTI: >48.00% | Status: Outside normal standard | Exception class: E4-style material consideration | Minimum approval: Head of Credit Risk minimum; ordinarily decline"
+      }
+    ]
+  },
+  {
+    "question_id": "HO-010",
+    "question": "What controls apply when an employee receives temporary delegated credit authority, and what happens after the delegation expires?",
+    "dense_top5": [
+      {
+        "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+        "section": "10. Temporary Delegation and Acting Authority",
+        "chunk_id": 32,
+        "dense_rank": 1,
+        "relevance_grade": 2,
+        "rank": 1,
+        "text": "• An acting title alone does not create authority until the controlled assignment is effective.\n\nSection: 10. Temporary Delegation and Acting Authority\n\n• Expired temporary authority shall be removed from systems promptly.\n\nSection: 10. Temporary Delegation and Acting Authority\n\n• Decisions made after expiry are breaches even if the person previously held valid acting authority."
+      },
+      {
+        "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+        "section": "10. Temporary Delegation and Acting Authority",
+        "chunk_id": 31,
+        "dense_rank": 2,
+        "relevance_grade": 2,
+        "rank": 2,
+        "text": "Section: 10. Temporary Delegation and Acting Authority\n\nTemporary authority may be granted for leave coverage, vacancy or business continuity but shall be documented, time-limited and no greater than the grantor's own authority.\n\nSection: 10. Temporary Delegation and Acting Authority\n\nAuthority administration treats the controlled schedule as the source of decision rights; workflow permissions are supporting evidence only. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 10. Temporary Delegation and Acting Authority\n\nControl requirements\n\nSection: 10. Temporary Delegation and Acting Authority\n\n• The grant shall specify role, product, amount, exception rights, start date and end date.\n\nSection: 10. Temporary Delegation and Acting Authority\n\n• Temporary delegation does not transfer reserved committee powers.\n\nSection: 10. Temporary Delegation and Acting Authority\n\n• An acting title alone does not create authority until the controlled assignment is effective.\n\nSection: 10. Temporary Delegation and Acting Authority"
+      },
+      {
+        "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+        "section": "13. Credit Approval and Delegated Authority",
+        "chunk_id": 41,
+        "dense_rank": 3,
+        "relevance_grade": 1,
+        "rank": 3,
+        "text": "Section: 13. Credit Approval and Delegated Authority\n\n• Risk Grade 4 and material exceptions may require higher authority than the monetary amount alone would indicate.\n\nSection: 13. Credit Approval and Delegated Authority\n\n• An approver shall not approve a case where the approver has an unmanaged conflict of interest or participated in prohibited self-review.\n\nSection: 13. Credit Approval and Delegated Authority\n\n• Temporary delegations must be formally recorded and cannot exceed the grantor's own authority."
+      },
+      {
+        "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+        "section": "13. Credit Approval and Delegated Authority > Records and control evidence",
+        "chunk_id": 42,
+        "dense_rank": 4,
+        "relevance_grade": 1,
+        "rank": 4,
+        "text": "Section: 13. Credit Approval and Delegated Authority > Records and control evidence\n\n• Approval record; authority schedule version; conflict declaration where relevant; temporary-delegation record."
+      },
+      {
+        "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+        "section": "9. Time-Bound Conditions and Expiry",
+        "chunk_id": 28,
+        "dense_rank": 5,
+        "relevance_grade": 0,
+        "rank": 5,
+        "text": "Section: 9. Time-Bound Conditions and Expiry\n\nException approvals are valid only for the facts and time window on which they were based. Material changes require reassessment rather than automatic carry-forward.\n\nSection: 9. Time-Bound Conditions and Expiry\n\nCredit Governance requires the request, rationale, authority and outcome to remain reconstructable from the controlled record. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 9. Time-Bound Conditions and Expiry\n\nControl requirements\n\nSection: 9. Time-Bound Conditions and Expiry\n\n• The exception record must state any condition to be satisfied before final approval or disbursement.\n\nSection: 9. Time-Bound Conditions and Expiry\n\n• If approval validity under the product expires, the exception also expires unless revalidated by the appropriate authority.\n\nSection: 9. Time-Bound Conditions and Expiry\n\n• A material increase in amount, deterioration in score, new obligation or income reduction requires re-underwriting and may require a new exception.\n\nSection: 9. Time-Bound Conditions and Expiry"
+      }
+    ],
+    "crossencoder_top5": [
+      {
+        "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+        "section": "10. Temporary Delegation and Acting Authority",
+        "chunk_id": 32,
+        "dense_rank": 1,
+        "cross_encoder_score": 0.7889939546585083,
+        "relevance_grade": 2,
+        "rank": 1,
+        "text": "• An acting title alone does not create authority until the controlled assignment is effective.\n\nSection: 10. Temporary Delegation and Acting Authority\n\n• Expired temporary authority shall be removed from systems promptly.\n\nSection: 10. Temporary Delegation and Acting Authority\n\n• Decisions made after expiry are breaches even if the person previously held valid acting authority."
+      },
+      {
+        "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+        "section": "11. Conflicts of Interest and Self-Approval Restrictions",
+        "chunk_id": 34,
+        "dense_rank": 15,
+        "cross_encoder_score": 0.5573763847351074,
+        "relevance_grade": 0,
+        "rank": 2,
+        "text": "Section: 11. Conflicts of Interest and Self-Approval Restrictions\n\nDelegated authority is subject to conflict and independence controls. An approver shall not use authority where personal, financial or reporting relationships could compromise objective judgement.\n\nSection: 11. Conflicts of Interest and Self-Approval Restrictions\n\nAuthority administration treats the controlled schedule as the source of decision rights; workflow permissions are supporting evidence only. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 11. Conflicts of Interest and Self-Approval Restrictions\n\nControl requirements\n\nSection: 11. Conflicts of Interest and Self-Approval Restrictions\n\n• Employees shall not approve their own lending applications or those of closely related parties where the conflict standard requires recusal.\n\nSection: 11. Conflicts of Interest and Self-Approval Restrictions\n\n• An originator may not perform a required independent credit approval merely because the originator also holds a credit title.\n\nSection: 11. Conflicts of Interest and Self-Approval Restrictions"
+      },
+      {
+        "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+        "section": "10. Temporary Delegation and Acting Authority",
+        "chunk_id": 31,
+        "dense_rank": 2,
+        "cross_encoder_score": 0.39642325043678284,
+        "relevance_grade": 2,
+        "rank": 3,
+        "text": "Section: 10. Temporary Delegation and Acting Authority\n\nTemporary authority may be granted for leave coverage, vacancy or business continuity but shall be documented, time-limited and no greater than the grantor's own authority.\n\nSection: 10. Temporary Delegation and Acting Authority\n\nAuthority administration treats the controlled schedule as the source of decision rights; workflow permissions are supporting evidence only. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 10. Temporary Delegation and Acting Authority\n\nControl requirements\n\nSection: 10. Temporary Delegation and Acting Authority\n\n• The grant shall specify role, product, amount, exception rights, start date and end date.\n\nSection: 10. Temporary Delegation and Acting Authority\n\n• Temporary delegation does not transfer reserved committee powers.\n\nSection: 10. Temporary Delegation and Acting Authority\n\n• An acting title alone does not create authority until the controlled assignment is effective.\n\nSection: 10. Temporary Delegation and Acting Authority"
+      },
+      {
+        "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+        "section": "13. Credit Approval and Delegated Authority > Records and control evidence",
+        "chunk_id": 42,
+        "dense_rank": 4,
+        "cross_encoder_score": 0.21432235836982727,
+        "relevance_grade": 1,
+        "rank": 4,
+        "text": "Section: 13. Credit Approval and Delegated Authority > Records and control evidence\n\n• Approval record; authority schedule version; conflict declaration where relevant; temporary-delegation record."
+      },
+      {
+        "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+        "section": "13. Credit Approval and Delegated Authority",
+        "chunk_id": 41,
+        "dense_rank": 3,
+        "cross_encoder_score": 0.19185005128383636,
+        "relevance_grade": 1,
+        "rank": 5,
+        "text": "Section: 13. Credit Approval and Delegated Authority\n\n• Risk Grade 4 and material exceptions may require higher authority than the monetary amount alone would indicate.\n\nSection: 13. Credit Approval and Delegated Authority\n\n• An approver shall not approve a case where the approver has an unmanaged conflict of interest or participated in prohibited self-review.\n\nSection: 13. Credit Approval and Delegated Authority\n\n• Temporary delegations must be formally recorded and cannot exceed the grantor's own authority."
+      }
+    ]
+  },
+  {
+    "question_id": "HO-011",
+    "question": "Can an employee approve a lending application originated by that same employee if the employee holds sufficient credit authority?",
+    "dense_top5": [
+      {
+        "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+        "section": "13. Credit Approval and Delegated Authority",
+        "chunk_id": 41,
+        "dense_rank": 1,
+        "relevance_grade": 2,
+        "rank": 1,
+        "text": "Section: 13. Credit Approval and Delegated Authority\n\n• Risk Grade 4 and material exceptions may require higher authority than the monetary amount alone would indicate.\n\nSection: 13. Credit Approval and Delegated Authority\n\n• An approver shall not approve a case where the approver has an unmanaged conflict of interest or participated in prohibited self-review.\n\nSection: 13. Credit Approval and Delegated Authority\n\n• Temporary delegations must be formally recorded and cannot exceed the grantor's own authority."
+      },
+      {
+        "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+        "section": "11. Conflicts of Interest and Self-Approval Restrictions",
+        "chunk_id": 35,
+        "dense_rank": 2,
+        "relevance_grade": 2,
+        "rank": 2,
+        "text": "• An originator may not perform a required independent credit approval merely because the originator also holds a credit title.\n\nSection: 11. Conflicts of Interest and Self-Approval Restrictions\n\n• Referral fees, dealer relationships or sales incentives must not influence exception approval.\n\nSection: 11. Conflicts of Interest and Self-Approval Restrictions\n\n• Potential conflicts shall be disclosed and the case reassigned where independence is impaired.\n\nSection: 11. Conflicts of Interest and Self-Approval Restrictions\n\n• Conflict-driven reassignment does not reduce the authority level required."
+      },
+      {
+        "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+        "section": "11. Conflicts of Interest and Self-Approval Restrictions",
+        "chunk_id": 34,
+        "dense_rank": 3,
+        "relevance_grade": 2,
+        "rank": 3,
+        "text": "Section: 11. Conflicts of Interest and Self-Approval Restrictions\n\nDelegated authority is subject to conflict and independence controls. An approver shall not use authority where personal, financial or reporting relationships could compromise objective judgement.\n\nSection: 11. Conflicts of Interest and Self-Approval Restrictions\n\nAuthority administration treats the controlled schedule as the source of decision rights; workflow permissions are supporting evidence only. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 11. Conflicts of Interest and Self-Approval Restrictions\n\nControl requirements\n\nSection: 11. Conflicts of Interest and Self-Approval Restrictions\n\n• Employees shall not approve their own lending applications or those of closely related parties where the conflict standard requires recusal.\n\nSection: 11. Conflicts of Interest and Self-Approval Restrictions\n\n• An originator may not perform a required independent credit approval merely because the originator also holds a credit title.\n\nSection: 11. Conflicts of Interest and Self-Approval Restrictions"
+      },
+      {
+        "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+        "section": "13. Credit Approval and Delegated Authority",
+        "chunk_id": 40,
+        "dense_rank": 4,
+        "relevance_grade": 0,
+        "rank": 4,
+        "text": "Section: 13. Credit Approval and Delegated Authority\n\nCredit decisions must be made by an officer or committee holding sufficient delegated authority for the product, amount, risk grade and exception status. Authority is personal to the designated role and remains subject to restrictions stated in CDAS-007.\n\nSection: 13. Credit Approval and Delegated Authority\n\nCredit Risk expects documented judgement, clear ownership and evidence that can be reconstructed after the decision. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 13. Credit Approval and Delegated Authority\n\nControl requirements\n\nSection: 13. Credit Approval and Delegated Authority\n\n• CA1 may approve standard personal loans up to ₹10 lakh but is limited to ₹8 lakh for new-vehicle finance, ₹6 lakh for used-vehicle finance and ₹5 lakh for SME lending.\n\nSection: 13. Credit Approval and Delegated Authority\n\n• CA2 may approve standard personal loans up to ₹20 lakh; higher amounts require progressively senior authority even if system access permits entry.\n\nSection: 13. Credit Approval and Delegated Authority"
+      },
+      {
+        "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+        "section": "2. Scope and Applicability",
+        "chunk_id": 8,
+        "dense_rank": 5,
+        "relevance_grade": 0,
+        "rank": 5,
+        "text": "• Investment counterparty risk is outside this Policy except where a lending-style exposure is expressly brought within scope.\n\nSection: 2. Scope and Applicability\n\n• Collections activity after default is governed by collections procedures, but risk classification and credit reporting requirements in this Policy continue to apply.\n\nSection: 2. Scope and Applicability\n\n• Employee lending may use separately approved program parameters; any departure from enterprise minimum controls must be explicit in that program approval."
+      }
+    ],
+    "crossencoder_top5": [
+      {
+        "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+        "section": "11. Conflicts of Interest and Self-Approval Restrictions",
+        "chunk_id": 34,
+        "dense_rank": 3,
+        "cross_encoder_score": 0.8647571802139282,
+        "relevance_grade": 2,
+        "rank": 1,
+        "text": "Section: 11. Conflicts of Interest and Self-Approval Restrictions\n\nDelegated authority is subject to conflict and independence controls. An approver shall not use authority where personal, financial or reporting relationships could compromise objective judgement.\n\nSection: 11. Conflicts of Interest and Self-Approval Restrictions\n\nAuthority administration treats the controlled schedule as the source of decision rights; workflow permissions are supporting evidence only. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 11. Conflicts of Interest and Self-Approval Restrictions\n\nControl requirements\n\nSection: 11. Conflicts of Interest and Self-Approval Restrictions\n\n• Employees shall not approve their own lending applications or those of closely related parties where the conflict standard requires recusal.\n\nSection: 11. Conflicts of Interest and Self-Approval Restrictions\n\n• An originator may not perform a required independent credit approval merely because the originator also holds a credit title.\n\nSection: 11. Conflicts of Interest and Self-Approval Restrictions"
+      },
+      {
+        "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+        "section": "13. Credit Approval and Delegated Authority",
+        "chunk_id": 40,
+        "dense_rank": 4,
+        "cross_encoder_score": 0.45419827103614807,
+        "relevance_grade": 0,
+        "rank": 2,
+        "text": "Section: 13. Credit Approval and Delegated Authority\n\nCredit decisions must be made by an officer or committee holding sufficient delegated authority for the product, amount, risk grade and exception status. Authority is personal to the designated role and remains subject to restrictions stated in CDAS-007.\n\nSection: 13. Credit Approval and Delegated Authority\n\nCredit Risk expects documented judgement, clear ownership and evidence that can be reconstructed after the decision. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 13. Credit Approval and Delegated Authority\n\nControl requirements\n\nSection: 13. Credit Approval and Delegated Authority\n\n• CA1 may approve standard personal loans up to ₹10 lakh but is limited to ₹8 lakh for new-vehicle finance, ₹6 lakh for used-vehicle finance and ₹5 lakh for SME lending.\n\nSection: 13. Credit Approval and Delegated Authority\n\n• CA2 may approve standard personal loans up to ₹20 lakh; higher amounts require progressively senior authority even if system access permits entry.\n\nSection: 13. Credit Approval and Delegated Authority"
+      },
+      {
+        "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+        "section": "11. Conflicts of Interest and Self-Approval Restrictions",
+        "chunk_id": 35,
+        "dense_rank": 2,
+        "cross_encoder_score": 0.09290584921836853,
+        "relevance_grade": 2,
+        "rank": 3,
+        "text": "• An originator may not perform a required independent credit approval merely because the originator also holds a credit title.\n\nSection: 11. Conflicts of Interest and Self-Approval Restrictions\n\n• Referral fees, dealer relationships or sales incentives must not influence exception approval.\n\nSection: 11. Conflicts of Interest and Self-Approval Restrictions\n\n• Potential conflicts shall be disclosed and the case reassigned where independence is impaired.\n\nSection: 11. Conflicts of Interest and Self-Approval Restrictions\n\n• Conflict-driven reassignment does not reduce the authority level required."
+      },
+      {
+        "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+        "section": "12. KYC and AML Screening Interface",
+        "chunk_id": 37,
+        "dense_rank": 38,
+        "cross_encoder_score": 0.05146152898669243,
+        "relevance_grade": 0,
+        "rank": 4,
+        "text": "Section: 12. KYC and AML Screening Interface\n\nCredit origination shall not bypass KYC, sanctions or AML screening statuses required for onboarding. These controls remain owned by Compliance and AML functions even when they are displayed in the lending workflow.\n\nSection: 12. KYC and AML Screening Interface\n\nOrigination teams are expected to preserve a clear stage-by-stage record and to return incomplete or changed cases to the correct control owner rather than work around the workflow. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 12. KYC and AML Screening Interface\n\nControl requirements\n\nSection: 12. KYC and AML Screening Interface\n\n• A credit approver shall not override a sanctions or AML restriction using credit authority.\n\nSection: 12. KYC and AML Screening Interface\n\n• Potential PEP or sanctions matches shall follow the future KYC/AML escalation process.\n\nSection: 12. KYC and AML Screening Interface\n\n• Source-of-funds or source-of-wealth evidence may be required for designated higher-risk customer or transaction types under future procedures."
+      },
+      {
+        "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+        "section": "13. Credit Approval and Delegated Authority",
+        "chunk_id": 41,
+        "dense_rank": 1,
+        "cross_encoder_score": 0.04789641872048378,
+        "relevance_grade": 2,
+        "rank": 5,
+        "text": "Section: 13. Credit Approval and Delegated Authority\n\n• Risk Grade 4 and material exceptions may require higher authority than the monetary amount alone would indicate.\n\nSection: 13. Credit Approval and Delegated Authority\n\n• An approver shall not approve a case where the approver has an unmanaged conflict of interest or participated in prohibited self-review.\n\nSection: 13. Credit Approval and Delegated Authority\n\n• Temporary delegations must be formally recorded and cannot exceed the grantor's own authority."
+      }
+    ]
+  },
+  {
+    "question_id": "HO-017",
+    "question": "How long is a standard personal-loan approval valid, and what must happen if the approval has expired before disbursement?",
+    "dense_top5": [
+      {
+        "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+        "section": "15. Approval and Conditions",
+        "chunk_id": 47,
+        "dense_rank": 1,
+        "relevance_grade": 2,
+        "rank": 1,
+        "text": "Section: 15. Approval and Conditions\n\n• Personal-loan approvals are valid for 30 calendar days unless a shorter period is imposed.\n\nSection: 15. Approval and Conditions\n\n• Vehicle-finance approvals are generally valid for 45 calendar days; SME approvals for 60 calendar days unless the product says otherwise.\n\nSection: 15. Approval and Conditions\n\n• Conditions that materially affect credit risk cannot be waived by Operations."
+      },
+      {
+        "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+        "section": "15. Approval and Conditions",
+        "chunk_id": 46,
+        "dense_rank": 2,
+        "relevance_grade": 2,
+        "rank": 2,
+        "text": "Section: 15. Approval and Conditions\n\nA credit approval records the approved amount, tenor, pricing or structure where relevant, key conditions, authority and validity period. It is not a payment instruction.\n\nSection: 15. Approval and Conditions\n\nOrigination teams are expected to preserve a clear stage-by-stage record and to return incomplete or changed cases to the correct control owner rather than work around the workflow. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 15. Approval and Conditions\n\nControl requirements\n\nSection: 15. Approval and Conditions\n\n• Approval authority shall comply with CDAS-007 for product, amount, risk grade and exception status.\n\nSection: 15. Approval and Conditions\n\n• Approval conditions must be specific and capable of being verified before or after disbursement as stated.\n\nSection: 15. Approval and Conditions\n\n• Personal-loan approvals are valid for 30 calendar days unless a shorter period is imposed.\n\nSection: 15. Approval and Conditions"
+      },
+      {
+        "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+        "section": "20. Governance, Effective Dates and Transitional Provisions",
+        "chunk_id": 62,
+        "dense_rank": 3,
+        "relevance_grade": 0,
+        "rank": 3,
+        "text": "Section: 20. Governance, Effective Dates and Transitional Provisions\n\n• The transition does not permit a pre-1 April application to avoid new fraud, identity or material adverse-information controls identified before disbursement.\n\nSection: 20. Governance, Effective Dates and Transitional Provisions\n\n• From 1 June 2025 all active personal-loan applications shall apply the 45% standard DTI limit unless an approved exception applies.\n\nSection: 20. Governance, Effective Dates and Transitional Provisions\n\n• Stale system configuration showing the old 50% threshold does not create a customer entitlement or approver authority.\n\nSection: 20. Governance, Effective Dates and Transitional Provisions\n\n• Where another controlled document still refers to the old threshold, the newer Board-approved Policy prevails unless that document contains a valid product-specific or transition rule."
+      },
+      {
+        "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+        "section": "20. Governance, Effective Dates and Transitional Provisions",
+        "chunk_id": 61,
+        "dense_rank": 4,
+        "relevance_grade": 0,
+        "rank": 4,
+        "text": "Section: 20. Governance, Effective Dates and Transitional Provisions\n\nThis version takes effect on 1 April 2025. Decisions must generally apply the rule set in force when final credit approval is granted, except where an approved transition provision explicitly protects an earlier application population.\n\nSection: 20. Governance, Effective Dates and Transitional Provisions\n\nCredit Risk expects documented judgement, clear ownership and evidence that can be reconstructed after the decision. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 20. Governance, Effective Dates and Transitional Provisions\n\nControl requirements\n\nSection: 20. Governance, Effective Dates and Transitional Provisions\n\n• Applications first submitted before 1 April 2025 may use the prior 50% personal-loan DTI limit only where submission time is evidenced and final approval occurred no later than 31 May 2025.\n\nSection: 20. Governance, Effective Dates and Transitional Provisions"
+      },
+      {
+        "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+        "section": "9. Credit Bureau Verification",
+        "chunk_id": 29,
+        "dense_rank": 5,
+        "relevance_grade": 2,
+        "rank": 5,
+        "text": "• Discrepancies between bureau liabilities and declared obligations shall be resolved before affordability is finalized.\n\nSection: 9. Credit Bureau Verification\n\n• Multiple recent enquiries or concurrent Northstar applications shall be reviewed for leverage or fraud concerns.\n\nSection: 9. Credit Bureau Verification\n\n• A fresh bureau check may be required where approval validity expires or material time passes before disbursement."
+      }
+    ],
+    "crossencoder_top5": [
+      {
+        "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+        "section": "15. Approval and Conditions",
+        "chunk_id": 46,
+        "dense_rank": 2,
+        "cross_encoder_score": 0.939418613910675,
+        "relevance_grade": 2,
+        "rank": 1,
+        "text": "Section: 15. Approval and Conditions\n\nA credit approval records the approved amount, tenor, pricing or structure where relevant, key conditions, authority and validity period. It is not a payment instruction.\n\nSection: 15. Approval and Conditions\n\nOrigination teams are expected to preserve a clear stage-by-stage record and to return incomplete or changed cases to the correct control owner rather than work around the workflow. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 15. Approval and Conditions\n\nControl requirements\n\nSection: 15. Approval and Conditions\n\n• Approval authority shall comply with CDAS-007 for product, amount, risk grade and exception status.\n\nSection: 15. Approval and Conditions\n\n• Approval conditions must be specific and capable of being verified before or after disbursement as stated.\n\nSection: 15. Approval and Conditions\n\n• Personal-loan approvals are valid for 30 calendar days unless a shorter period is imposed.\n\nSection: 15. Approval and Conditions"
+      },
+      {
+        "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+        "section": "15. Approval and Conditions",
+        "chunk_id": 47,
+        "dense_rank": 1,
+        "cross_encoder_score": 0.9254509806632996,
+        "relevance_grade": 2,
+        "rank": 2,
+        "text": "Section: 15. Approval and Conditions\n\n• Personal-loan approvals are valid for 30 calendar days unless a shorter period is imposed.\n\nSection: 15. Approval and Conditions\n\n• Vehicle-finance approvals are generally valid for 45 calendar days; SME approvals for 60 calendar days unless the product says otherwise.\n\nSection: 15. Approval and Conditions\n\n• Conditions that materially affect credit risk cannot be waived by Operations."
+      },
+      {
+        "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+        "section": "9. Time-Bound Conditions and Expiry",
+        "chunk_id": 28,
+        "dense_rank": 7,
+        "cross_encoder_score": 0.2795466482639313,
+        "relevance_grade": 1,
+        "rank": 3,
+        "text": "Section: 9. Time-Bound Conditions and Expiry\n\nException approvals are valid only for the facts and time window on which they were based. Material changes require reassessment rather than automatic carry-forward.\n\nSection: 9. Time-Bound Conditions and Expiry\n\nCredit Governance requires the request, rationale, authority and outcome to remain reconstructable from the controlled record. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 9. Time-Bound Conditions and Expiry\n\nControl requirements\n\nSection: 9. Time-Bound Conditions and Expiry\n\n• The exception record must state any condition to be satisfied before final approval or disbursement.\n\nSection: 9. Time-Bound Conditions and Expiry\n\n• If approval validity under the product expires, the exception also expires unless revalidated by the appropriate authority.\n\nSection: 9. Time-Bound Conditions and Expiry\n\n• A material increase in amount, deterioration in score, new obligation or income reduction requires re-underwriting and may require a new exception.\n\nSection: 9. Time-Bound Conditions and Expiry"
+      },
+      {
+        "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+        "section": "20. Governance, Effective Dates and Transitional Provisions",
+        "chunk_id": 62,
+        "dense_rank": 3,
+        "cross_encoder_score": 0.26733678579330444,
+        "relevance_grade": 0,
+        "rank": 4,
+        "text": "Section: 20. Governance, Effective Dates and Transitional Provisions\n\n• The transition does not permit a pre-1 April application to avoid new fraud, identity or material adverse-information controls identified before disbursement.\n\nSection: 20. Governance, Effective Dates and Transitional Provisions\n\n• From 1 June 2025 all active personal-loan applications shall apply the 45% standard DTI limit unless an approved exception applies.\n\nSection: 20. Governance, Effective Dates and Transitional Provisions\n\n• Stale system configuration showing the old 50% threshold does not create a customer entitlement or approver authority.\n\nSection: 20. Governance, Effective Dates and Transitional Provisions\n\n• Where another controlled document still refers to the old threshold, the newer Board-approved Policy prevails unless that document contains a valid product-specific or transition rule."
+      },
+      {
+        "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+        "section": "15. Historical and Transitional Treatment",
+        "chunk_id": 47,
+        "dense_rank": 9,
+        "cross_encoder_score": 0.1686592549085617,
+        "relevance_grade": 0,
+        "rank": 5,
+        "text": "• A case submitted on or after 1 April 2025 must use the 45% standard and current exception bands.\n\nSection: 15. Historical and Transitional Treatment\n\n• From 1 June 2025, no active personal-loan case may rely on the former 50% standard solely because an older procedure or system rule remains visible.\n\nSection: 15. Historical and Transitional Treatment\n\n• Historical exceptions shall retain the policy/version reference that applied when approved.\n\nSection: 15. Historical and Transitional Treatment\n\n• Future policy changes shall be implemented through an effective-date note rather than rewriting prior exception records."
+      }
+    ]
+  }
+]

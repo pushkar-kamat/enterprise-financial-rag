@@ -1,0 +1,215 @@
+[
+  {
+    "id": "FP-001",
+    "question": "What is the standard personal-loan DTI limit under the current credit risk policy?",
+    "chunks": [
+      {
+        "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+        "section": "9. DTI, FOIR and Existing Obligations",
+        "chunk_id": 29,
+        "relevance_grade": 0,
+        "reason": ""
+      },
+      {
+        "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+        "section": "6. Personal-Loan DTI Exception Bands",
+        "chunk_id": 20,
+        "relevance_grade": 0,
+        "reason": ""
+      },
+      {
+        "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+        "section": "9. DTI, FOIR and Existing Obligations",
+        "chunk_id": 28,
+        "relevance_grade": 2,
+        "reason": ""
+      },
+      {
+        "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+        "section": "Appendix B — Illustrative Credit and LTV Parameters",
+        "chunk_id": 72,
+        "relevance_grade": 2,
+        "reason": ""
+      },
+      {
+        "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+        "section": "6. Personal-Loan DTI Exception Bands",
+        "chunk_id": 19,
+        "relevance_grade": 2,
+        "reason": ""
+      },
+      {
+        "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+        "section": "Document Control > Revision History",
+        "chunk_id": 70,
+        "relevance_grade": 2,
+        "reason": ""
+      },
+      {
+        "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+        "section": "Appendix C — Historical Threshold and Transition Record",
+        "chunk_id": 73,
+        "relevance_grade": 2,
+        "reason": ""
+      }
+    ]
+  },
+  {
+    "id": "FP-004",
+    "question": "How should a personal-loan application with a DTI above 48% be treated?",
+    "chunks": [
+      {
+        "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+        "section": "9. DTI, FOIR and Existing Obligations",
+        "chunk_id": 29,
+        "relevance_grade": 1,
+        "reason": ""
+      },
+      {
+        "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+        "section": "6. Personal-Loan DTI Exception Bands",
+        "chunk_id": 20,
+        "relevance_grade": 2,
+        "reason": ""
+      },
+      {
+        "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+        "section": "4. Personal Loan Authority",
+        "chunk_id": 14,
+        "relevance_grade": 0,
+        "reason": ""
+      },
+      {
+        "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+        "section": "9. DTI, FOIR and Existing Obligations",
+        "chunk_id": 28,
+        "relevance_grade": 1,
+        "reason": ""
+      },
+      {
+        "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+        "section": "6. Personal-Loan DTI Exception Bands",
+        "chunk_id": 19,
+        "relevance_grade": 2,
+        "reason": ""
+      },
+      {
+        "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+        "section": "Appendix B — Illustrative Credit and LTV Parameters",
+        "chunk_id": 72,
+        "relevance_grade": 1,
+        "reason": ""
+      }
+    ]
+  },
+  {
+    "id": "FP-007",
+    "question": "What personal-loan DTI standard applies from 1 June 2025 onward?",
+    "chunks": [
+      {
+        "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+        "section": "Appendix C — Historical Threshold and Transition Record",
+        "chunk_id": 73,
+        "relevance_grade": 2,
+        "reason": ""
+      },
+      {
+        "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+        "section": "20. Governance, Effective Dates and Transitional Provisions",
+        "chunk_id": 62,
+        "relevance_grade": 2,
+        "reason": ""
+      },
+      {
+        "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+        "section": "20. Governance, Effective Dates and Transitional Provisions",
+        "chunk_id": 61,
+        "relevance_grade": 1,
+        "reason": ""
+      },
+      {
+        "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+        "section": "Document Control > Revision History",
+        "chunk_id": 70,
+        "relevance_grade": 1,
+        "reason": ""
+      },
+      {
+        "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+        "section": "24. Governance and Effective-Date Treatment",
+        "chunk_id": 74,
+        "relevance_grade": 2,
+        "reason": ""
+      },
+      {
+        "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+        "section": "15. Historical and Transitional Treatment",
+        "chunk_id": 47,
+        "relevance_grade": 2,
+        "reason": ""
+      }
+    ]
+  },
+  {
+    "id": "FP-008",
+    "question": "Does an old system configuration showing a 50% DTI threshold automatically qualify an application for the historical transition?",
+    "chunks": [
+      {
+        "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+        "section": "20. Governance, Effective Dates and Transitional Provisions",
+        "chunk_id": 62,
+        "relevance_grade": 2,
+        "reason": ""
+      },
+      {
+        "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+        "section": "Appendix C — Historical Threshold and Transition Record",
+        "chunk_id": 73,
+        "relevance_grade": 2,
+        "reason": ""
+      },
+      {
+        "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+        "section": "15. Historical and Transitional Treatment",
+        "chunk_id": 46,
+        "relevance_grade": 1,
+        "reason": ""
+      },
+      {
+        "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+        "section": "15. Historical and Transitional Treatment",
+        "chunk_id": 47,
+        "relevance_grade": 2,
+        "reason": ""
+      },
+      {
+        "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+        "section": "20. Governance, Effective Dates and Transitional Provisions",
+        "chunk_id": 61,
+        "relevance_grade": 1,
+        "reason": ""
+      },
+      {
+        "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+        "section": "Appendix D — Illustrative Edge Cases",
+        "chunk_id": 59,
+        "relevance_grade": 1,
+        "reason": ""
+      },
+      {
+        "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+        "section": "24. Governance and Effective-Date Treatment",
+        "chunk_id": 74,
+        "relevance_grade": 2,
+        "reason": ""
+      },
+      {
+        "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+        "section": "Appendix C — Historical Threshold and Transition Record",
+        "chunk_id": 66,
+        "relevance_grade": 2,
+        "reason": ""
+      }
+    ]
+  }
+]

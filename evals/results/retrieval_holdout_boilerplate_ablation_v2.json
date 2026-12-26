@@ -1,0 +1,2935 @@
+{
+  "metadata": {
+    "experiment": "holdout_boilerplate_ablation_v1",
+    "model": "BAAI/bge-reranker-v2-m3",
+    "device": "mps",
+    "questions": 24,
+    "candidate_depth": 50,
+    "evaluation_k": 5,
+    "batch_size": 16,
+    "max_length": 512,
+    "grading_source": "/Users/pushkarkamat/Desktop/financial-rag-github-test/evals/results/retrieval_holdout_grading_report_v1.json",
+    "candidate_source": "/Users/pushkarkamat/Desktop/financial-rag-github-test/evals/results/retrieval_holdout_candidates_v1.json",
+    "removed_boilerplate": [
+      "The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise."
+    ],
+    "affected_chunks": 455,
+    "total_chunks": 1200,
+    "characters_removed": 70070,
+    "grading_status": "provisional_llm_assisted_human_review_required"
+  },
+  "original_text": {
+    "summary": {
+      "precision_at_5": 0.666667,
+      "recall_at_5": 0.420563,
+      "mrr_at_5": 1.0,
+      "ndcg_at_5": 0.767281
+    },
+    "per_question": [
+      {
+        "question_id": "HO-001",
+        "question": "What information must an exception request contain so that an approver can assess the deviation without reconstructing the entire application?",
+        "metrics": {
+          "precision_at_5": 0.4,
+          "recall_at_5": 0.142857,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.470365
+        },
+        "top5": [
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "4. Request Preparation and Minimum Information",
+            "chunk_id": 13,
+            "dense_rank": 6,
+            "cross_encoder_score": 0.9760790467262268,
+            "relevance_grade": 2,
+            "rank": 1
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "13. Breach versus Exception",
+            "chunk_id": 40,
+            "dense_rank": 14,
+            "cross_encoder_score": 0.4215121269226074,
+            "relevance_grade": 0,
+            "rank": 2
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "3. Exception Categories and Severity",
+            "chunk_id": 10,
+            "dense_rank": 43,
+            "cross_encoder_score": 0.3998757600784302,
+            "relevance_grade": 0,
+            "rank": 3
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "12. Exception Register and Management Reporting",
+            "chunk_id": 37,
+            "dense_rank": 3,
+            "cross_encoder_score": 0.3961799144744873,
+            "relevance_grade": 0,
+            "rank": 4
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "1. Purpose and Operating Principle",
+            "chunk_id": 4,
+            "dense_rank": 40,
+            "cross_encoder_score": 0.3753563463687897,
+            "relevance_grade": 2,
+            "rank": 5
+          }
+        ]
+      },
+      {
+        "question_id": "HO-002",
+        "question": "Which compensating factors may support a credit exception, and which commonly cited factors are explicitly insufficient on their own?",
+        "metrics": {
+          "precision_at_5": 1.0,
+          "recall_at_5": 0.555556,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0
+        },
+        "top5": [
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "5. Compensating Factors",
+            "chunk_id": 16,
+            "dense_rank": 2,
+            "cross_encoder_score": 0.9489517211914062,
+            "relevance_grade": 2,
+            "rank": 1
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "14. Credit Exceptions, Overrides and Manual Underwriting",
+            "chunk_id": 44,
+            "dense_rank": 3,
+            "cross_encoder_score": 0.3842610716819763,
+            "relevance_grade": 2,
+            "rank": 2
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "5. Compensating Factors",
+            "chunk_id": 17,
+            "dense_rank": 1,
+            "cross_encoder_score": 0.2118084579706192,
+            "relevance_grade": 2,
+            "rank": 3
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "14. Credit Exceptions, Overrides and Manual Underwriting > Records and control evidence",
+            "chunk_id": 45,
+            "dense_rank": 4,
+            "cross_encoder_score": 0.15142300724983215,
+            "relevance_grade": 1,
+            "rank": 4
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "Appendix D — Credit Edge-Case Treatment",
+            "chunk_id": 74,
+            "dense_rank": 19,
+            "cross_encoder_score": 0.13107247650623322,
+            "relevance_grade": 1,
+            "rank": 5
+          }
+        ]
+      },
+      {
+        "question_id": "HO-003",
+        "question": "How should a personal-loan application with a DTI of 47.2% be classified, and what approvals are required?",
+        "metrics": {
+          "precision_at_5": 1.0,
+          "recall_at_5": 0.166667,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.857342
+        },
+        "top5": [
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "6. Personal-Loan DTI Exception Bands",
+            "chunk_id": 19,
+            "dense_rank": 4,
+            "cross_encoder_score": 0.9399685263633728,
+            "relevance_grade": 2,
+            "rank": 1
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "Appendix D — Illustrative Edge Cases",
+            "chunk_id": 59,
+            "dense_rank": 5,
+            "cross_encoder_score": 0.9169243574142456,
+            "relevance_grade": 1,
+            "rank": 2
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "Appendix B — Personal-Loan DTI Routing",
+            "chunk_id": 57,
+            "dense_rank": 10,
+            "cross_encoder_score": 0.80416339635849,
+            "relevance_grade": 2,
+            "rank": 3
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "9. DTI, FOIR and Existing Obligations",
+            "chunk_id": 28,
+            "dense_rank": 7,
+            "cross_encoder_score": 0.7203373312950134,
+            "relevance_grade": 2,
+            "rank": 4
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "Appendix C — Historical Threshold and Transition Record",
+            "chunk_id": 73,
+            "dense_rank": 9,
+            "cross_encoder_score": 0.7129678726196289,
+            "relevance_grade": 2,
+            "rank": 5
+          }
+        ]
+      },
+      {
+        "question_id": "HO-004",
+        "question": "A personal-loan applicant has a bureau score of 645. Does this automatically require an exception, and what underwriting treatment applies?",
+        "metrics": {
+          "precision_at_5": 0.4,
+          "recall_at_5": 0.117647,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.395687
+        },
+        "top5": [
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "7. Credit-Score and Thin-File Exceptions",
+            "chunk_id": 22,
+            "dense_rank": 3,
+            "cross_encoder_score": 0.6386374831199646,
+            "relevance_grade": 2,
+            "rank": 1
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "Appendix D — Credit Edge-Case Treatment",
+            "chunk_id": 74,
+            "dense_rank": 21,
+            "cross_encoder_score": 0.4656887650489807,
+            "relevance_grade": 0,
+            "rank": 2
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "7. Credit-Score and Thin-File Exceptions",
+            "chunk_id": 23,
+            "dense_rank": 1,
+            "cross_encoder_score": 0.41245126724243164,
+            "relevance_grade": 1,
+            "rank": 3
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "Appendix B — Illustrative Credit and LTV Parameters",
+            "chunk_id": 72,
+            "dense_rank": 17,
+            "cross_encoder_score": 0.23822453618049622,
+            "relevance_grade": 0,
+            "rank": 4
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "9. DTI, FOIR and Existing Obligations",
+            "chunk_id": 28,
+            "dense_rank": 12,
+            "cross_encoder_score": 0.19488820433616638,
+            "relevance_grade": 0,
+            "rank": 5
+          }
+        ]
+      },
+      {
+        "question_id": "HO-005",
+        "question": "What is the required treatment for a personal-loan applicant with a score of 630, including the minimum approval authority?",
+        "metrics": {
+          "precision_at_5": 0.8,
+          "recall_at_5": 0.285714,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.771416
+        },
+        "top5": [
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "8. Exception Authority",
+            "chunk_id": 26,
+            "dense_rank": 2,
+            "cross_encoder_score": 0.5459897518157959,
+            "relevance_grade": 2,
+            "rank": 1
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "7. Credit-Score and Thin-File Exceptions",
+            "chunk_id": 22,
+            "dense_rank": 3,
+            "cross_encoder_score": 0.43121206760406494,
+            "relevance_grade": 2,
+            "rank": 2
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "7. Credit-Score and Thin-File Exceptions",
+            "chunk_id": 23,
+            "dense_rank": 1,
+            "cross_encoder_score": 0.3319302499294281,
+            "relevance_grade": 2,
+            "rank": 3
+          },
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "Appendix C — Approval Examples",
+            "chunk_id": 55,
+            "dense_rank": 6,
+            "cross_encoder_score": 0.2269424945116043,
+            "relevance_grade": 1,
+            "rank": 4
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "Appendix B — Personal-Loan DTI Routing",
+            "chunk_id": 57,
+            "dense_rank": 22,
+            "cross_encoder_score": 0.09541972726583481,
+            "relevance_grade": 0,
+            "rank": 5
+          }
+        ]
+      },
+      {
+        "question_id": "HO-006",
+        "question": "Why must an exception approver's authority be checked separately from the monetary authority for the requested loan amount?",
+        "metrics": {
+          "precision_at_5": 1.0,
+          "recall_at_5": 0.454545,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0
+        },
+        "top5": [
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "8. Approval Routing and Delegated Authority",
+            "chunk_id": 26,
+            "dense_rank": 1,
+            "cross_encoder_score": 0.8800685405731201,
+            "relevance_grade": 2,
+            "rank": 1
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "8. Approval Routing and Delegated Authority",
+            "chunk_id": 25,
+            "dense_rank": 2,
+            "cross_encoder_score": 0.8184729814529419,
+            "relevance_grade": 2,
+            "rank": 2
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "13. Credit Approval and Delegated Authority",
+            "chunk_id": 41,
+            "dense_rank": 7,
+            "cross_encoder_score": 0.7192766070365906,
+            "relevance_grade": 2,
+            "rank": 3
+          },
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "8. Exception Authority",
+            "chunk_id": 25,
+            "dense_rank": 6,
+            "cross_encoder_score": 0.6926447153091431,
+            "relevance_grade": 2,
+            "rank": 4
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "1. Purpose and Operating Principle",
+            "chunk_id": 5,
+            "dense_rank": 3,
+            "cross_encoder_score": 0.4829157590866089,
+            "relevance_grade": 2,
+            "rank": 5
+          }
+        ]
+      },
+      {
+        "question_id": "HO-007",
+        "question": "Can a CA1 approver approve a personal loan of ₹9 lakh for a Risk Grade 4 applicant, and what additional restriction applies?",
+        "metrics": {
+          "precision_at_5": 0.8,
+          "recall_at_5": 0.363636,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.754644
+        },
+        "top5": [
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "4. Personal Loan Authority",
+            "chunk_id": 13,
+            "dense_rank": 1,
+            "cross_encoder_score": 0.9129394292831421,
+            "relevance_grade": 2,
+            "rank": 1
+          },
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "Appendix C — Approval Examples",
+            "chunk_id": 55,
+            "dense_rank": 2,
+            "cross_encoder_score": 0.8284222483634949,
+            "relevance_grade": 0,
+            "rank": 2
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "13. Credit Approval and Delegated Authority",
+            "chunk_id": 40,
+            "dense_rank": 3,
+            "cross_encoder_score": 0.8269155025482178,
+            "relevance_grade": 2,
+            "rank": 3
+          },
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "3. General Retail Monetary Authority",
+            "chunk_id": 10,
+            "dense_rank": 19,
+            "cross_encoder_score": 0.6283236145973206,
+            "relevance_grade": 1,
+            "rank": 4
+          },
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "7. Risk-Grade Restrictions",
+            "chunk_id": 22,
+            "dense_rank": 11,
+            "cross_encoder_score": 0.5301303863525391,
+            "relevance_grade": 2,
+            "rank": 5
+          }
+        ]
+      },
+      {
+        "question_id": "HO-008",
+        "question": "What authority is required for a ₹9 lakh new-vehicle loan when the proposed approver is CA1?",
+        "metrics": {
+          "precision_at_5": 0.8,
+          "recall_at_5": 0.4,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.868795
+        },
+        "top5": [
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "Appendix C — Approval Examples",
+            "chunk_id": 55,
+            "dense_rank": 3,
+            "cross_encoder_score": 0.970122218132019,
+            "relevance_grade": 2,
+            "rank": 1
+          },
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "5. Vehicle Finance Authority",
+            "chunk_id": 16,
+            "dense_rank": 1,
+            "cross_encoder_score": 0.7885173559188843,
+            "relevance_grade": 2,
+            "rank": 2
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "13. Credit Approval and Delegated Authority",
+            "chunk_id": 40,
+            "dense_rank": 4,
+            "cross_encoder_score": 0.7189997434616089,
+            "relevance_grade": 2,
+            "rank": 3
+          },
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "Appendix A — Consolidated Monetary Authority Matrix",
+            "chunk_id": 53,
+            "dense_rank": 5,
+            "cross_encoder_score": 0.6552597284317017,
+            "relevance_grade": 2,
+            "rank": 4
+          },
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "4. Personal Loan Authority",
+            "chunk_id": 13,
+            "dense_rank": 7,
+            "cross_encoder_score": 0.4158775508403778,
+            "relevance_grade": 0,
+            "rank": 5
+          }
+        ]
+      },
+      {
+        "question_id": "HO-009",
+        "question": "How should a connected SME exposure be treated when the combined group exposure exceeds ₹5 crore?",
+        "metrics": {
+          "precision_at_5": 0.6,
+          "recall_at_5": 0.6,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.886617
+        },
+        "top5": [
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "6. SME and Secured-Lending Authority",
+            "chunk_id": 19,
+            "dense_rank": 2,
+            "cross_encoder_score": 0.9628480076789856,
+            "relevance_grade": 2,
+            "rank": 1
+          },
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "6. SME and Secured-Lending Authority",
+            "chunk_id": 20,
+            "dense_rank": 1,
+            "cross_encoder_score": 0.9603949189186096,
+            "relevance_grade": 2,
+            "rank": 2
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "11. Exposure and Concentration Limits",
+            "chunk_id": 34,
+            "dense_rank": 4,
+            "cross_encoder_score": 0.9138345122337341,
+            "relevance_grade": 2,
+            "rank": 3
+          },
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "3. General Retail Monetary Authority",
+            "chunk_id": 11,
+            "dense_rank": 3,
+            "cross_encoder_score": 0.10185526311397552,
+            "relevance_grade": 0,
+            "rank": 4
+          },
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "3. General Retail Monetary Authority",
+            "chunk_id": 10,
+            "dense_rank": 6,
+            "cross_encoder_score": 0.05565240979194641,
+            "relevance_grade": 0,
+            "rank": 5
+          }
+        ]
+      },
+      {
+        "question_id": "HO-010",
+        "question": "What controls apply when an employee receives temporary delegated credit authority, and what happens after the delegation expires?",
+        "metrics": {
+          "precision_at_5": 0.8,
+          "recall_at_5": 0.4,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.737489
+        },
+        "top5": [
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "10. Temporary Delegation and Acting Authority",
+            "chunk_id": 32,
+            "dense_rank": 1,
+            "cross_encoder_score": 0.7889939546585083,
+            "relevance_grade": 2,
+            "rank": 1
+          },
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "11. Conflicts of Interest and Self-Approval Restrictions",
+            "chunk_id": 34,
+            "dense_rank": 15,
+            "cross_encoder_score": 0.5573763847351074,
+            "relevance_grade": 0,
+            "rank": 2
+          },
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "10. Temporary Delegation and Acting Authority",
+            "chunk_id": 31,
+            "dense_rank": 2,
+            "cross_encoder_score": 0.39642325043678284,
+            "relevance_grade": 2,
+            "rank": 3
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "13. Credit Approval and Delegated Authority > Records and control evidence",
+            "chunk_id": 42,
+            "dense_rank": 4,
+            "cross_encoder_score": 0.21432235836982727,
+            "relevance_grade": 1,
+            "rank": 4
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "13. Credit Approval and Delegated Authority",
+            "chunk_id": 41,
+            "dense_rank": 3,
+            "cross_encoder_score": 0.19185005128383636,
+            "relevance_grade": 1,
+            "rank": 5
+          }
+        ]
+      },
+      {
+        "question_id": "HO-011",
+        "question": "Can an employee approve a lending application originated by that same employee if the employee holds sufficient credit authority?",
+        "metrics": {
+          "precision_at_5": 0.6,
+          "recall_at_5": 0.428571,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.639945
+        },
+        "top5": [
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "11. Conflicts of Interest and Self-Approval Restrictions",
+            "chunk_id": 34,
+            "dense_rank": 3,
+            "cross_encoder_score": 0.8647571802139282,
+            "relevance_grade": 2,
+            "rank": 1
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "13. Credit Approval and Delegated Authority",
+            "chunk_id": 40,
+            "dense_rank": 4,
+            "cross_encoder_score": 0.45419827103614807,
+            "relevance_grade": 0,
+            "rank": 2
+          },
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "11. Conflicts of Interest and Self-Approval Restrictions",
+            "chunk_id": 35,
+            "dense_rank": 2,
+            "cross_encoder_score": 0.09290584921836853,
+            "relevance_grade": 2,
+            "rank": 3
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "12. KYC and AML Screening Interface",
+            "chunk_id": 37,
+            "dense_rank": 38,
+            "cross_encoder_score": 0.05146152898669243,
+            "relevance_grade": 0,
+            "rank": 4
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "13. Credit Approval and Delegated Authority",
+            "chunk_id": 41,
+            "dense_rank": 1,
+            "cross_encoder_score": 0.04789641872048378,
+            "relevance_grade": 2,
+            "rank": 5
+          }
+        ]
+      },
+      {
+        "question_id": "HO-012",
+        "question": "Why does a user's ability to select an approval action in the workflow not prove that the user has valid credit authority?",
+        "metrics": {
+          "precision_at_5": 0.6,
+          "recall_at_5": 0.375,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.684352
+        },
+        "top5": [
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "12. System Entitlements, Maker-Checker and Authority Administration",
+            "chunk_id": 37,
+            "dense_rank": 1,
+            "cross_encoder_score": 0.8028311729431152,
+            "relevance_grade": 2,
+            "rank": 1
+          },
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "11. Conflicts of Interest and Self-Approval Restrictions",
+            "chunk_id": 34,
+            "dense_rank": 4,
+            "cross_encoder_score": 0.06123959273099899,
+            "relevance_grade": 2,
+            "rank": 2
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "15. Approval and Conditions",
+            "chunk_id": 46,
+            "dense_rank": 40,
+            "cross_encoder_score": 0.04393565282225609,
+            "relevance_grade": 0,
+            "rank": 3
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "12. KYC and AML Screening Interface",
+            "chunk_id": 37,
+            "dense_rank": 26,
+            "cross_encoder_score": 0.04196494072675705,
+            "relevance_grade": 0,
+            "rank": 4
+          },
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "2. Authority Level Definitions",
+            "chunk_id": 7,
+            "dense_rank": 44,
+            "cross_encoder_score": 0.03434283658862114,
+            "relevance_grade": 2,
+            "rank": 5
+          }
+        ]
+      },
+      {
+        "question_id": "HO-013",
+        "question": "What happens when a credit committee approves a case but operational pre-disbursement checks remain incomplete?",
+        "metrics": {
+          "precision_at_5": 0.8,
+          "recall_at_5": 0.444444,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.755742
+        },
+        "top5": [
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "13. Committee and Reserved Matters",
+            "chunk_id": 41,
+            "dense_rank": 1,
+            "cross_encoder_score": 0.7107547521591187,
+            "relevance_grade": 2,
+            "rank": 1
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "19. Disbursement Handover",
+            "chunk_id": 58,
+            "dense_rank": 2,
+            "cross_encoder_score": 0.6167579889297485,
+            "relevance_grade": 2,
+            "rank": 2
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "18. Pre-Disbursement Readiness",
+            "chunk_id": 55,
+            "dense_rank": 4,
+            "cross_encoder_score": 0.5847744941711426,
+            "relevance_grade": 1,
+            "rank": 3
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "1. Purpose and Origination Control Objectives",
+            "chunk_id": 5,
+            "dense_rank": 11,
+            "cross_encoder_score": 0.10922137647867203,
+            "relevance_grade": 2,
+            "rank": 4
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "15. Approval and Conditions",
+            "chunk_id": 46,
+            "dense_rank": 28,
+            "cross_encoder_score": 0.10033112019300461,
+            "relevance_grade": 0,
+            "rank": 5
+          }
+        ]
+      },
+      {
+        "question_id": "HO-014",
+        "question": "How should an application be handled when bank-statement analysis reveals a recurring loan obligation that the customer did not declare?",
+        "metrics": {
+          "precision_at_5": 0.6,
+          "recall_at_5": 0.333333,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.596881
+        },
+        "top5": [
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "8. Bank Statement Analysis",
+            "chunk_id": 25,
+            "dense_rank": 1,
+            "cross_encoder_score": 0.7247203588485718,
+            "relevance_grade": 2,
+            "rank": 1
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "9. DTI, FOIR and Existing Obligations",
+            "chunk_id": 28,
+            "dense_rank": 9,
+            "cross_encoder_score": 0.14278650283813477,
+            "relevance_grade": 2,
+            "rank": 2
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "8. Bank Statement Analysis",
+            "chunk_id": 26,
+            "dense_rank": 2,
+            "cross_encoder_score": 0.09319848567247391,
+            "relevance_grade": 0,
+            "rank": 3
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "Appendix C — Duplicate and Fraud Escalation Scenarios",
+            "chunk_id": 85,
+            "dense_rank": 4,
+            "cross_encoder_score": 0.06753633171319962,
+            "relevance_grade": 0,
+            "rank": 4
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "Appendix D — Credit Edge-Case Treatment",
+            "chunk_id": 74,
+            "dense_rank": 8,
+            "cross_encoder_score": 0.05310777202248573,
+            "relevance_grade": 1,
+            "rank": 5
+          }
+        ]
+      },
+      {
+        "question_id": "HO-015",
+        "question": "Why is a successful credit bureau identity match insufficient to satisfy the formal identity-verification requirement?",
+        "metrics": {
+          "precision_at_5": 0.4,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.96394
+        },
+        "top5": [
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "6. Identity and Address Verification Interface",
+            "chunk_id": 20,
+            "dense_rank": 1,
+            "cross_encoder_score": 0.9085578322410583,
+            "relevance_grade": 2,
+            "rank": 1
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "9. Credit Bureau Verification",
+            "chunk_id": 28,
+            "dense_rank": 3,
+            "cross_encoder_score": 0.20304518938064575,
+            "relevance_grade": 0,
+            "rank": 2
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "Appendix B — Core Documentation Reference",
+            "chunk_id": 84,
+            "dense_rank": 5,
+            "cross_encoder_score": 0.17416450381278992,
+            "relevance_grade": 1,
+            "rank": 3
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "7. Credit Bureau and Credit Score Requirements",
+            "chunk_id": 23,
+            "dense_rank": 2,
+            "cross_encoder_score": 0.05484108254313469,
+            "relevance_grade": 0,
+            "rank": 4
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "9. Credit Bureau Verification",
+            "chunk_id": 29,
+            "dense_rank": 4,
+            "cross_encoder_score": 0.010581480339169502,
+            "relevance_grade": 0,
+            "rank": 5
+          }
+        ]
+      },
+      {
+        "question_id": "HO-016",
+        "question": "What should the origination team do when the same customer has active applications at two different branches?",
+        "metrics": {
+          "precision_at_5": 0.6,
+          "recall_at_5": 0.333333,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.722727
+        },
+        "top5": [
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "Appendix C — Duplicate and Fraud Escalation Scenarios",
+            "chunk_id": 85,
+            "dense_rank": 7,
+            "cross_encoder_score": 0.9288195967674255,
+            "relevance_grade": 2,
+            "rank": 1
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "11. Fraud Checks and Duplicate Applications",
+            "chunk_id": 34,
+            "dense_rank": 1,
+            "cross_encoder_score": 0.7749395370483398,
+            "relevance_grade": 2,
+            "rank": 2
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "16. Rejection, Withdrawal and Customer Communication",
+            "chunk_id": 49,
+            "dense_rank": 6,
+            "cross_encoder_score": 0.5611655116081238,
+            "relevance_grade": 2,
+            "rank": 3
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "2. Scope, Products and Channels",
+            "chunk_id": 7,
+            "dense_rank": 9,
+            "cross_encoder_score": 0.4870326817035675,
+            "relevance_grade": 0,
+            "rank": 4
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "3. Application Intake and Record Creation",
+            "chunk_id": 10,
+            "dense_rank": 10,
+            "cross_encoder_score": 0.37557098269462585,
+            "relevance_grade": 0,
+            "rank": 5
+          }
+        ]
+      },
+      {
+        "question_id": "HO-017",
+        "question": "How long is a standard personal-loan approval valid, and what must happen if the approval has expired before disbursement?",
+        "metrics": {
+          "precision_at_5": 0.6,
+          "recall_at_5": 0.428571,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.747927
+        },
+        "top5": [
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "15. Approval and Conditions",
+            "chunk_id": 46,
+            "dense_rank": 2,
+            "cross_encoder_score": 0.939418613910675,
+            "relevance_grade": 2,
+            "rank": 1
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "15. Approval and Conditions",
+            "chunk_id": 47,
+            "dense_rank": 1,
+            "cross_encoder_score": 0.9254509806632996,
+            "relevance_grade": 2,
+            "rank": 2
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "9. Time-Bound Conditions and Expiry",
+            "chunk_id": 28,
+            "dense_rank": 7,
+            "cross_encoder_score": 0.2795466482639313,
+            "relevance_grade": 1,
+            "rank": 3
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "20. Governance, Effective Dates and Transitional Provisions",
+            "chunk_id": 62,
+            "dense_rank": 3,
+            "cross_encoder_score": 0.26733678579330444,
+            "relevance_grade": 0,
+            "rank": 4
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "15. Historical and Transitional Treatment",
+            "chunk_id": 47,
+            "dense_rank": 9,
+            "cross_encoder_score": 0.1686592549085617,
+            "relevance_grade": 0,
+            "rank": 5
+          }
+        ]
+      },
+      {
+        "question_id": "HO-018",
+        "question": "A borrower requests a higher loan amount after approval. Which reassessments are required before the revised amount can proceed?",
+        "metrics": {
+          "precision_at_5": 0.8,
+          "recall_at_5": 0.363636,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.868795
+        },
+        "top5": [
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "11. Post-Approval Changes",
+            "chunk_id": 34,
+            "dense_rank": 1,
+            "cross_encoder_score": 0.22096934914588928,
+            "relevance_grade": 2,
+            "rank": 1
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "17. Amended Applications and Exceptions",
+            "chunk_id": 52,
+            "dense_rank": 5,
+            "cross_encoder_score": 0.07841544598340988,
+            "relevance_grade": 2,
+            "rank": 2
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "9. Time-Bound Conditions and Expiry",
+            "chunk_id": 28,
+            "dense_rank": 16,
+            "cross_encoder_score": 0.07654896378517151,
+            "relevance_grade": 2,
+            "rank": 3
+          },
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "4. Personal Loan Authority",
+            "chunk_id": 14,
+            "dense_rank": 24,
+            "cross_encoder_score": 0.07053745537996292,
+            "relevance_grade": 2,
+            "rank": 4
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "11. Post-Approval Changes",
+            "chunk_id": 35,
+            "dense_rank": 3,
+            "cross_encoder_score": 0.03280673548579216,
+            "relevance_grade": 0,
+            "rank": 5
+          }
+        ]
+      },
+      {
+        "question_id": "HO-019",
+        "question": "Can Operations waive a credit condition that materially affects the borrower's credit risk after approval?",
+        "metrics": {
+          "precision_at_5": 0.4,
+          "recall_at_5": 0.666667,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.907284
+        },
+        "top5": [
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "15. Approval and Conditions",
+            "chunk_id": 47,
+            "dense_rank": 5,
+            "cross_encoder_score": 0.9946405291557312,
+            "relevance_grade": 2,
+            "rank": 1
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "19. Disbursement Handover",
+            "chunk_id": 58,
+            "dense_rank": 14,
+            "cross_encoder_score": 0.4038659632205963,
+            "relevance_grade": 2,
+            "rank": 2
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "2. Scope and Exclusions",
+            "chunk_id": 7,
+            "dense_rank": 18,
+            "cross_encoder_score": 0.11294008791446686,
+            "relevance_grade": 0,
+            "rank": 3
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "1. Purpose and Operating Principle",
+            "chunk_id": 5,
+            "dense_rank": 15,
+            "cross_encoder_score": 0.07069893926382065,
+            "relevance_grade": 0,
+            "rank": 4
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "6. Borrower Classification and Risk Categories",
+            "chunk_id": 19,
+            "dense_rank": 22,
+            "cross_encoder_score": 0.05356771871447563,
+            "relevance_grade": 0,
+            "rank": 5
+          }
+        ]
+      },
+      {
+        "question_id": "HO-020",
+        "question": "What is the difference between an application being credit-approved and being ready for disbursement?",
+        "metrics": {
+          "precision_at_5": 0.8,
+          "recall_at_5": 0.4,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.853932
+        },
+        "top5": [
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "Appendix D — Application Status Codes",
+            "chunk_id": 86,
+            "dense_rank": 6,
+            "cross_encoder_score": 0.9078720808029175,
+            "relevance_grade": 2,
+            "rank": 1
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "1. Purpose and Origination Control Objectives",
+            "chunk_id": 5,
+            "dense_rank": 7,
+            "cross_encoder_score": 0.864107072353363,
+            "relevance_grade": 2,
+            "rank": 2
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "18. Pre-Disbursement Readiness",
+            "chunk_id": 56,
+            "dense_rank": 2,
+            "cross_encoder_score": 0.6153623461723328,
+            "relevance_grade": 2,
+            "rank": 3
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "19. Disbursement Handover",
+            "chunk_id": 59,
+            "dense_rank": 4,
+            "cross_encoder_score": 0.28694260120391846,
+            "relevance_grade": 0,
+            "rank": 4
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "18. Pre-Disbursement Readiness",
+            "chunk_id": 55,
+            "dense_rank": 5,
+            "cross_encoder_score": 0.2706577479839325,
+            "relevance_grade": 2,
+            "rank": 5
+          }
+        ]
+      },
+      {
+        "question_id": "HO-021",
+        "question": "How should a system-generated approval be handled when critical application data is missing or the result falls outside the approved ruleset?",
+        "metrics": {
+          "precision_at_5": 0.6,
+          "recall_at_5": 0.333333,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.732234
+        },
+        "top5": [
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "13. Automated Decisioning",
+            "chunk_id": 40,
+            "dense_rank": 1,
+            "cross_encoder_score": 0.8090094923973083,
+            "relevance_grade": 2,
+            "rank": 1
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "14. Credit Exceptions, Overrides and Manual Underwriting",
+            "chunk_id": 43,
+            "dense_rank": 33,
+            "cross_encoder_score": 0.10994355380535126,
+            "relevance_grade": 2,
+            "rank": 2
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "2. Scope and Exclusions",
+            "chunk_id": 8,
+            "dense_rank": 26,
+            "cross_encoder_score": 0.052193786948919296,
+            "relevance_grade": 0,
+            "rank": 3
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "23. Recordkeeping and Data Quality",
+            "chunk_id": 70,
+            "dense_rank": 7,
+            "cross_encoder_score": 0.051143329590559006,
+            "relevance_grade": 0,
+            "rank": 4
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "14. Manual Underwriting",
+            "chunk_id": 43,
+            "dense_rank": 11,
+            "cross_encoder_score": 0.04079461470246315,
+            "relevance_grade": 1,
+            "rank": 5
+          }
+        ]
+      },
+      {
+        "question_id": "HO-022",
+        "question": "What action is required when an applicant's bank account appears across multiple unrelated applications?",
+        "metrics": {
+          "precision_at_5": 0.8,
+          "recall_at_5": 0.8,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.873218
+        },
+        "top5": [
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "Appendix C — Duplicate and Fraud Escalation Scenarios",
+            "chunk_id": 85,
+            "dense_rank": 4,
+            "cross_encoder_score": 0.9723606705665588,
+            "relevance_grade": 2,
+            "rank": 1
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "11. Fraud Checks and Duplicate Applications",
+            "chunk_id": 35,
+            "dense_rank": 1,
+            "cross_encoder_score": 0.2043057531118393,
+            "relevance_grade": 1,
+            "rank": 2
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "11. Fraud Checks and Duplicate Applications",
+            "chunk_id": 34,
+            "dense_rank": 2,
+            "cross_encoder_score": 0.19838936626911163,
+            "relevance_grade": 1,
+            "rank": 3
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "9. Credit Bureau Verification",
+            "chunk_id": 29,
+            "dense_rank": 6,
+            "cross_encoder_score": 0.028157319873571396,
+            "relevance_grade": 2,
+            "rank": 4
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "Contents",
+            "chunk_id": 2,
+            "dense_rank": 12,
+            "cross_encoder_score": 0.0022434911224991083,
+            "relevance_grade": 0,
+            "rank": 5
+          }
+        ]
+      },
+      {
+        "question_id": "HO-023",
+        "question": "How should a declined application, customer withdrawal, expired approval and duplicate closure be distinguished in origination records?",
+        "metrics": {
+          "precision_at_5": 0.4,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.840185
+        },
+        "top5": [
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "16. Rejection, Withdrawal and Customer Communication",
+            "chunk_id": 49,
+            "dense_rank": 1,
+            "cross_encoder_score": 0.9863942265510559,
+            "relevance_grade": 2,
+            "rank": 1
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "Appendix D — Application Status Codes",
+            "chunk_id": 86,
+            "dense_rank": 4,
+            "cross_encoder_score": 0.7389225959777832,
+            "relevance_grade": 2,
+            "rank": 2
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "16. Rejection, Withdrawal and Customer Communication",
+            "chunk_id": 50,
+            "dense_rank": 2,
+            "cross_encoder_score": 0.5101540684700012,
+            "relevance_grade": 0,
+            "rank": 3
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "12. Exception Register and Management Reporting",
+            "chunk_id": 37,
+            "dense_rank": 18,
+            "cross_encoder_score": 0.4628499746322632,
+            "relevance_grade": 0,
+            "rank": 4
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "11. Fraud Checks and Duplicate Applications",
+            "chunk_id": 34,
+            "dense_rank": 5,
+            "cross_encoder_score": 0.2803437113761902,
+            "relevance_grade": 0,
+            "rank": 5
+          }
+        ]
+      },
+      {
+        "question_id": "HO-024",
+        "question": "What evidence and controls must be preserved when a material underwriting input is corrected after a credit decision?",
+        "metrics": {
+          "precision_at_5": 0.4,
+          "recall_at_5": 0.2,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.485229
+        },
+        "top5": [
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "23. Recordkeeping and Data Quality",
+            "chunk_id": 70,
+            "dense_rank": 22,
+            "cross_encoder_score": 0.6172672510147095,
+            "relevance_grade": 2,
+            "rank": 1
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "19. Disbursement Handover",
+            "chunk_id": 58,
+            "dense_rank": 44,
+            "cross_encoder_score": 0.42338472604751587,
+            "relevance_grade": 0,
+            "rank": 2
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "14. Credit Exceptions, Overrides and Manual Underwriting",
+            "chunk_id": 43,
+            "dense_rank": 3,
+            "cross_encoder_score": 0.3087417781352997,
+            "relevance_grade": 0,
+            "rank": 3
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "7. Income and Employment Verification",
+            "chunk_id": 22,
+            "dense_rank": 14,
+            "cross_encoder_score": 0.25394803285598755,
+            "relevance_grade": 2,
+            "rank": 4
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "14. Credit Exceptions, Overrides and Manual Underwriting > Records and control evidence",
+            "chunk_id": 45,
+            "dense_rank": 2,
+            "cross_encoder_score": 0.23863151669502258,
+            "relevance_grade": 0,
+            "rank": 5
+          }
+        ]
+      }
+    ],
+    "total_pairs": 1200,
+    "total_latency_seconds": 80.665,
+    "mean_latency_per_question_seconds": 3.361
+  },
+  "cleaned_text": {
+    "summary": {
+      "precision_at_5": 0.675,
+      "recall_at_5": 0.422551,
+      "mrr_at_5": 1.0,
+      "ndcg_at_5": 0.777103
+    },
+    "per_question": [
+      {
+        "question_id": "HO-001",
+        "question": "What information must an exception request contain so that an approver can assess the deviation without reconstructing the entire application?",
+        "metrics": {
+          "precision_at_5": 0.4,
+          "recall_at_5": 0.142857,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.485229
+        },
+        "top5": [
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "4. Request Preparation and Minimum Information",
+            "chunk_id": 13,
+            "dense_rank": 6,
+            "cross_encoder_score": 0.9490345120429993,
+            "relevance_grade": 2,
+            "rank": 1
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "12. Exception Register and Management Reporting",
+            "chunk_id": 37,
+            "dense_rank": 3,
+            "cross_encoder_score": 0.3605003356933594,
+            "relevance_grade": 0,
+            "rank": 2
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "13. Breach versus Exception",
+            "chunk_id": 40,
+            "dense_rank": 14,
+            "cross_encoder_score": 0.3278863728046417,
+            "relevance_grade": 0,
+            "rank": 3
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "1. Purpose and Operating Principle",
+            "chunk_id": 4,
+            "dense_rank": 40,
+            "cross_encoder_score": 0.28834712505340576,
+            "relevance_grade": 2,
+            "rank": 4
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "3. Exception Categories and Severity",
+            "chunk_id": 10,
+            "dense_rank": 43,
+            "cross_encoder_score": 0.28021323680877686,
+            "relevance_grade": 0,
+            "rank": 5
+          }
+        ]
+      },
+      {
+        "question_id": "HO-002",
+        "question": "Which compensating factors may support a credit exception, and which commonly cited factors are explicitly insufficient on their own?",
+        "metrics": {
+          "precision_at_5": 1.0,
+          "recall_at_5": 0.555556,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0
+        },
+        "top5": [
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "5. Compensating Factors",
+            "chunk_id": 16,
+            "dense_rank": 2,
+            "cross_encoder_score": 0.8832094073295593,
+            "relevance_grade": 2,
+            "rank": 1
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "14. Credit Exceptions, Overrides and Manual Underwriting",
+            "chunk_id": 44,
+            "dense_rank": 3,
+            "cross_encoder_score": 0.3842610716819763,
+            "relevance_grade": 2,
+            "rank": 2
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "5. Compensating Factors",
+            "chunk_id": 17,
+            "dense_rank": 1,
+            "cross_encoder_score": 0.2118084579706192,
+            "relevance_grade": 2,
+            "rank": 3
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "14. Credit Exceptions, Overrides and Manual Underwriting > Records and control evidence",
+            "chunk_id": 45,
+            "dense_rank": 4,
+            "cross_encoder_score": 0.15142300724983215,
+            "relevance_grade": 1,
+            "rank": 4
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "Appendix D — Credit Edge-Case Treatment",
+            "chunk_id": 74,
+            "dense_rank": 19,
+            "cross_encoder_score": 0.13107247650623322,
+            "relevance_grade": 1,
+            "rank": 5
+          }
+        ]
+      },
+      {
+        "question_id": "HO-003",
+        "question": "How should a personal-loan application with a DTI of 47.2% be classified, and what approvals are required?",
+        "metrics": {
+          "precision_at_5": 1.0,
+          "recall_at_5": 0.166667,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.857342
+        },
+        "top5": [
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "6. Personal-Loan DTI Exception Bands",
+            "chunk_id": 19,
+            "dense_rank": 4,
+            "cross_encoder_score": 0.9460049271583557,
+            "relevance_grade": 2,
+            "rank": 1
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "Appendix D — Illustrative Edge Cases",
+            "chunk_id": 59,
+            "dense_rank": 5,
+            "cross_encoder_score": 0.9169243574142456,
+            "relevance_grade": 1,
+            "rank": 2
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "Appendix B — Personal-Loan DTI Routing",
+            "chunk_id": 57,
+            "dense_rank": 10,
+            "cross_encoder_score": 0.80416339635849,
+            "relevance_grade": 2,
+            "rank": 3
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "Appendix C — Historical Threshold and Transition Record",
+            "chunk_id": 73,
+            "dense_rank": 9,
+            "cross_encoder_score": 0.7129678726196289,
+            "relevance_grade": 2,
+            "rank": 4
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "9. DTI, FOIR and Existing Obligations",
+            "chunk_id": 28,
+            "dense_rank": 7,
+            "cross_encoder_score": 0.6504192352294922,
+            "relevance_grade": 2,
+            "rank": 5
+          }
+        ]
+      },
+      {
+        "question_id": "HO-004",
+        "question": "A personal-loan applicant has a bureau score of 645. Does this automatically require an exception, and what underwriting treatment applies?",
+        "metrics": {
+          "precision_at_5": 0.6,
+          "recall_at_5": 0.176471,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.439422
+        },
+        "top5": [
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "7. Credit-Score and Thin-File Exceptions",
+            "chunk_id": 22,
+            "dense_rank": 3,
+            "cross_encoder_score": 0.5824303030967712,
+            "relevance_grade": 2,
+            "rank": 1
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "Appendix D — Credit Edge-Case Treatment",
+            "chunk_id": 74,
+            "dense_rank": 21,
+            "cross_encoder_score": 0.4656887650489807,
+            "relevance_grade": 0,
+            "rank": 2
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "7. Credit-Score and Thin-File Exceptions",
+            "chunk_id": 23,
+            "dense_rank": 1,
+            "cross_encoder_score": 0.41245126724243164,
+            "relevance_grade": 1,
+            "rank": 3
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "Appendix B — Illustrative Credit and LTV Parameters",
+            "chunk_id": 72,
+            "dense_rank": 17,
+            "cross_encoder_score": 0.23822453618049622,
+            "relevance_grade": 0,
+            "rank": 4
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "14. Manual Underwriting",
+            "chunk_id": 43,
+            "dense_rank": 29,
+            "cross_encoder_score": 0.20144760608673096,
+            "relevance_grade": 1,
+            "rank": 5
+          }
+        ]
+      },
+      {
+        "question_id": "HO-005",
+        "question": "What is the required treatment for a personal-loan applicant with a score of 630, including the minimum approval authority?",
+        "metrics": {
+          "precision_at_5": 0.8,
+          "recall_at_5": 0.285714,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.771416
+        },
+        "top5": [
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "8. Exception Authority",
+            "chunk_id": 26,
+            "dense_rank": 2,
+            "cross_encoder_score": 0.5459897518157959,
+            "relevance_grade": 2,
+            "rank": 1
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "7. Credit-Score and Thin-File Exceptions",
+            "chunk_id": 22,
+            "dense_rank": 3,
+            "cross_encoder_score": 0.440608412027359,
+            "relevance_grade": 2,
+            "rank": 2
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "7. Credit-Score and Thin-File Exceptions",
+            "chunk_id": 23,
+            "dense_rank": 1,
+            "cross_encoder_score": 0.3319302499294281,
+            "relevance_grade": 2,
+            "rank": 3
+          },
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "Appendix C — Approval Examples",
+            "chunk_id": 55,
+            "dense_rank": 6,
+            "cross_encoder_score": 0.2269424945116043,
+            "relevance_grade": 1,
+            "rank": 4
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "Appendix B — Personal-Loan DTI Routing",
+            "chunk_id": 57,
+            "dense_rank": 22,
+            "cross_encoder_score": 0.09541972726583481,
+            "relevance_grade": 0,
+            "rank": 5
+          }
+        ]
+      },
+      {
+        "question_id": "HO-006",
+        "question": "Why must an exception approver's authority be checked separately from the monetary authority for the requested loan amount?",
+        "metrics": {
+          "precision_at_5": 1.0,
+          "recall_at_5": 0.454545,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0
+        },
+        "top5": [
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "8. Approval Routing and Delegated Authority",
+            "chunk_id": 26,
+            "dense_rank": 1,
+            "cross_encoder_score": 0.8800685405731201,
+            "relevance_grade": 2,
+            "rank": 1
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "8. Approval Routing and Delegated Authority",
+            "chunk_id": 25,
+            "dense_rank": 2,
+            "cross_encoder_score": 0.8100540041923523,
+            "relevance_grade": 2,
+            "rank": 2
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "13. Credit Approval and Delegated Authority",
+            "chunk_id": 41,
+            "dense_rank": 7,
+            "cross_encoder_score": 0.7192766070365906,
+            "relevance_grade": 2,
+            "rank": 3
+          },
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "8. Exception Authority",
+            "chunk_id": 25,
+            "dense_rank": 6,
+            "cross_encoder_score": 0.7031093835830688,
+            "relevance_grade": 2,
+            "rank": 4
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "1. Purpose and Operating Principle",
+            "chunk_id": 5,
+            "dense_rank": 3,
+            "cross_encoder_score": 0.4829157590866089,
+            "relevance_grade": 2,
+            "rank": 5
+          }
+        ]
+      },
+      {
+        "question_id": "HO-007",
+        "question": "Can a CA1 approver approve a personal loan of ₹9 lakh for a Risk Grade 4 applicant, and what additional restriction applies?",
+        "metrics": {
+          "precision_at_5": 0.8,
+          "recall_at_5": 0.363636,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.803306
+        },
+        "top5": [
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "4. Personal Loan Authority",
+            "chunk_id": 13,
+            "dense_rank": 1,
+            "cross_encoder_score": 0.8673816323280334,
+            "relevance_grade": 2,
+            "rank": 1
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "13. Credit Approval and Delegated Authority",
+            "chunk_id": 40,
+            "dense_rank": 3,
+            "cross_encoder_score": 0.8624228835105896,
+            "relevance_grade": 2,
+            "rank": 2
+          },
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "Appendix C — Approval Examples",
+            "chunk_id": 55,
+            "dense_rank": 2,
+            "cross_encoder_score": 0.8284222483634949,
+            "relevance_grade": 0,
+            "rank": 3
+          },
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "3. General Retail Monetary Authority",
+            "chunk_id": 10,
+            "dense_rank": 19,
+            "cross_encoder_score": 0.6072253584861755,
+            "relevance_grade": 1,
+            "rank": 4
+          },
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "7. Risk-Grade Restrictions",
+            "chunk_id": 22,
+            "dense_rank": 11,
+            "cross_encoder_score": 0.5349627733230591,
+            "relevance_grade": 2,
+            "rank": 5
+          }
+        ]
+      },
+      {
+        "question_id": "HO-008",
+        "question": "What authority is required for a ₹9 lakh new-vehicle loan when the proposed approver is CA1?",
+        "metrics": {
+          "precision_at_5": 0.8,
+          "recall_at_5": 0.4,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.868795
+        },
+        "top5": [
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "Appendix C — Approval Examples",
+            "chunk_id": 55,
+            "dense_rank": 3,
+            "cross_encoder_score": 0.970122218132019,
+            "relevance_grade": 2,
+            "rank": 1
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "13. Credit Approval and Delegated Authority",
+            "chunk_id": 40,
+            "dense_rank": 4,
+            "cross_encoder_score": 0.785405158996582,
+            "relevance_grade": 2,
+            "rank": 2
+          },
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "5. Vehicle Finance Authority",
+            "chunk_id": 16,
+            "dense_rank": 1,
+            "cross_encoder_score": 0.7732231020927429,
+            "relevance_grade": 2,
+            "rank": 3
+          },
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "Appendix A — Consolidated Monetary Authority Matrix",
+            "chunk_id": 53,
+            "dense_rank": 5,
+            "cross_encoder_score": 0.6552597284317017,
+            "relevance_grade": 2,
+            "rank": 4
+          },
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "4. Personal Loan Authority",
+            "chunk_id": 13,
+            "dense_rank": 7,
+            "cross_encoder_score": 0.3685413599014282,
+            "relevance_grade": 0,
+            "rank": 5
+          }
+        ]
+      },
+      {
+        "question_id": "HO-009",
+        "question": "How should a connected SME exposure be treated when the combined group exposure exceeds ₹5 crore?",
+        "metrics": {
+          "precision_at_5": 0.6,
+          "recall_at_5": 0.6,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.886617
+        },
+        "top5": [
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "6. SME and Secured-Lending Authority",
+            "chunk_id": 20,
+            "dense_rank": 1,
+            "cross_encoder_score": 0.9603949189186096,
+            "relevance_grade": 2,
+            "rank": 1
+          },
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "6. SME and Secured-Lending Authority",
+            "chunk_id": 19,
+            "dense_rank": 2,
+            "cross_encoder_score": 0.9492950439453125,
+            "relevance_grade": 2,
+            "rank": 2
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "11. Exposure and Concentration Limits",
+            "chunk_id": 34,
+            "dense_rank": 4,
+            "cross_encoder_score": 0.9080510139465332,
+            "relevance_grade": 2,
+            "rank": 3
+          },
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "3. General Retail Monetary Authority",
+            "chunk_id": 11,
+            "dense_rank": 3,
+            "cross_encoder_score": 0.10185526311397552,
+            "relevance_grade": 0,
+            "rank": 4
+          },
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "3. General Retail Monetary Authority",
+            "chunk_id": 10,
+            "dense_rank": 6,
+            "cross_encoder_score": 0.057924773544073105,
+            "relevance_grade": 0,
+            "rank": 5
+          }
+        ]
+      },
+      {
+        "question_id": "HO-010",
+        "question": "What controls apply when an employee receives temporary delegated credit authority, and what happens after the delegation expires?",
+        "metrics": {
+          "precision_at_5": 0.8,
+          "recall_at_5": 0.4,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.737489
+        },
+        "top5": [
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "10. Temporary Delegation and Acting Authority",
+            "chunk_id": 32,
+            "dense_rank": 1,
+            "cross_encoder_score": 0.7889939546585083,
+            "relevance_grade": 2,
+            "rank": 1
+          },
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "11. Conflicts of Interest and Self-Approval Restrictions",
+            "chunk_id": 34,
+            "dense_rank": 15,
+            "cross_encoder_score": 0.5421367883682251,
+            "relevance_grade": 0,
+            "rank": 2
+          },
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "10. Temporary Delegation and Acting Authority",
+            "chunk_id": 31,
+            "dense_rank": 2,
+            "cross_encoder_score": 0.2790873348712921,
+            "relevance_grade": 2,
+            "rank": 3
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "13. Credit Approval and Delegated Authority > Records and control evidence",
+            "chunk_id": 42,
+            "dense_rank": 4,
+            "cross_encoder_score": 0.21432235836982727,
+            "relevance_grade": 1,
+            "rank": 4
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "13. Credit Approval and Delegated Authority",
+            "chunk_id": 41,
+            "dense_rank": 3,
+            "cross_encoder_score": 0.19185005128383636,
+            "relevance_grade": 1,
+            "rank": 5
+          }
+        ]
+      },
+      {
+        "question_id": "HO-011",
+        "question": "Can an employee approve a lending application originated by that same employee if the employee holds sufficient credit authority?",
+        "metrics": {
+          "precision_at_5": 0.6,
+          "recall_at_5": 0.428571,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.639945
+        },
+        "top5": [
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "11. Conflicts of Interest and Self-Approval Restrictions",
+            "chunk_id": 34,
+            "dense_rank": 3,
+            "cross_encoder_score": 0.8904763460159302,
+            "relevance_grade": 2,
+            "rank": 1
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "13. Credit Approval and Delegated Authority",
+            "chunk_id": 40,
+            "dense_rank": 4,
+            "cross_encoder_score": 0.42934510111808777,
+            "relevance_grade": 0,
+            "rank": 2
+          },
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "11. Conflicts of Interest and Self-Approval Restrictions",
+            "chunk_id": 35,
+            "dense_rank": 2,
+            "cross_encoder_score": 0.09290584921836853,
+            "relevance_grade": 2,
+            "rank": 3
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "12. KYC and AML Screening Interface",
+            "chunk_id": 37,
+            "dense_rank": 38,
+            "cross_encoder_score": 0.060593437403440475,
+            "relevance_grade": 0,
+            "rank": 4
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "13. Credit Approval and Delegated Authority",
+            "chunk_id": 41,
+            "dense_rank": 1,
+            "cross_encoder_score": 0.04789641872048378,
+            "relevance_grade": 2,
+            "rank": 5
+          }
+        ]
+      },
+      {
+        "question_id": "HO-012",
+        "question": "Why does a user's ability to select an approval action in the workflow not prove that the user has valid credit authority?",
+        "metrics": {
+          "precision_at_5": 0.6,
+          "recall_at_5": 0.375,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.684352
+        },
+        "top5": [
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "12. System Entitlements, Maker-Checker and Authority Administration",
+            "chunk_id": 37,
+            "dense_rank": 1,
+            "cross_encoder_score": 0.7389966249465942,
+            "relevance_grade": 2,
+            "rank": 1
+          },
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "11. Conflicts of Interest and Self-Approval Restrictions",
+            "chunk_id": 34,
+            "dense_rank": 4,
+            "cross_encoder_score": 0.0611431822180748,
+            "relevance_grade": 2,
+            "rank": 2
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "12. KYC and AML Screening Interface",
+            "chunk_id": 37,
+            "dense_rank": 26,
+            "cross_encoder_score": 0.04205983132123947,
+            "relevance_grade": 0,
+            "rank": 3
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "15. Approval and Conditions",
+            "chunk_id": 46,
+            "dense_rank": 40,
+            "cross_encoder_score": 0.039505891501903534,
+            "relevance_grade": 0,
+            "rank": 4
+          },
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "2. Authority Level Definitions",
+            "chunk_id": 7,
+            "dense_rank": 44,
+            "cross_encoder_score": 0.024669768288731575,
+            "relevance_grade": 2,
+            "rank": 5
+          }
+        ]
+      },
+      {
+        "question_id": "HO-013",
+        "question": "What happens when a credit committee approves a case but operational pre-disbursement checks remain incomplete?",
+        "metrics": {
+          "precision_at_5": 0.8,
+          "recall_at_5": 0.444444,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.755742
+        },
+        "top5": [
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "13. Committee and Reserved Matters",
+            "chunk_id": 41,
+            "dense_rank": 1,
+            "cross_encoder_score": 0.7107547521591187,
+            "relevance_grade": 2,
+            "rank": 1
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "19. Disbursement Handover",
+            "chunk_id": 58,
+            "dense_rank": 2,
+            "cross_encoder_score": 0.6051914095878601,
+            "relevance_grade": 2,
+            "rank": 2
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "18. Pre-Disbursement Readiness",
+            "chunk_id": 55,
+            "dense_rank": 4,
+            "cross_encoder_score": 0.5584396719932556,
+            "relevance_grade": 1,
+            "rank": 3
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "1. Purpose and Origination Control Objectives",
+            "chunk_id": 5,
+            "dense_rank": 11,
+            "cross_encoder_score": 0.10922137647867203,
+            "relevance_grade": 2,
+            "rank": 4
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "15. Approval and Conditions",
+            "chunk_id": 46,
+            "dense_rank": 28,
+            "cross_encoder_score": 0.08825663477182388,
+            "relevance_grade": 0,
+            "rank": 5
+          }
+        ]
+      },
+      {
+        "question_id": "HO-014",
+        "question": "How should an application be handled when bank-statement analysis reveals a recurring loan obligation that the customer did not declare?",
+        "metrics": {
+          "precision_at_5": 0.6,
+          "recall_at_5": 0.333333,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.596881
+        },
+        "top5": [
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "8. Bank Statement Analysis",
+            "chunk_id": 25,
+            "dense_rank": 1,
+            "cross_encoder_score": 0.7173098921775818,
+            "relevance_grade": 2,
+            "rank": 1
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "9. DTI, FOIR and Existing Obligations",
+            "chunk_id": 28,
+            "dense_rank": 9,
+            "cross_encoder_score": 0.13286663591861725,
+            "relevance_grade": 2,
+            "rank": 2
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "8. Bank Statement Analysis",
+            "chunk_id": 26,
+            "dense_rank": 2,
+            "cross_encoder_score": 0.09319848567247391,
+            "relevance_grade": 0,
+            "rank": 3
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "Appendix C — Duplicate and Fraud Escalation Scenarios",
+            "chunk_id": 85,
+            "dense_rank": 4,
+            "cross_encoder_score": 0.06753633171319962,
+            "relevance_grade": 0,
+            "rank": 4
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "Appendix D — Credit Edge-Case Treatment",
+            "chunk_id": 74,
+            "dense_rank": 8,
+            "cross_encoder_score": 0.05310777202248573,
+            "relevance_grade": 1,
+            "rank": 5
+          }
+        ]
+      },
+      {
+        "question_id": "HO-015",
+        "question": "Why is a successful credit bureau identity match insufficient to satisfy the formal identity-verification requirement?",
+        "metrics": {
+          "precision_at_5": 0.4,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0
+        },
+        "top5": [
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "6. Identity and Address Verification Interface",
+            "chunk_id": 20,
+            "dense_rank": 1,
+            "cross_encoder_score": 0.9085578322410583,
+            "relevance_grade": 2,
+            "rank": 1
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "Appendix B — Core Documentation Reference",
+            "chunk_id": 84,
+            "dense_rank": 5,
+            "cross_encoder_score": 0.17416450381278992,
+            "relevance_grade": 1,
+            "rank": 2
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "9. Credit Bureau Verification",
+            "chunk_id": 28,
+            "dense_rank": 3,
+            "cross_encoder_score": 0.16172070801258087,
+            "relevance_grade": 0,
+            "rank": 3
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "7. Credit Bureau and Credit Score Requirements",
+            "chunk_id": 23,
+            "dense_rank": 2,
+            "cross_encoder_score": 0.05484108254313469,
+            "relevance_grade": 0,
+            "rank": 4
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "9. Credit Bureau Verification",
+            "chunk_id": 29,
+            "dense_rank": 4,
+            "cross_encoder_score": 0.010581480339169502,
+            "relevance_grade": 0,
+            "rank": 5
+          }
+        ]
+      },
+      {
+        "question_id": "HO-016",
+        "question": "What should the origination team do when the same customer has active applications at two different branches?",
+        "metrics": {
+          "precision_at_5": 0.6,
+          "recall_at_5": 0.333333,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.722727
+        },
+        "top5": [
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "Appendix C — Duplicate and Fraud Escalation Scenarios",
+            "chunk_id": 85,
+            "dense_rank": 7,
+            "cross_encoder_score": 0.9288195967674255,
+            "relevance_grade": 2,
+            "rank": 1
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "11. Fraud Checks and Duplicate Applications",
+            "chunk_id": 34,
+            "dense_rank": 1,
+            "cross_encoder_score": 0.7751973867416382,
+            "relevance_grade": 2,
+            "rank": 2
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "16. Rejection, Withdrawal and Customer Communication",
+            "chunk_id": 49,
+            "dense_rank": 6,
+            "cross_encoder_score": 0.4551556706428528,
+            "relevance_grade": 2,
+            "rank": 3
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "2. Scope, Products and Channels",
+            "chunk_id": 7,
+            "dense_rank": 9,
+            "cross_encoder_score": 0.4286858141422272,
+            "relevance_grade": 0,
+            "rank": 4
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "3. Application Intake and Record Creation",
+            "chunk_id": 10,
+            "dense_rank": 10,
+            "cross_encoder_score": 0.32596564292907715,
+            "relevance_grade": 0,
+            "rank": 5
+          }
+        ]
+      },
+      {
+        "question_id": "HO-017",
+        "question": "How long is a standard personal-loan approval valid, and what must happen if the approval has expired before disbursement?",
+        "metrics": {
+          "precision_at_5": 0.6,
+          "recall_at_5": 0.428571,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.747927
+        },
+        "top5": [
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "15. Approval and Conditions",
+            "chunk_id": 46,
+            "dense_rank": 2,
+            "cross_encoder_score": 0.934878945350647,
+            "relevance_grade": 2,
+            "rank": 1
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "15. Approval and Conditions",
+            "chunk_id": 47,
+            "dense_rank": 1,
+            "cross_encoder_score": 0.9254509806632996,
+            "relevance_grade": 2,
+            "rank": 2
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "9. Time-Bound Conditions and Expiry",
+            "chunk_id": 28,
+            "dense_rank": 7,
+            "cross_encoder_score": 0.27702993154525757,
+            "relevance_grade": 1,
+            "rank": 3
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "20. Governance, Effective Dates and Transitional Provisions",
+            "chunk_id": 62,
+            "dense_rank": 3,
+            "cross_encoder_score": 0.26733678579330444,
+            "relevance_grade": 0,
+            "rank": 4
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "15. Historical and Transitional Treatment",
+            "chunk_id": 47,
+            "dense_rank": 9,
+            "cross_encoder_score": 0.1686592549085617,
+            "relevance_grade": 0,
+            "rank": 5
+          }
+        ]
+      },
+      {
+        "question_id": "HO-018",
+        "question": "A borrower requests a higher loan amount after approval. Which reassessments are required before the revised amount can proceed?",
+        "metrics": {
+          "precision_at_5": 0.8,
+          "recall_at_5": 0.363636,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.868795
+        },
+        "top5": [
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "11. Post-Approval Changes",
+            "chunk_id": 34,
+            "dense_rank": 1,
+            "cross_encoder_score": 0.2242666482925415,
+            "relevance_grade": 2,
+            "rank": 1
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "9. Time-Bound Conditions and Expiry",
+            "chunk_id": 28,
+            "dense_rank": 16,
+            "cross_encoder_score": 0.0852370485663414,
+            "relevance_grade": 2,
+            "rank": 2
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "17. Amended Applications and Exceptions",
+            "chunk_id": 52,
+            "dense_rank": 5,
+            "cross_encoder_score": 0.07657832652330399,
+            "relevance_grade": 2,
+            "rank": 3
+          },
+          {
+            "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+            "section": "4. Personal Loan Authority",
+            "chunk_id": 14,
+            "dense_rank": 24,
+            "cross_encoder_score": 0.07053745537996292,
+            "relevance_grade": 2,
+            "rank": 4
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "11. Post-Approval Changes",
+            "chunk_id": 35,
+            "dense_rank": 3,
+            "cross_encoder_score": 0.03280673548579216,
+            "relevance_grade": 0,
+            "rank": 5
+          }
+        ]
+      },
+      {
+        "question_id": "HO-019",
+        "question": "Can Operations waive a credit condition that materially affects the borrower's credit risk after approval?",
+        "metrics": {
+          "precision_at_5": 0.4,
+          "recall_at_5": 0.666667,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.907284
+        },
+        "top5": [
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "15. Approval and Conditions",
+            "chunk_id": 47,
+            "dense_rank": 5,
+            "cross_encoder_score": 0.9946405291557312,
+            "relevance_grade": 2,
+            "rank": 1
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "19. Disbursement Handover",
+            "chunk_id": 58,
+            "dense_rank": 14,
+            "cross_encoder_score": 0.44399401545524597,
+            "relevance_grade": 2,
+            "rank": 2
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "2. Scope and Exclusions",
+            "chunk_id": 7,
+            "dense_rank": 18,
+            "cross_encoder_score": 0.08292913436889648,
+            "relevance_grade": 0,
+            "rank": 3
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "1. Purpose and Operating Principle",
+            "chunk_id": 5,
+            "dense_rank": 15,
+            "cross_encoder_score": 0.07069893926382065,
+            "relevance_grade": 0,
+            "rank": 4
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "1. Purpose and Policy Objectives",
+            "chunk_id": 5,
+            "dense_rank": 45,
+            "cross_encoder_score": 0.04039664566516876,
+            "relevance_grade": 0,
+            "rank": 5
+          }
+        ]
+      },
+      {
+        "question_id": "HO-020",
+        "question": "What is the difference between an application being credit-approved and being ready for disbursement?",
+        "metrics": {
+          "precision_at_5": 0.8,
+          "recall_at_5": 0.4,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.868795
+        },
+        "top5": [
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "Appendix D — Application Status Codes",
+            "chunk_id": 86,
+            "dense_rank": 6,
+            "cross_encoder_score": 0.9078720808029175,
+            "relevance_grade": 2,
+            "rank": 1
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "1. Purpose and Origination Control Objectives",
+            "chunk_id": 5,
+            "dense_rank": 7,
+            "cross_encoder_score": 0.864107072353363,
+            "relevance_grade": 2,
+            "rank": 2
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "18. Pre-Disbursement Readiness",
+            "chunk_id": 56,
+            "dense_rank": 2,
+            "cross_encoder_score": 0.6153623461723328,
+            "relevance_grade": 2,
+            "rank": 3
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "18. Pre-Disbursement Readiness",
+            "chunk_id": 55,
+            "dense_rank": 5,
+            "cross_encoder_score": 0.32762858271598816,
+            "relevance_grade": 2,
+            "rank": 4
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "19. Disbursement Handover",
+            "chunk_id": 59,
+            "dense_rank": 4,
+            "cross_encoder_score": 0.28694260120391846,
+            "relevance_grade": 0,
+            "rank": 5
+          }
+        ]
+      },
+      {
+        "question_id": "HO-021",
+        "question": "How should a system-generated approval be handled when critical application data is missing or the result falls outside the approved ruleset?",
+        "metrics": {
+          "precision_at_5": 0.4,
+          "recall_at_5": 0.222222,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.678582
+        },
+        "top5": [
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "13. Automated Decisioning",
+            "chunk_id": 40,
+            "dense_rank": 1,
+            "cross_encoder_score": 0.8141525983810425,
+            "relevance_grade": 2,
+            "rank": 1
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "14. Credit Exceptions, Overrides and Manual Underwriting",
+            "chunk_id": 43,
+            "dense_rank": 33,
+            "cross_encoder_score": 0.0866568386554718,
+            "relevance_grade": 2,
+            "rank": 2
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "2. Scope and Exclusions",
+            "chunk_id": 8,
+            "dense_rank": 26,
+            "cross_encoder_score": 0.052193786948919296,
+            "relevance_grade": 0,
+            "rank": 3
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "7. Credit Bureau and Credit Score Requirements",
+            "chunk_id": 23,
+            "dense_rank": 38,
+            "cross_encoder_score": 0.02776920236647129,
+            "relevance_grade": 0,
+            "rank": 4
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "23. Recordkeeping and Data Quality",
+            "chunk_id": 70,
+            "dense_rank": 7,
+            "cross_encoder_score": 0.02147131785750389,
+            "relevance_grade": 0,
+            "rank": 5
+          }
+        ]
+      },
+      {
+        "question_id": "HO-022",
+        "question": "What action is required when an applicant's bank account appears across multiple unrelated applications?",
+        "metrics": {
+          "precision_at_5": 0.8,
+          "recall_at_5": 0.8,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.873218
+        },
+        "top5": [
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "Appendix C — Duplicate and Fraud Escalation Scenarios",
+            "chunk_id": 85,
+            "dense_rank": 4,
+            "cross_encoder_score": 0.9723606705665588,
+            "relevance_grade": 2,
+            "rank": 1
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "11. Fraud Checks and Duplicate Applications",
+            "chunk_id": 35,
+            "dense_rank": 1,
+            "cross_encoder_score": 0.2043057531118393,
+            "relevance_grade": 1,
+            "rank": 2
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "11. Fraud Checks and Duplicate Applications",
+            "chunk_id": 34,
+            "dense_rank": 2,
+            "cross_encoder_score": 0.1825713813304901,
+            "relevance_grade": 1,
+            "rank": 3
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "9. Credit Bureau Verification",
+            "chunk_id": 29,
+            "dense_rank": 6,
+            "cross_encoder_score": 0.028157319873571396,
+            "relevance_grade": 2,
+            "rank": 4
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "Contents",
+            "chunk_id": 2,
+            "dense_rank": 12,
+            "cross_encoder_score": 0.0022434911224991083,
+            "relevance_grade": 0,
+            "rank": 5
+          }
+        ]
+      },
+      {
+        "question_id": "HO-023",
+        "question": "How should a declined application, customer withdrawal, expired approval and duplicate closure be distinguished in origination records?",
+        "metrics": {
+          "precision_at_5": 0.4,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.840185
+        },
+        "top5": [
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "16. Rejection, Withdrawal and Customer Communication",
+            "chunk_id": 49,
+            "dense_rank": 1,
+            "cross_encoder_score": 0.9852192401885986,
+            "relevance_grade": 2,
+            "rank": 1
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "Appendix D — Application Status Codes",
+            "chunk_id": 86,
+            "dense_rank": 4,
+            "cross_encoder_score": 0.7389225959777832,
+            "relevance_grade": 2,
+            "rank": 2
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "16. Rejection, Withdrawal and Customer Communication",
+            "chunk_id": 50,
+            "dense_rank": 2,
+            "cross_encoder_score": 0.5101540684700012,
+            "relevance_grade": 0,
+            "rank": 3
+          },
+          {
+            "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+            "section": "12. Exception Register and Management Reporting",
+            "chunk_id": 37,
+            "dense_rank": 18,
+            "cross_encoder_score": 0.4098590314388275,
+            "relevance_grade": 0,
+            "rank": 4
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "11. Fraud Checks and Duplicate Applications",
+            "chunk_id": 34,
+            "dense_rank": 5,
+            "cross_encoder_score": 0.3376801908016205,
+            "relevance_grade": 0,
+            "rank": 5
+          }
+        ]
+      },
+      {
+        "question_id": "HO-024",
+        "question": "What evidence and controls must be preserved when a material underwriting input is corrected after a credit decision?",
+        "metrics": {
+          "precision_at_5": 0.6,
+          "recall_at_5": 0.3,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.616434
+        },
+        "top5": [
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "23. Recordkeeping and Data Quality",
+            "chunk_id": 70,
+            "dense_rank": 22,
+            "cross_encoder_score": 0.5809494853019714,
+            "relevance_grade": 2,
+            "rank": 1
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "19. Disbursement Handover",
+            "chunk_id": 58,
+            "dense_rank": 44,
+            "cross_encoder_score": 0.4186285734176636,
+            "relevance_grade": 0,
+            "rank": 2
+          },
+          {
+            "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+            "section": "14. Credit Exceptions, Overrides and Manual Underwriting",
+            "chunk_id": 43,
+            "dense_rank": 3,
+            "cross_encoder_score": 0.27825474739074707,
+            "relevance_grade": 0,
+            "rank": 3
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "7. Income and Employment Verification",
+            "chunk_id": 22,
+            "dense_rank": 14,
+            "cross_encoder_score": 0.27101659774780273,
+            "relevance_grade": 2,
+            "rank": 4
+          },
+          {
+            "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+            "section": "17. Amended Applications and Exceptions",
+            "chunk_id": 52,
+            "dense_rank": 18,
+            "cross_encoder_score": 0.24893920123577118,
+            "relevance_grade": 2,
+            "rank": 5
+          }
+        ]
+      }
+    ],
+    "total_pairs": 1200,
+    "total_latency_seconds": 106.351,
+    "mean_latency_per_question_seconds": 4.431
+  },
+  "metric_deltas_cleaned_minus_original": {
+    "precision_at_5": 0.008333,
+    "recall_at_5": 0.001988,
+    "mrr_at_5": 0.0,
+    "ndcg_at_5": 0.009822
+  },
+  "per_question_ndcg_deltas": [
+    {
+      "question_id": "HO-021",
+      "original_ndcg_at_5": 0.732234,
+      "cleaned_ndcg_at_5": 0.678582,
+      "delta": -0.053652
+    },
+    {
+      "question_id": "HO-002",
+      "original_ndcg_at_5": 1.0,
+      "cleaned_ndcg_at_5": 1.0,
+      "delta": 0.0
+    },
+    {
+      "question_id": "HO-003",
+      "original_ndcg_at_5": 0.857342,
+      "cleaned_ndcg_at_5": 0.857342,
+      "delta": 0.0
+    },
+    {
+      "question_id": "HO-005",
+      "original_ndcg_at_5": 0.771416,
+      "cleaned_ndcg_at_5": 0.771416,
+      "delta": 0.0
+    },
+    {
+      "question_id": "HO-006",
+      "original_ndcg_at_5": 1.0,
+      "cleaned_ndcg_at_5": 1.0,
+      "delta": 0.0
+    },
+    {
+      "question_id": "HO-008",
+      "original_ndcg_at_5": 0.868795,
+      "cleaned_ndcg_at_5": 0.868795,
+      "delta": 0.0
+    },
+    {
+      "question_id": "HO-009",
+      "original_ndcg_at_5": 0.886617,
+      "cleaned_ndcg_at_5": 0.886617,
+      "delta": 0.0
+    },
+    {
+      "question_id": "HO-010",
+      "original_ndcg_at_5": 0.737489,
+      "cleaned_ndcg_at_5": 0.737489,
+      "delta": 0.0
+    },
+    {
+      "question_id": "HO-011",
+      "original_ndcg_at_5": 0.639945,
+      "cleaned_ndcg_at_5": 0.639945,
+      "delta": 0.0
+    },
+    {
+      "question_id": "HO-012",
+      "original_ndcg_at_5": 0.684352,
+      "cleaned_ndcg_at_5": 0.684352,
+      "delta": 0.0
+    },
+    {
+      "question_id": "HO-013",
+      "original_ndcg_at_5": 0.755742,
+      "cleaned_ndcg_at_5": 0.755742,
+      "delta": 0.0
+    },
+    {
+      "question_id": "HO-014",
+      "original_ndcg_at_5": 0.596881,
+      "cleaned_ndcg_at_5": 0.596881,
+      "delta": 0.0
+    },
+    {
+      "question_id": "HO-016",
+      "original_ndcg_at_5": 0.722727,
+      "cleaned_ndcg_at_5": 0.722727,
+      "delta": 0.0
+    },
+    {
+      "question_id": "HO-017",
+      "original_ndcg_at_5": 0.747927,
+      "cleaned_ndcg_at_5": 0.747927,
+      "delta": 0.0
+    },
+    {
+      "question_id": "HO-018",
+      "original_ndcg_at_5": 0.868795,
+      "cleaned_ndcg_at_5": 0.868795,
+      "delta": 0.0
+    },
+    {
+      "question_id": "HO-019",
+      "original_ndcg_at_5": 0.907284,
+      "cleaned_ndcg_at_5": 0.907284,
+      "delta": 0.0
+    },
+    {
+      "question_id": "HO-022",
+      "original_ndcg_at_5": 0.873218,
+      "cleaned_ndcg_at_5": 0.873218,
+      "delta": 0.0
+    },
+    {
+      "question_id": "HO-023",
+      "original_ndcg_at_5": 0.840185,
+      "cleaned_ndcg_at_5": 0.840185,
+      "delta": 0.0
+    },
+    {
+      "question_id": "HO-020",
+      "original_ndcg_at_5": 0.853932,
+      "cleaned_ndcg_at_5": 0.868795,
+      "delta": 0.014863
+    },
+    {
+      "question_id": "HO-001",
+      "original_ndcg_at_5": 0.470365,
+      "cleaned_ndcg_at_5": 0.485229,
+      "delta": 0.014864
+    },
+    {
+      "question_id": "HO-015",
+      "original_ndcg_at_5": 0.96394,
+      "cleaned_ndcg_at_5": 1.0,
+      "delta": 0.03606
+    },
+    {
+      "question_id": "HO-004",
+      "original_ndcg_at_5": 0.395687,
+      "cleaned_ndcg_at_5": 0.439422,
+      "delta": 0.043735
+    },
+    {
+      "question_id": "HO-007",
+      "original_ndcg_at_5": 0.754644,
+      "cleaned_ndcg_at_5": 0.803306,
+      "delta": 0.048662
+    },
+    {
+      "question_id": "HO-024",
+      "original_ndcg_at_5": 0.485229,
+      "cleaned_ndcg_at_5": 0.616434,
+      "delta": 0.131205
+    }
+  ]
+}

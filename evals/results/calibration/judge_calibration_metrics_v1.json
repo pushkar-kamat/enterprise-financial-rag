@@ -1,0 +1,134 @@
+{
+  "metadata": {
+    "dataset": "judge_calibration_metrics_v1",
+    "reference_dataset": "/Users/pushkarkamat/Desktop/financial-rag-github-test/evals/results/calibration/judge_calibration_reference_v1.json",
+    "judge_model": "gemini-3.5-flash-lite",
+    "important_caveat": "The full-sample metrics are optimistic because the 85 consensus reference labels were constructed from matching human and Gemini grades. The disagreement-only subset is conditional on disagreement and is not population representative. Reference labels are not SME-verified."
+  },
+  "all_120_records": {
+    "subset": "All 120 calibration records",
+    "sample_size": 120,
+    "exact_agreement": 0.825,
+    "macro_f1": 0.8240740740740741,
+    "weighted_f1": 0.825925925925926,
+    "linear_weighted_kappa": 0.7911392405063291,
+    "quadratic_weighted_kappa": 0.8461538461538461,
+    "confusion_matrix": {
+      "rows_actual_columns_predicted": [
+        [
+          38,
+          5,
+          1
+        ],
+        [
+          2,
+          32,
+          10
+        ],
+        [
+          0,
+          3,
+          29
+        ]
+      ],
+      "label_order": [
+        0,
+        1,
+        2
+      ]
+    },
+    "per_class_metrics": {
+      "0": {
+        "precision": 0.95,
+        "recall": 0.8636363636363636,
+        "f1": 0.9047619047619048,
+        "support": 44
+      },
+      "1": {
+        "precision": 0.8,
+        "recall": 0.7272727272727273,
+        "f1": 0.761904761904762,
+        "support": 44
+      },
+      "2": {
+        "precision": 0.725,
+        "recall": 0.90625,
+        "f1": 0.8055555555555555,
+        "support": 32
+      }
+    },
+    "actual_grade_distribution": {
+      "0": 44,
+      "1": 44,
+      "2": 32
+    },
+    "predicted_grade_distribution": {
+      "0": 40,
+      "1": 40,
+      "2": 40
+    }
+  },
+  "35_disagreement_records": {
+    "subset": "35 original disagreement records",
+    "sample_size": 35,
+    "exact_agreement": 0.4,
+    "macro_f1": 0.38591269841269843,
+    "weighted_f1": 0.3697278911564626,
+    "linear_weighted_kappa": 0.2596153846153846,
+    "quadratic_weighted_kappa": 0.4473684210526315,
+    "confusion_matrix": {
+      "rows_actual_columns_predicted": [
+        [
+          3,
+          5,
+          1
+        ],
+        [
+          2,
+          2,
+          10
+        ],
+        [
+          0,
+          3,
+          9
+        ]
+      ],
+      "label_order": [
+        0,
+        1,
+        2
+      ]
+    },
+    "per_class_metrics": {
+      "0": {
+        "precision": 0.6,
+        "recall": 0.3333333333333333,
+        "f1": 0.42857142857142855,
+        "support": 9
+      },
+      "1": {
+        "precision": 0.2,
+        "recall": 0.14285714285714285,
+        "f1": 0.16666666666666666,
+        "support": 14
+      },
+      "2": {
+        "precision": 0.45,
+        "recall": 0.75,
+        "f1": 0.5625000000000001,
+        "support": 12
+      }
+    },
+    "actual_grade_distribution": {
+      "0": 9,
+      "1": 14,
+      "2": 12
+    },
+    "predicted_grade_distribution": {
+      "0": 5,
+      "1": 10,
+      "2": 20
+    }
+  }
+}

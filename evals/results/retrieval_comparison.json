@@ -1,0 +1,2139 @@
+{
+  "methodology": {
+    "top_k": 5,
+    "embedding_model": "BAAI/bge-large-en-v1.5",
+    "relevance_rule": "Exact normalized document + section match",
+    "recall_definition": "Fraction of gold document-section pairs retrieved at least once within top 5.",
+    "precision_definition": "Relevant retrieved chunks divided by 5.",
+    "mrr_definition": "Reciprocal rank of the first relevant retrieved chunk.",
+    "llm_calls": 0
+  },
+  "collections": {
+    "baseline": {
+      "collection_name": "financial_policies_bge_large",
+      "summary": {
+        "question_count": 20,
+        "hit_rate_at_5": 1.0,
+        "precision_at_5": 0.44,
+        "recall_at_5": 0.95,
+        "mrr_at_5": 0.7766666666666666
+      },
+      "questions": [
+        {
+          "id": "FP-001",
+          "question": "What is the standard personal-loan DTI limit under the current credit risk policy?",
+          "precision_at_5": 0.4,
+          "recall_at_5": 1.0,
+          "hit_rate_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "relevant_pairs_found": 1,
+          "relevant_pairs_total": 1,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "9. DTI, FOIR and Existing Obligations",
+              "chunk_id": 29,
+              "score": 0.7863700595387267,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "6. Personal-Loan DTI Exception Bands",
+              "chunk_id": 20,
+              "score": 0.7683240589822173,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "9. DTI, FOIR and Existing Obligations",
+              "chunk_id": 28,
+              "score": 0.7651320802281179,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "Appendix B — Illustrative Credit and LTV Parameters",
+              "chunk_id": 72,
+              "score": 0.7588440096980198,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "6. Personal-Loan DTI Exception Bands",
+              "chunk_id": 19,
+              "score": 0.7465778837618892,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "FP-002",
+          "question": "A personal-loan applicant has a DTI of 46%. What exception category applies and what approval is required?",
+          "precision_at_5": 0.4,
+          "recall_at_5": 0.5,
+          "hit_rate_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "relevant_pairs_found": 1,
+          "relevant_pairs_total": 2,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "6. Personal-Loan DTI Exception Bands",
+              "chunk_id": 20,
+              "score": 0.7988700182826745,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "4. Personal Loan Authority",
+              "chunk_id": 14,
+              "score": 0.7900794014080237,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "6. Personal-Loan DTI Exception Bands",
+              "chunk_id": 19,
+              "score": 0.7794035881371763,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "Appendix B — Personal-Loan DTI Routing",
+              "chunk_id": 57,
+              "score": 0.7590233590437538,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "7. Credit-Score and Thin-File Exceptions",
+              "chunk_id": 23,
+              "score": 0.7577066257031584,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "FP-003",
+          "question": "A personal-loan applicant has a DTI of 47%. What approvals are required before the application can proceed?",
+          "precision_at_5": 0.4,
+          "recall_at_5": 0.5,
+          "hit_rate_at_5": 1.0,
+          "mrr_at_5": 0.3333333333333333,
+          "relevant_pairs_found": 1,
+          "relevant_pairs_total": 2,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "9. DTI, FOIR and Existing Obligations",
+              "chunk_id": 29,
+              "score": 0.7401408769918388,
+              "relevant": false
+            },
+            {
+              "rank": 2,
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "4. Personal Loan Authority",
+              "chunk_id": 14,
+              "score": 0.7251797983850731,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "6. Personal-Loan DTI Exception Bands",
+              "chunk_id": 20,
+              "score": 0.7133086648289281,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "6. Personal-Loan DTI Exception Bands",
+              "chunk_id": 19,
+              "score": 0.7094171276174452,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "20. Governance, Effective Dates and Transitional Provisions",
+              "chunk_id": 62,
+              "score": 0.703722983442354,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "FP-004",
+          "question": "How should a personal-loan application with a DTI above 48% be treated?",
+          "precision_at_5": 0.8,
+          "recall_at_5": 1.0,
+          "hit_rate_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "relevant_pairs_found": 2,
+          "relevant_pairs_total": 2,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "9. DTI, FOIR and Existing Obligations",
+              "chunk_id": 29,
+              "score": 0.8012643927599654,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "6. Personal-Loan DTI Exception Bands",
+              "chunk_id": 20,
+              "score": 0.7875434406510952,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "4. Personal Loan Authority",
+              "chunk_id": 14,
+              "score": 0.7461629102466,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "9. DTI, FOIR and Existing Obligations",
+              "chunk_id": 28,
+              "score": 0.7272698726184054,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "6. Personal-Loan DTI Exception Bands",
+              "chunk_id": 19,
+              "score": 0.7261425614348146,
+              "relevant": true
+            }
+          ]
+        },
+        {
+          "id": "FP-005",
+          "question": "What are the personal-loan FOIR thresholds, and how should FOIR be considered alongside DTI?",
+          "precision_at_5": 0.8,
+          "recall_at_5": 1.0,
+          "hit_rate_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "relevant_pairs_found": 3,
+          "relevant_pairs_total": 3,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "9. DTI, FOIR and Existing Obligations",
+              "chunk_id": 29,
+              "score": 0.8330474081602395,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "6. Personal-Loan DTI Exception Bands",
+              "chunk_id": 20,
+              "score": 0.8110780790663517,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "9. DTI, FOIR and Existing Obligations",
+              "chunk_id": 28,
+              "score": 0.7715957608091373,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "4. Personal Loan Authority",
+              "chunk_id": 14,
+              "score": 0.7589434060850596,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "10. Affordability Assessment",
+              "chunk_id": 32,
+              "score": 0.7408514089073284,
+              "relevant": true
+            }
+          ]
+        },
+        {
+          "id": "FP-006",
+          "question": "Can an applicant use the historical 50% personal-loan DTI threshold? What conditions must be met?",
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "hit_rate_at_5": 1.0,
+          "mrr_at_5": 0.25,
+          "relevant_pairs_found": 1,
+          "relevant_pairs_total": 1,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "9. DTI, FOIR and Existing Obligations",
+              "chunk_id": 29,
+              "score": 0.763464289269443,
+              "relevant": false
+            },
+            {
+              "rank": 2,
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "6. Personal-Loan DTI Exception Bands",
+              "chunk_id": 20,
+              "score": 0.7591443521916301,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "20. Governance, Effective Dates and Transitional Provisions",
+              "chunk_id": 62,
+              "score": 0.7580601955170847,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "Appendix C — Historical Threshold and Transition Record",
+              "chunk_id": 73,
+              "score": 0.7354787627074212,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "4. Personal Loan Authority",
+              "chunk_id": 14,
+              "score": 0.7254491777185679,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "FP-007",
+          "question": "What personal-loan DTI standard applies from 1 June 2025 onward?",
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "hit_rate_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "relevant_pairs_found": 1,
+          "relevant_pairs_total": 1,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "Appendix C — Historical Threshold and Transition Record",
+              "chunk_id": 73,
+              "score": 0.7856592405493007,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "20. Governance, Effective Dates and Transitional Provisions",
+              "chunk_id": 62,
+              "score": 0.7729052688152727,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "20. Governance, Effective Dates and Transitional Provisions",
+              "chunk_id": 61,
+              "score": 0.73767761014122,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "Document Control > Revision History",
+              "chunk_id": 70,
+              "score": 0.731574072046782,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "24. Governance and Effective-Date Treatment",
+              "chunk_id": 74,
+              "score": 0.7118238881815301,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "FP-008",
+          "question": "Does an old system configuration showing a 50% DTI threshold automatically qualify an application for the historical transition?",
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "hit_rate_at_5": 1.0,
+          "mrr_at_5": 0.5,
+          "relevant_pairs_found": 1,
+          "relevant_pairs_total": 1,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "20. Governance, Effective Dates and Transitional Provisions",
+              "chunk_id": 62,
+              "score": 0.7288914101419022,
+              "relevant": false
+            },
+            {
+              "rank": 2,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "Appendix C — Historical Threshold and Transition Record",
+              "chunk_id": 73,
+              "score": 0.7044026091540044,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "15. Historical and Transitional Treatment",
+              "chunk_id": 46,
+              "score": 0.699617004844588,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "15. Historical and Transitional Treatment",
+              "chunk_id": 47,
+              "score": 0.6730141607539983,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "20. Governance, Effective Dates and Transitional Provisions",
+              "chunk_id": 61,
+              "score": 0.6662037805486491,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "FP-009",
+          "question": "What are the standard CA1 and CA2 approval limits for personal loans?",
+          "precision_at_5": 0.4,
+          "recall_at_5": 1.0,
+          "hit_rate_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "relevant_pairs_found": 2,
+          "relevant_pairs_total": 2,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "4. Personal Loan Authority",
+              "chunk_id": 13,
+              "score": 0.7930476541414877,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "7. Credit-Score and Thin-File Exceptions",
+              "chunk_id": 23,
+              "score": 0.7811136118978311,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "Appendix C — Approval Examples",
+              "chunk_id": 55,
+              "score": 0.7630258678020038,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "8. Exception Authority",
+              "chunk_id": 26,
+              "score": 0.7475290097556976,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "13. Credit Approval and Delegated Authority",
+              "chunk_id": 40,
+              "score": 0.7345186665401642,
+              "relevant": true
+            }
+          ]
+        },
+        {
+          "id": "FP-010",
+          "question": "Is sufficient monetary approval authority alone enough to approve a credit exception?",
+          "precision_at_5": 0.6,
+          "recall_at_5": 1.0,
+          "hit_rate_at_5": 1.0,
+          "mrr_at_5": 0.5,
+          "relevant_pairs_found": 2,
+          "relevant_pairs_total": 2,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "13. Credit Approval and Delegated Authority",
+              "chunk_id": 41,
+              "score": 0.7342509112468989,
+              "relevant": false
+            },
+            {
+              "rank": 2,
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "8. Exception Authority",
+              "chunk_id": 26,
+              "score": 0.7313802252918916,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "13. Credit Approval and Delegated Authority",
+              "chunk_id": 40,
+              "score": 0.7281918081709595,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "8. Exception Authority",
+              "chunk_id": 25,
+              "score": 0.7215943446134033,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "8. Approval Routing and Delegated Authority",
+              "chunk_id": 25,
+              "score": 0.7209268229082175,
+              "relevant": true
+            }
+          ]
+        },
+        {
+          "id": "FP-011",
+          "question": "Can a CA2 approve a standard personal loan above ₹20 lakh if the system permits the transaction?",
+          "precision_at_5": 0.4,
+          "recall_at_5": 1.0,
+          "hit_rate_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "relevant_pairs_found": 2,
+          "relevant_pairs_total": 2,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "4. Personal Loan Authority",
+              "chunk_id": 13,
+              "score": 0.7561652319500053,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "13. Credit Approval and Delegated Authority",
+              "chunk_id": 40,
+              "score": 0.7389012925158527,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "Appendix C — Approval Examples",
+              "chunk_id": 55,
+              "score": 0.7211371197437063,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "5. Vehicle Finance Authority",
+              "chunk_id": 17,
+              "score": 0.7091670150800855,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "7. Credit-Score and Thin-File Exceptions",
+              "chunk_id": 23,
+              "score": 0.6937003019481521,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "FP-012",
+          "question": "How should a personal-loan top-up be assessed for delegated authority?",
+          "precision_at_5": 0.4,
+          "recall_at_5": 1.0,
+          "hit_rate_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "relevant_pairs_found": 1,
+          "relevant_pairs_total": 1,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "4. Personal Loan Authority",
+              "chunk_id": 14,
+              "score": 0.7322877010685328,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "13. Credit Approval and Delegated Authority",
+              "chunk_id": 40,
+              "score": 0.7103068998651041,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "4. Personal Loan Authority",
+              "chunk_id": 13,
+              "score": 0.6712655726234203,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "13. Credit Approval and Delegated Authority",
+              "chunk_id": 41,
+              "score": 0.6628492855074529,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "10. Affordability Assessment",
+              "chunk_id": 31,
+              "score": 0.6531269993853654,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "FP-013",
+          "question": "If an exception is approved after a non-standard credit action has already been executed, does it become a valid exception?",
+          "precision_at_5": 0.6,
+          "recall_at_5": 1.0,
+          "hit_rate_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "relevant_pairs_found": 2,
+          "relevant_pairs_total": 2,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "13. Breach versus Exception",
+              "chunk_id": 40,
+              "score": 0.7123471492173847,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "1. Purpose and Operating Principle",
+              "chunk_id": 5,
+              "score": 0.7067765915200298,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "14. Credit Exceptions, Overrides and Manual Underwriting",
+              "chunk_id": 43,
+              "score": 0.7038572287203485,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "2. Scope and Exclusions",
+              "chunk_id": 8,
+              "score": 0.6822987807703242,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "14. Credit Exceptions, Overrides and Manual Underwriting",
+              "chunk_id": 44,
+              "score": 0.6800518884837202,
+              "relevant": true
+            }
+          ]
+        },
+        {
+          "id": "FP-014",
+          "question": "What happens when an expired credit exception is used after its validity period?",
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "hit_rate_at_5": 1.0,
+          "mrr_at_5": 0.25,
+          "relevant_pairs_found": 1,
+          "relevant_pairs_total": 1,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "9. Time-Bound Conditions and Expiry",
+              "chunk_id": 28,
+              "score": 0.686285534988299,
+              "relevant": false
+            },
+            {
+              "rank": 2,
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "15. Historical and Transitional Treatment",
+              "chunk_id": 47,
+              "score": 0.6453169637896687,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "9. Time-Bound Conditions and Expiry",
+              "chunk_id": 29,
+              "score": 0.6426611762083697,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "13. Breach versus Exception",
+              "chunk_id": 40,
+              "score": 0.642341099657462,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "14. Credit Exceptions, Overrides and Manual Underwriting",
+              "chunk_id": 43,
+              "score": 0.6406447165913447,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "FP-015",
+          "question": "Can a known financial obligation be excluded from the DTI calculation to make an applicant qualify for an exception band?",
+          "precision_at_5": 0.6,
+          "recall_at_5": 1.0,
+          "hit_rate_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "relevant_pairs_found": 2,
+          "relevant_pairs_total": 2,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "6. Personal-Loan DTI Exception Bands",
+              "chunk_id": 20,
+              "score": 0.7761028444746463,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "10. Affordability Assessment",
+              "chunk_id": 32,
+              "score": 0.7229505434094443,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "6. Personal-Loan DTI Exception Bands > Records and control evidence",
+              "chunk_id": 21,
+              "score": 0.7052511202461696,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "6. Personal-Loan DTI Exception Bands",
+              "chunk_id": 19,
+              "score": 0.7036122231922408,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "9. DTI, FOIR and Existing Obligations",
+              "chunk_id": 28,
+              "score": 0.6996014611700776,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "FP-016",
+          "question": "If DTI and FOIR produce different affordability conclusions, which outcome should ordinarily govern?",
+          "precision_at_5": 0.8,
+          "recall_at_5": 1.0,
+          "hit_rate_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "relevant_pairs_found": 2,
+          "relevant_pairs_total": 2,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "10. Affordability Assessment",
+              "chunk_id": 32,
+              "score": 0.7950125748451361,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "9. DTI, FOIR and Existing Obligations",
+              "chunk_id": 29,
+              "score": 0.7235412924504496,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "10. Affordability Assessment",
+              "chunk_id": 31,
+              "score": 0.7231442186414415,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "10. Affordability Assessment > Records and control evidence",
+              "chunk_id": 33,
+              "score": 0.7030011490777519,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "9. DTI, FOIR and Existing Obligations",
+              "chunk_id": 28,
+              "score": 0.6767134420787526,
+              "relevant": true
+            }
+          ]
+        },
+        {
+          "id": "FP-017",
+          "question": "What factors should an underwriter consider during manual underwriting?",
+          "precision_at_5": 0.4,
+          "recall_at_5": 1.0,
+          "hit_rate_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "relevant_pairs_found": 1,
+          "relevant_pairs_total": 1,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "14. Manual Underwriting",
+              "chunk_id": 44,
+              "score": 0.7417017091214673,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "14. Credit Exceptions, Overrides and Manual Underwriting",
+              "chunk_id": 44,
+              "score": 0.681966658267677,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "14. Manual Underwriting",
+              "chunk_id": 43,
+              "score": 0.6752968670584856,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "7. Income and Employment Verification",
+              "chunk_id": 23,
+              "score": 0.6650853735175425,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "7. Risk-Grade Restrictions",
+              "chunk_id": 23,
+              "score": 0.6592528646002686,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "FP-018",
+          "question": "How long is a personal-loan approval valid under the origination policy?",
+          "precision_at_5": 0.4,
+          "recall_at_5": 1.0,
+          "hit_rate_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "relevant_pairs_found": 1,
+          "relevant_pairs_total": 1,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "15. Approval and Conditions",
+              "chunk_id": 47,
+              "score": 0.8205109885935533,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "15. Approval and Conditions",
+              "chunk_id": 46,
+              "score": 0.7279698071717207,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "20. Governance, Effective Dates and Transitional Provisions",
+              "chunk_id": 62,
+              "score": 0.7171404931974145,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "20. Governance, Effective Dates and Transitional Provisions",
+              "chunk_id": 61,
+              "score": 0.7029930484895244,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "4. Personal Loan Authority",
+              "chunk_id": 13,
+              "score": 0.6707519054884927,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "FP-019",
+          "question": "What reassessment is required if a personal-loan applicant requests a higher loan amount or longer tenor after the original assessment?",
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "hit_rate_at_5": 1.0,
+          "mrr_at_5": 0.2,
+          "relevant_pairs_found": 1,
+          "relevant_pairs_total": 1,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "9. DTI, FOIR and Existing Obligations",
+              "chunk_id": 29,
+              "score": 0.6768633131802066,
+              "relevant": false
+            },
+            {
+              "rank": 2,
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "4. Personal Loan Authority",
+              "chunk_id": 14,
+              "score": 0.666451084431623,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "7. Credit-Score and Thin-File Exceptions",
+              "chunk_id": 23,
+              "score": 0.6572128916694773,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "11. Post-Approval Changes",
+              "chunk_id": 34,
+              "score": 0.6548964177180354,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "17. Amended Applications and Exceptions",
+              "chunk_id": 52,
+              "score": 0.6412296214532808,
+              "relevant": true
+            }
+          ]
+        },
+        {
+          "id": "FP-020",
+          "question": "What information must be recorded when an officer overrides a system-generated credit outcome?",
+          "precision_at_5": 0.4,
+          "recall_at_5": 1.0,
+          "hit_rate_at_5": 1.0,
+          "mrr_at_5": 0.5,
+          "relevant_pairs_found": 1,
+          "relevant_pairs_total": 1,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "14. Credit Exceptions, Overrides and Manual Underwriting > Records and control evidence",
+              "chunk_id": 45,
+              "score": 0.7287486752403798,
+              "relevant": false
+            },
+            {
+              "rank": 2,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "14. Credit Exceptions, Overrides and Manual Underwriting",
+              "chunk_id": 43,
+              "score": 0.7219430049585542,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "14. Credit Exceptions, Overrides and Manual Underwriting",
+              "chunk_id": 44,
+              "score": 0.7128929366194992,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "15. Credit Scoring and Model Risk > Records and control evidence",
+              "chunk_id": 48,
+              "score": 0.6941771724211169,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "15. Credit Scoring and Model Risk",
+              "chunk_id": 47,
+              "score": 0.6905825735636831,
+              "relevant": false
+            }
+          ]
+        }
+      ]
+    },
+    "v2": {
+      "collection_name": "financial_policies_bge_large_v2",
+      "summary": {
+        "question_count": 20,
+        "hit_rate_at_5": 1.0,
+        "precision_at_5": 0.44,
+        "recall_at_5": 0.95,
+        "mrr_at_5": 0.7766666666666666
+      },
+      "questions": [
+        {
+          "id": "FP-001",
+          "question": "What is the standard personal-loan DTI limit under the current credit risk policy?",
+          "precision_at_5": 0.4,
+          "recall_at_5": 1.0,
+          "hit_rate_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "relevant_pairs_found": 1,
+          "relevant_pairs_total": 1,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "9. DTI, FOIR and Existing Obligations",
+              "chunk_id": 29,
+              "score": 0.7863700595387267,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "Appendix B — Illustrative Credit and LTV Parameters",
+              "chunk_id": 72,
+              "score": 0.7696509058750487,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "6. Personal-Loan DTI Exception Bands",
+              "chunk_id": 20,
+              "score": 0.7683240589822173,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "9. DTI, FOIR and Existing Obligations",
+              "chunk_id": 28,
+              "score": 0.7651320802281179,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "6. Personal-Loan DTI Exception Bands",
+              "chunk_id": 19,
+              "score": 0.7465778837618892,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "FP-002",
+          "question": "A personal-loan applicant has a DTI of 46%. What exception category applies and what approval is required?",
+          "precision_at_5": 0.4,
+          "recall_at_5": 0.5,
+          "hit_rate_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "relevant_pairs_found": 1,
+          "relevant_pairs_total": 2,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "6. Personal-Loan DTI Exception Bands",
+              "chunk_id": 20,
+              "score": 0.7988700182826745,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "4. Personal Loan Authority",
+              "chunk_id": 14,
+              "score": 0.7900794014080237,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "6. Personal-Loan DTI Exception Bands",
+              "chunk_id": 19,
+              "score": 0.7794035881371763,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "Appendix B — Personal-Loan DTI Routing",
+              "chunk_id": 57,
+              "score": 0.7590233590437538,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "7. Credit-Score and Thin-File Exceptions",
+              "chunk_id": 23,
+              "score": 0.7577066257031584,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "FP-003",
+          "question": "A personal-loan applicant has a DTI of 47%. What approvals are required before the application can proceed?",
+          "precision_at_5": 0.4,
+          "recall_at_5": 0.5,
+          "hit_rate_at_5": 1.0,
+          "mrr_at_5": 0.3333333333333333,
+          "relevant_pairs_found": 1,
+          "relevant_pairs_total": 2,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "9. DTI, FOIR and Existing Obligations",
+              "chunk_id": 29,
+              "score": 0.7401408769918388,
+              "relevant": false
+            },
+            {
+              "rank": 2,
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "4. Personal Loan Authority",
+              "chunk_id": 14,
+              "score": 0.7251797983850731,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "6. Personal-Loan DTI Exception Bands",
+              "chunk_id": 20,
+              "score": 0.7133086648289281,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "6. Personal-Loan DTI Exception Bands",
+              "chunk_id": 19,
+              "score": 0.7094171276174452,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "20. Governance, Effective Dates and Transitional Provisions",
+              "chunk_id": 62,
+              "score": 0.703722983442354,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "FP-004",
+          "question": "How should a personal-loan application with a DTI above 48% be treated?",
+          "precision_at_5": 0.8,
+          "recall_at_5": 1.0,
+          "hit_rate_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "relevant_pairs_found": 2,
+          "relevant_pairs_total": 2,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "9. DTI, FOIR and Existing Obligations",
+              "chunk_id": 29,
+              "score": 0.8012643927599654,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "6. Personal-Loan DTI Exception Bands",
+              "chunk_id": 20,
+              "score": 0.7875434406510952,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "4. Personal Loan Authority",
+              "chunk_id": 14,
+              "score": 0.7461629102466,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "9. DTI, FOIR and Existing Obligations",
+              "chunk_id": 28,
+              "score": 0.7272698726184054,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "6. Personal-Loan DTI Exception Bands",
+              "chunk_id": 19,
+              "score": 0.7261425614348146,
+              "relevant": true
+            }
+          ]
+        },
+        {
+          "id": "FP-005",
+          "question": "What are the personal-loan FOIR thresholds, and how should FOIR be considered alongside DTI?",
+          "precision_at_5": 0.8,
+          "recall_at_5": 1.0,
+          "hit_rate_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "relevant_pairs_found": 3,
+          "relevant_pairs_total": 3,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "9. DTI, FOIR and Existing Obligations",
+              "chunk_id": 29,
+              "score": 0.8330474081602395,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "6. Personal-Loan DTI Exception Bands",
+              "chunk_id": 20,
+              "score": 0.8110780790663517,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "9. DTI, FOIR and Existing Obligations",
+              "chunk_id": 28,
+              "score": 0.7715957608091373,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "4. Personal Loan Authority",
+              "chunk_id": 14,
+              "score": 0.7589434060850596,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "10. Affordability Assessment",
+              "chunk_id": 32,
+              "score": 0.7408514089073284,
+              "relevant": true
+            }
+          ]
+        },
+        {
+          "id": "FP-006",
+          "question": "Can an applicant use the historical 50% personal-loan DTI threshold? What conditions must be met?",
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "hit_rate_at_5": 1.0,
+          "mrr_at_5": 0.25,
+          "relevant_pairs_found": 1,
+          "relevant_pairs_total": 1,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "9. DTI, FOIR and Existing Obligations",
+              "chunk_id": 29,
+              "score": 0.763464289269443,
+              "relevant": false
+            },
+            {
+              "rank": 2,
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "6. Personal-Loan DTI Exception Bands",
+              "chunk_id": 20,
+              "score": 0.7591443521916301,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "20. Governance, Effective Dates and Transitional Provisions",
+              "chunk_id": 62,
+              "score": 0.7580601955170847,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "Appendix C — Historical Threshold and Transition Record",
+              "chunk_id": 75,
+              "score": 0.7354787627074212,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "4. Personal Loan Authority",
+              "chunk_id": 14,
+              "score": 0.7254491777185679,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "FP-007",
+          "question": "What personal-loan DTI standard applies from 1 June 2025 onward?",
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "hit_rate_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "relevant_pairs_found": 1,
+          "relevant_pairs_total": 1,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "Appendix C — Historical Threshold and Transition Record",
+              "chunk_id": 75,
+              "score": 0.7856592405493007,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "20. Governance, Effective Dates and Transitional Provisions",
+              "chunk_id": 62,
+              "score": 0.7729052688152727,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "20. Governance, Effective Dates and Transitional Provisions",
+              "chunk_id": 61,
+              "score": 0.73767761014122,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "Document Control > Revision History",
+              "chunk_id": 70,
+              "score": 0.731574072046782,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "24. Governance and Effective-Date Treatment",
+              "chunk_id": 74,
+              "score": 0.7118238881815301,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "FP-008",
+          "question": "Does an old system configuration showing a 50% DTI threshold automatically qualify an application for the historical transition?",
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "hit_rate_at_5": 1.0,
+          "mrr_at_5": 0.5,
+          "relevant_pairs_found": 1,
+          "relevant_pairs_total": 1,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "20. Governance, Effective Dates and Transitional Provisions",
+              "chunk_id": 62,
+              "score": 0.7288914101419022,
+              "relevant": false
+            },
+            {
+              "rank": 2,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "Appendix C — Historical Threshold and Transition Record",
+              "chunk_id": 75,
+              "score": 0.7044026091540044,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "15. Historical and Transitional Treatment",
+              "chunk_id": 46,
+              "score": 0.699617004844588,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "15. Historical and Transitional Treatment",
+              "chunk_id": 47,
+              "score": 0.6730141607539983,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "20. Governance, Effective Dates and Transitional Provisions",
+              "chunk_id": 61,
+              "score": 0.6662037805486491,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "FP-009",
+          "question": "What are the standard CA1 and CA2 approval limits for personal loans?",
+          "precision_at_5": 0.4,
+          "recall_at_5": 1.0,
+          "hit_rate_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "relevant_pairs_found": 2,
+          "relevant_pairs_total": 2,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "4. Personal Loan Authority",
+              "chunk_id": 13,
+              "score": 0.7930476541414877,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "7. Credit-Score and Thin-File Exceptions",
+              "chunk_id": 23,
+              "score": 0.7811136118978311,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "Appendix C — Approval Examples",
+              "chunk_id": 55,
+              "score": 0.7630258678020038,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "8. Exception Authority",
+              "chunk_id": 26,
+              "score": 0.7475290097556976,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "13. Credit Approval and Delegated Authority",
+              "chunk_id": 40,
+              "score": 0.7345186665401642,
+              "relevant": true
+            }
+          ]
+        },
+        {
+          "id": "FP-010",
+          "question": "Is sufficient monetary approval authority alone enough to approve a credit exception?",
+          "precision_at_5": 0.6,
+          "recall_at_5": 1.0,
+          "hit_rate_at_5": 1.0,
+          "mrr_at_5": 0.5,
+          "relevant_pairs_found": 2,
+          "relevant_pairs_total": 2,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "13. Credit Approval and Delegated Authority",
+              "chunk_id": 41,
+              "score": 0.7342509112468989,
+              "relevant": false
+            },
+            {
+              "rank": 2,
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "8. Exception Authority",
+              "chunk_id": 26,
+              "score": 0.7313802252918916,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "13. Credit Approval and Delegated Authority",
+              "chunk_id": 40,
+              "score": 0.7281918081709595,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "8. Exception Authority",
+              "chunk_id": 25,
+              "score": 0.7215943446134033,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "8. Approval Routing and Delegated Authority",
+              "chunk_id": 25,
+              "score": 0.7209268229082175,
+              "relevant": true
+            }
+          ]
+        },
+        {
+          "id": "FP-011",
+          "question": "Can a CA2 approve a standard personal loan above ₹20 lakh if the system permits the transaction?",
+          "precision_at_5": 0.4,
+          "recall_at_5": 1.0,
+          "hit_rate_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "relevant_pairs_found": 2,
+          "relevant_pairs_total": 2,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "4. Personal Loan Authority",
+              "chunk_id": 13,
+              "score": 0.7561652319500053,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "13. Credit Approval and Delegated Authority",
+              "chunk_id": 40,
+              "score": 0.7389012925158527,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "Appendix C — Approval Examples",
+              "chunk_id": 55,
+              "score": 0.7211371197437063,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "5. Vehicle Finance Authority",
+              "chunk_id": 17,
+              "score": 0.7091670150800855,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "7. Credit-Score and Thin-File Exceptions",
+              "chunk_id": 23,
+              "score": 0.6937003019481521,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "FP-012",
+          "question": "How should a personal-loan top-up be assessed for delegated authority?",
+          "precision_at_5": 0.4,
+          "recall_at_5": 1.0,
+          "hit_rate_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "relevant_pairs_found": 1,
+          "relevant_pairs_total": 1,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "4. Personal Loan Authority",
+              "chunk_id": 14,
+              "score": 0.7322877010685328,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "13. Credit Approval and Delegated Authority",
+              "chunk_id": 40,
+              "score": 0.7103068998651041,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "4. Personal Loan Authority",
+              "chunk_id": 13,
+              "score": 0.6712655726234203,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "13. Credit Approval and Delegated Authority",
+              "chunk_id": 41,
+              "score": 0.6628492855074529,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "10. Affordability Assessment",
+              "chunk_id": 31,
+              "score": 0.6531269993853654,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "FP-013",
+          "question": "If an exception is approved after a non-standard credit action has already been executed, does it become a valid exception?",
+          "precision_at_5": 0.6,
+          "recall_at_5": 1.0,
+          "hit_rate_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "relevant_pairs_found": 2,
+          "relevant_pairs_total": 2,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "13. Breach versus Exception",
+              "chunk_id": 40,
+              "score": 0.7123471492173847,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "1. Purpose and Operating Principle",
+              "chunk_id": 5,
+              "score": 0.7067765915200298,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "14. Credit Exceptions, Overrides and Manual Underwriting",
+              "chunk_id": 43,
+              "score": 0.7038572287203485,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "2. Scope and Exclusions",
+              "chunk_id": 8,
+              "score": 0.6822987807703242,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "14. Credit Exceptions, Overrides and Manual Underwriting",
+              "chunk_id": 44,
+              "score": 0.6800518884837202,
+              "relevant": true
+            }
+          ]
+        },
+        {
+          "id": "FP-014",
+          "question": "What happens when an expired credit exception is used after its validity period?",
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "hit_rate_at_5": 1.0,
+          "mrr_at_5": 0.25,
+          "relevant_pairs_found": 1,
+          "relevant_pairs_total": 1,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "9. Time-Bound Conditions and Expiry",
+              "chunk_id": 28,
+              "score": 0.686285534988299,
+              "relevant": false
+            },
+            {
+              "rank": 2,
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "15. Historical and Transitional Treatment",
+              "chunk_id": 47,
+              "score": 0.6453169637896687,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "9. Time-Bound Conditions and Expiry",
+              "chunk_id": 29,
+              "score": 0.6426611762083697,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "13. Breach versus Exception",
+              "chunk_id": 40,
+              "score": 0.642341099657462,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "14. Credit Exceptions, Overrides and Manual Underwriting",
+              "chunk_id": 43,
+              "score": 0.6406447165913447,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "FP-015",
+          "question": "Can a known financial obligation be excluded from the DTI calculation to make an applicant qualify for an exception band?",
+          "precision_at_5": 0.6,
+          "recall_at_5": 1.0,
+          "hit_rate_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "relevant_pairs_found": 2,
+          "relevant_pairs_total": 2,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "6. Personal-Loan DTI Exception Bands",
+              "chunk_id": 20,
+              "score": 0.7761028444746463,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "10. Affordability Assessment",
+              "chunk_id": 32,
+              "score": 0.7229505434094443,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "6. Personal-Loan DTI Exception Bands > Records and control evidence",
+              "chunk_id": 21,
+              "score": 0.7052511202461696,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "6. Personal-Loan DTI Exception Bands",
+              "chunk_id": 19,
+              "score": 0.7036122231922408,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "9. DTI, FOIR and Existing Obligations",
+              "chunk_id": 28,
+              "score": 0.6996014611700776,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "FP-016",
+          "question": "If DTI and FOIR produce different affordability conclusions, which outcome should ordinarily govern?",
+          "precision_at_5": 0.8,
+          "recall_at_5": 1.0,
+          "hit_rate_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "relevant_pairs_found": 2,
+          "relevant_pairs_total": 2,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "10. Affordability Assessment",
+              "chunk_id": 32,
+              "score": 0.7950125748451361,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "9. DTI, FOIR and Existing Obligations",
+              "chunk_id": 29,
+              "score": 0.7235412924504496,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "10. Affordability Assessment",
+              "chunk_id": 31,
+              "score": 0.7231442186414415,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "10. Affordability Assessment > Records and control evidence",
+              "chunk_id": 33,
+              "score": 0.7030011490777519,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "9. DTI, FOIR and Existing Obligations",
+              "chunk_id": 28,
+              "score": 0.6767134420787526,
+              "relevant": true
+            }
+          ]
+        },
+        {
+          "id": "FP-017",
+          "question": "What factors should an underwriter consider during manual underwriting?",
+          "precision_at_5": 0.4,
+          "recall_at_5": 1.0,
+          "hit_rate_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "relevant_pairs_found": 1,
+          "relevant_pairs_total": 1,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "14. Manual Underwriting",
+              "chunk_id": 44,
+              "score": 0.7417017091214673,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "14. Credit Exceptions, Overrides and Manual Underwriting",
+              "chunk_id": 44,
+              "score": 0.681966658267677,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "14. Manual Underwriting",
+              "chunk_id": 43,
+              "score": 0.6752968670584856,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "7. Income and Employment Verification",
+              "chunk_id": 23,
+              "score": 0.6650853735175425,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "7. Risk-Grade Restrictions",
+              "chunk_id": 23,
+              "score": 0.6592528646002686,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "FP-018",
+          "question": "How long is a personal-loan approval valid under the origination policy?",
+          "precision_at_5": 0.4,
+          "recall_at_5": 1.0,
+          "hit_rate_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "relevant_pairs_found": 1,
+          "relevant_pairs_total": 1,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "15. Approval and Conditions",
+              "chunk_id": 47,
+              "score": 0.8205109885935533,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "15. Approval and Conditions",
+              "chunk_id": 46,
+              "score": 0.7279698071717207,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "20. Governance, Effective Dates and Transitional Provisions",
+              "chunk_id": 62,
+              "score": 0.7171404931974145,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "20. Governance, Effective Dates and Transitional Provisions",
+              "chunk_id": 61,
+              "score": 0.7029930484895244,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "4. Personal Loan Authority",
+              "chunk_id": 13,
+              "score": 0.6707519054884927,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "FP-019",
+          "question": "What reassessment is required if a personal-loan applicant requests a higher loan amount or longer tenor after the original assessment?",
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "hit_rate_at_5": 1.0,
+          "mrr_at_5": 0.2,
+          "relevant_pairs_found": 1,
+          "relevant_pairs_total": 1,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "9. DTI, FOIR and Existing Obligations",
+              "chunk_id": 29,
+              "score": 0.6768633131802066,
+              "relevant": false
+            },
+            {
+              "rank": 2,
+              "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+              "section": "4. Personal Loan Authority",
+              "chunk_id": 14,
+              "score": 0.666451084431623,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "7. Credit-Score and Thin-File Exceptions",
+              "chunk_id": 23,
+              "score": 0.6572128916694773,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+              "section": "11. Post-Approval Changes",
+              "chunk_id": 34,
+              "score": 0.6548964177180354,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+              "section": "17. Amended Applications and Exceptions",
+              "chunk_id": 52,
+              "score": 0.6412296214532808,
+              "relevant": true
+            }
+          ]
+        },
+        {
+          "id": "FP-020",
+          "question": "What information must be recorded when an officer overrides a system-generated credit outcome?",
+          "precision_at_5": 0.4,
+          "recall_at_5": 1.0,
+          "hit_rate_at_5": 1.0,
+          "mrr_at_5": 0.5,
+          "relevant_pairs_found": 1,
+          "relevant_pairs_total": 1,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "14. Credit Exceptions, Overrides and Manual Underwriting > Records and control evidence",
+              "chunk_id": 45,
+              "score": 0.7287486752403798,
+              "relevant": false
+            },
+            {
+              "rank": 2,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "14. Credit Exceptions, Overrides and Manual Underwriting",
+              "chunk_id": 43,
+              "score": 0.7219430049585542,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "14. Credit Exceptions, Overrides and Manual Underwriting",
+              "chunk_id": 44,
+              "score": 0.7128929366194992,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "15. Credit Scoring and Model Risk > Records and control evidence",
+              "chunk_id": 48,
+              "score": 0.6941771724211169,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+              "section": "15. Credit Scoring and Model Risk",
+              "chunk_id": 47,
+              "score": 0.6905825735636831,
+              "relevant": false
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "comparison": {
+    "hit_rate_at_5": {
+      "baseline": 1.0,
+      "v2": 1.0,
+      "delta": 0.0
+    },
+    "precision_at_5": {
+      "baseline": 0.44,
+      "v2": 0.44,
+      "delta": 0.0
+    },
+    "recall_at_5": {
+      "baseline": 0.95,
+      "v2": 0.95,
+      "delta": 0.0
+    },
+    "mrr_at_5": {
+      "baseline": 0.7766666666666666,
+      "v2": 0.7766666666666666,
+      "delta": 0.0
+    }
+  }
+}

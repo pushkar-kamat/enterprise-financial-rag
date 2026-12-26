@@ -1,0 +1,341 @@
+{
+  "top_k": 5,
+  "overlap_definition": {
+    "exact_chunk": "Exact match after whitespace normalization.",
+    "section": "Exact normalized document + section match."
+  },
+  "questions": {
+    "FP-001": {
+      "question": "What is the standard personal-loan DTI limit under the current credit risk policy?",
+      "overlap": {
+        "exact_chunk_overlap_count": 4,
+        "exact_chunk_jaccard": 0.6666666666666666,
+        "shared_sections": 3,
+        "section_jaccard": 1.0
+      }
+    },
+    "FP-002": {
+      "question": "A personal-loan applicant has a DTI of 46%. What exception category applies and what approval is required?",
+      "overlap": {
+        "exact_chunk_overlap_count": 5,
+        "exact_chunk_jaccard": 1.0,
+        "shared_sections": 4,
+        "section_jaccard": 1.0
+      },
+      "baseline_chunks": [
+        {
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "6. Personal-Loan DTI Exception Bands",
+          "chunk_id": 20,
+          "score": 0.7988700182826745,
+          "text": "• DTI above 48% is outside the normal personal-loan standard; any consideration requires Head of Credit Risk authority at minimum and should ordinarily result in decline.\n\nSection: 6. Personal-Loan DTI Exception Bands\n\n• An exception may not be used to exclude a known obligation solely to reduce the reported ratio.\n\nSection: 6. Personal-Loan DTI Exception Bands\n\n• FOIR remains subject to the separate limits in CRP-001 and PLU-011; satisfying the DTI exception band does not automatically resolve excessive FOIR."
+        },
+        {
+          "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+          "section": "4. Personal Loan Authority",
+          "chunk_id": 14,
+          "score": 0.7900794014080237,
+          "text": "Section: 4. Personal Loan Authority\n\n• DTI exceptions, low-score exceptions and Risk Grade 4 cases may require a higher authority than the amount alone.\n\nSection: 4. Personal Loan Authority\n\n• A top-up shall be assessed on aggregate exposure after the proposed increase, not only the incremental amount."
+        },
+        {
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "6. Personal-Loan DTI Exception Bands",
+          "chunk_id": 19,
+          "score": 0.7794035881371763,
+          "text": "Section: 6. Personal-Loan DTI Exception Bands\n\nCRP-001 v2.0 sets the standard personal-loan DTI at 45%. This Procedure creates controlled bands for cases that modestly exceed that standard without redefining the standard threshold.\n\nSection: 6. Personal-Loan DTI Exception Bands\n\nCredit Governance requires the request, rationale, authority and outcome to remain reconstructable from the controlled record. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 6. Personal-Loan DTI Exception Bands\n\nControl requirements\n\nSection: 6. Personal-Loan DTI Exception Bands\n\n• DTI from 45.01% to 46.50% is an E2 exception and requires at least CA4 / Senior Credit Manager approval.\n\nSection: 6. Personal-Loan DTI Exception Bands\n\n• DTI from 46.51% to 48.00% is an E3 exception and requires CA4 approval plus documented Credit Risk concurrence.\n\nSection: 6. Personal-Loan DTI Exception Bands\n\n• DTI above 48% is outside the normal personal-loan standard; any consideration requires Head of Credit Risk authority at minimum and should ordinarily result in decline."
+        },
+        {
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "Appendix B — Personal-Loan DTI Routing",
+          "chunk_id": 57,
+          "score": 0.7590233590437538,
+          "text": "Table 5\nSection: Appendix B — Personal-Loan DTI Routing\n\nRow 1: DTI: ≤45.00% | Status: Standard | Exception class: None for DTI alone | Minimum approval: Normal amount/risk authority\nRow 2: DTI: 45.01–46.50% | Status: Permitted only by exception | Exception class: E2 | Minimum approval: CA4 / Senior Credit Manager\nRow 3: DTI: 46.51–48.00% | Status: Permitted only by exception | Exception class: E3 | Minimum approval: CA4 + Credit Risk concurrence\nRow 4: DTI: >48.00% | Status: Outside normal standard | Exception class: E4-style material consideration | Minimum approval: Head of Credit Risk minimum; ordinarily decline"
+        },
+        {
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "7. Credit-Score and Thin-File Exceptions",
+          "chunk_id": 23,
+          "score": 0.7577066257031584,
+          "text": "• A personal-loan score of 620–639 is an E2 exception and requires at least CA3 approval in addition to manual underwriting.\n\nSection: 7. Credit-Score and Thin-File Exceptions\n\n• A score below 620 is ineligible for standard personal loans unless a separately approved program expressly provides otherwise.\n\nSection: 7. Credit-Score and Thin-File Exceptions\n\n• Thin-file cases must use alternative evidence permitted by the product procedure; absence of a score is not a reason to invent an estimated score.\n\nSection: 7. Credit-Score and Thin-File Exceptions\n\n• Recent severe delinquency may make a case ineligible irrespective of a numerical score exception."
+        }
+      ],
+      "v2_chunks": [
+        {
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "6. Personal-Loan DTI Exception Bands",
+          "chunk_id": 20,
+          "score": 0.7988700182826745,
+          "text": "• DTI above 48% is outside the normal personal-loan standard; any consideration requires Head of Credit Risk authority at minimum and should ordinarily result in decline.\n\nSection: 6. Personal-Loan DTI Exception Bands\n\n• An exception may not be used to exclude a known obligation solely to reduce the reported ratio.\n\nSection: 6. Personal-Loan DTI Exception Bands\n\n• FOIR remains subject to the separate limits in CRP-001 and PLU-011; satisfying the DTI exception band does not automatically resolve excessive FOIR."
+        },
+        {
+          "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+          "section": "4. Personal Loan Authority",
+          "chunk_id": 14,
+          "score": 0.7900794014080237,
+          "text": "Section: 4. Personal Loan Authority\n\n• DTI exceptions, low-score exceptions and Risk Grade 4 cases may require a higher authority than the amount alone.\n\nSection: 4. Personal Loan Authority\n\n• A top-up shall be assessed on aggregate exposure after the proposed increase, not only the incremental amount."
+        },
+        {
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "6. Personal-Loan DTI Exception Bands",
+          "chunk_id": 19,
+          "score": 0.7794035881371763,
+          "text": "Section: 6. Personal-Loan DTI Exception Bands\n\nCRP-001 v2.0 sets the standard personal-loan DTI at 45%. This Procedure creates controlled bands for cases that modestly exceed that standard without redefining the standard threshold.\n\nSection: 6. Personal-Loan DTI Exception Bands\n\nCredit Governance requires the request, rationale, authority and outcome to remain reconstructable from the controlled record. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 6. Personal-Loan DTI Exception Bands\n\nControl requirements\n\nSection: 6. Personal-Loan DTI Exception Bands\n\n• DTI from 45.01% to 46.50% is an E2 exception and requires at least CA4 / Senior Credit Manager approval.\n\nSection: 6. Personal-Loan DTI Exception Bands\n\n• DTI from 46.51% to 48.00% is an E3 exception and requires CA4 approval plus documented Credit Risk concurrence.\n\nSection: 6. Personal-Loan DTI Exception Bands\n\n• DTI above 48% is outside the normal personal-loan standard; any consideration requires Head of Credit Risk authority at minimum and should ordinarily result in decline."
+        },
+        {
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "Appendix B — Personal-Loan DTI Routing",
+          "chunk_id": 57,
+          "score": 0.7590233590437538,
+          "text": "Table 5\nSection: Appendix B — Personal-Loan DTI Routing\n\nRow 1: DTI: ≤45.00% | Status: Standard | Exception class: None for DTI alone | Minimum approval: Normal amount/risk authority\nRow 2: DTI: 45.01–46.50% | Status: Permitted only by exception | Exception class: E2 | Minimum approval: CA4 / Senior Credit Manager\nRow 3: DTI: 46.51–48.00% | Status: Permitted only by exception | Exception class: E3 | Minimum approval: CA4 + Credit Risk concurrence\nRow 4: DTI: >48.00% | Status: Outside normal standard | Exception class: E4-style material consideration | Minimum approval: Head of Credit Risk minimum; ordinarily decline"
+        },
+        {
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "7. Credit-Score and Thin-File Exceptions",
+          "chunk_id": 23,
+          "score": 0.7577066257031584,
+          "text": "• A personal-loan score of 620–639 is an E2 exception and requires at least CA3 approval in addition to manual underwriting.\n\nSection: 7. Credit-Score and Thin-File Exceptions\n\n• A score below 620 is ineligible for standard personal loans unless a separately approved program expressly provides otherwise.\n\nSection: 7. Credit-Score and Thin-File Exceptions\n\n• Thin-file cases must use alternative evidence permitted by the product procedure; absence of a score is not a reason to invent an estimated score.\n\nSection: 7. Credit-Score and Thin-File Exceptions\n\n• Recent severe delinquency may make a case ineligible irrespective of a numerical score exception."
+        }
+      ]
+    },
+    "FP-003": {
+      "question": "A personal-loan applicant has a DTI of 47%. What approvals are required before the application can proceed?",
+      "overlap": {
+        "exact_chunk_overlap_count": 5,
+        "exact_chunk_jaccard": 1.0,
+        "shared_sections": 4,
+        "section_jaccard": 1.0
+      },
+      "baseline_chunks": [
+        {
+          "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+          "section": "9. DTI, FOIR and Existing Obligations",
+          "chunk_id": 29,
+          "score": 0.7401408769918388,
+          "text": "• DTI above 48% is outside the normal personal-loan standard and requires at least Head of Credit Risk authority if any consideration is permitted.\n\nSection: 9. DTI, FOIR and Existing Obligations\n\n• Personal-loan FOIR above 50% requires heightened review; above 55% is outside standard retail appetite.\n\nSection: 9. DTI, FOIR and Existing Obligations\n\n• Material omitted obligations shall be added to the calculation and may trigger a fraud or conduct review where omission appears deliberate.\n\nSection: 9. DTI, FOIR and Existing Obligations\n\n• Where DTI and FOIR lead to different conclusions, the more conservative affordability outcome shall ordinarily govern."
+        },
+        {
+          "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+          "section": "4. Personal Loan Authority",
+          "chunk_id": 14,
+          "score": 0.7251797983850731,
+          "text": "Section: 4. Personal Loan Authority\n\n• DTI exceptions, low-score exceptions and Risk Grade 4 cases may require a higher authority than the amount alone.\n\nSection: 4. Personal Loan Authority\n\n• A top-up shall be assessed on aggregate exposure after the proposed increase, not only the incremental amount."
+        },
+        {
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "6. Personal-Loan DTI Exception Bands",
+          "chunk_id": 20,
+          "score": 0.7133086648289281,
+          "text": "• DTI above 48% is outside the normal personal-loan standard; any consideration requires Head of Credit Risk authority at minimum and should ordinarily result in decline.\n\nSection: 6. Personal-Loan DTI Exception Bands\n\n• An exception may not be used to exclude a known obligation solely to reduce the reported ratio.\n\nSection: 6. Personal-Loan DTI Exception Bands\n\n• FOIR remains subject to the separate limits in CRP-001 and PLU-011; satisfying the DTI exception band does not automatically resolve excessive FOIR."
+        },
+        {
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "6. Personal-Loan DTI Exception Bands",
+          "chunk_id": 19,
+          "score": 0.7094171276174452,
+          "text": "Section: 6. Personal-Loan DTI Exception Bands\n\nCRP-001 v2.0 sets the standard personal-loan DTI at 45%. This Procedure creates controlled bands for cases that modestly exceed that standard without redefining the standard threshold.\n\nSection: 6. Personal-Loan DTI Exception Bands\n\nCredit Governance requires the request, rationale, authority and outcome to remain reconstructable from the controlled record. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 6. Personal-Loan DTI Exception Bands\n\nControl requirements\n\nSection: 6. Personal-Loan DTI Exception Bands\n\n• DTI from 45.01% to 46.50% is an E2 exception and requires at least CA4 / Senior Credit Manager approval.\n\nSection: 6. Personal-Loan DTI Exception Bands\n\n• DTI from 46.51% to 48.00% is an E3 exception and requires CA4 approval plus documented Credit Risk concurrence.\n\nSection: 6. Personal-Loan DTI Exception Bands\n\n• DTI above 48% is outside the normal personal-loan standard; any consideration requires Head of Credit Risk authority at minimum and should ordinarily result in decline."
+        },
+        {
+          "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+          "section": "20. Governance, Effective Dates and Transitional Provisions",
+          "chunk_id": 62,
+          "score": 0.703722983442354,
+          "text": "Section: 20. Governance, Effective Dates and Transitional Provisions\n\n• The transition does not permit a pre-1 April application to avoid new fraud, identity or material adverse-information controls identified before disbursement.\n\nSection: 20. Governance, Effective Dates and Transitional Provisions\n\n• From 1 June 2025 all active personal-loan applications shall apply the 45% standard DTI limit unless an approved exception applies.\n\nSection: 20. Governance, Effective Dates and Transitional Provisions\n\n• Stale system configuration showing the old 50% threshold does not create a customer entitlement or approver authority.\n\nSection: 20. Governance, Effective Dates and Transitional Provisions\n\n• Where another controlled document still refers to the old threshold, the newer Board-approved Policy prevails unless that document contains a valid product-specific or transition rule."
+        }
+      ],
+      "v2_chunks": [
+        {
+          "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+          "section": "9. DTI, FOIR and Existing Obligations",
+          "chunk_id": 29,
+          "score": 0.7401408769918388,
+          "text": "• DTI above 48% is outside the normal personal-loan standard and requires at least Head of Credit Risk authority if any consideration is permitted.\n\nSection: 9. DTI, FOIR and Existing Obligations\n\n• Personal-loan FOIR above 50% requires heightened review; above 55% is outside standard retail appetite.\n\nSection: 9. DTI, FOIR and Existing Obligations\n\n• Material omitted obligations shall be added to the calculation and may trigger a fraud or conduct review where omission appears deliberate.\n\nSection: 9. DTI, FOIR and Existing Obligations\n\n• Where DTI and FOIR lead to different conclusions, the more conservative affordability outcome shall ordinarily govern."
+        },
+        {
+          "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+          "section": "4. Personal Loan Authority",
+          "chunk_id": 14,
+          "score": 0.7251797983850731,
+          "text": "Section: 4. Personal Loan Authority\n\n• DTI exceptions, low-score exceptions and Risk Grade 4 cases may require a higher authority than the amount alone.\n\nSection: 4. Personal Loan Authority\n\n• A top-up shall be assessed on aggregate exposure after the proposed increase, not only the incremental amount."
+        },
+        {
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "6. Personal-Loan DTI Exception Bands",
+          "chunk_id": 20,
+          "score": 0.7133086648289281,
+          "text": "• DTI above 48% is outside the normal personal-loan standard; any consideration requires Head of Credit Risk authority at minimum and should ordinarily result in decline.\n\nSection: 6. Personal-Loan DTI Exception Bands\n\n• An exception may not be used to exclude a known obligation solely to reduce the reported ratio.\n\nSection: 6. Personal-Loan DTI Exception Bands\n\n• FOIR remains subject to the separate limits in CRP-001 and PLU-011; satisfying the DTI exception band does not automatically resolve excessive FOIR."
+        },
+        {
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "6. Personal-Loan DTI Exception Bands",
+          "chunk_id": 19,
+          "score": 0.7094171276174452,
+          "text": "Section: 6. Personal-Loan DTI Exception Bands\n\nCRP-001 v2.0 sets the standard personal-loan DTI at 45%. This Procedure creates controlled bands for cases that modestly exceed that standard without redefining the standard threshold.\n\nSection: 6. Personal-Loan DTI Exception Bands\n\nCredit Governance requires the request, rationale, authority and outcome to remain reconstructable from the controlled record. The requirements in this section apply unless a documented product rule, approved exception, or later effective instruction expressly provides otherwise.\n\nSection: 6. Personal-Loan DTI Exception Bands\n\nControl requirements\n\nSection: 6. Personal-Loan DTI Exception Bands\n\n• DTI from 45.01% to 46.50% is an E2 exception and requires at least CA4 / Senior Credit Manager approval.\n\nSection: 6. Personal-Loan DTI Exception Bands\n\n• DTI from 46.51% to 48.00% is an E3 exception and requires CA4 approval plus documented Credit Risk concurrence.\n\nSection: 6. Personal-Loan DTI Exception Bands\n\n• DTI above 48% is outside the normal personal-loan standard; any consideration requires Head of Credit Risk authority at minimum and should ordinarily result in decline."
+        },
+        {
+          "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+          "section": "20. Governance, Effective Dates and Transitional Provisions",
+          "chunk_id": 62,
+          "score": 0.703722983442354,
+          "text": "Section: 20. Governance, Effective Dates and Transitional Provisions\n\n• The transition does not permit a pre-1 April application to avoid new fraud, identity or material adverse-information controls identified before disbursement.\n\nSection: 20. Governance, Effective Dates and Transitional Provisions\n\n• From 1 June 2025 all active personal-loan applications shall apply the 45% standard DTI limit unless an approved exception applies.\n\nSection: 20. Governance, Effective Dates and Transitional Provisions\n\n• Stale system configuration showing the old 50% threshold does not create a customer entitlement or approver authority.\n\nSection: 20. Governance, Effective Dates and Transitional Provisions\n\n• Where another controlled document still refers to the old threshold, the newer Board-approved Policy prevails unless that document contains a valid product-specific or transition rule."
+        }
+      ]
+    },
+    "FP-004": {
+      "question": "How should a personal-loan application with a DTI above 48% be treated?",
+      "overlap": {
+        "exact_chunk_overlap_count": 5,
+        "exact_chunk_jaccard": 1.0,
+        "shared_sections": 3,
+        "section_jaccard": 1.0
+      }
+    },
+    "FP-005": {
+      "question": "What are the personal-loan FOIR thresholds, and how should FOIR be considered alongside DTI?",
+      "overlap": {
+        "exact_chunk_overlap_count": 5,
+        "exact_chunk_jaccard": 1.0,
+        "shared_sections": 4,
+        "section_jaccard": 1.0
+      }
+    },
+    "FP-006": {
+      "question": "Can an applicant use the historical 50% personal-loan DTI threshold? What conditions must be met?",
+      "overlap": {
+        "exact_chunk_overlap_count": 5,
+        "exact_chunk_jaccard": 1.0,
+        "shared_sections": 5,
+        "section_jaccard": 1.0
+      }
+    },
+    "FP-007": {
+      "question": "What personal-loan DTI standard applies from 1 June 2025 onward?",
+      "overlap": {
+        "exact_chunk_overlap_count": 5,
+        "exact_chunk_jaccard": 1.0,
+        "shared_sections": 4,
+        "section_jaccard": 1.0
+      }
+    },
+    "FP-008": {
+      "question": "Does an old system configuration showing a 50% DTI threshold automatically qualify an application for the historical transition?",
+      "overlap": {
+        "exact_chunk_overlap_count": 5,
+        "exact_chunk_jaccard": 1.0,
+        "shared_sections": 3,
+        "section_jaccard": 1.0
+      }
+    },
+    "FP-009": {
+      "question": "What are the standard CA1 and CA2 approval limits for personal loans?",
+      "overlap": {
+        "exact_chunk_overlap_count": 5,
+        "exact_chunk_jaccard": 1.0,
+        "shared_sections": 5,
+        "section_jaccard": 1.0
+      }
+    },
+    "FP-010": {
+      "question": "Is sufficient monetary approval authority alone enough to approve a credit exception?",
+      "overlap": {
+        "exact_chunk_overlap_count": 5,
+        "exact_chunk_jaccard": 1.0,
+        "shared_sections": 3,
+        "section_jaccard": 1.0
+      }
+    },
+    "FP-011": {
+      "question": "Can a CA2 approve a standard personal loan above ₹20 lakh if the system permits the transaction?",
+      "overlap": {
+        "exact_chunk_overlap_count": 5,
+        "exact_chunk_jaccard": 1.0,
+        "shared_sections": 5,
+        "section_jaccard": 1.0
+      }
+    },
+    "FP-012": {
+      "question": "How should a personal-loan top-up be assessed for delegated authority?",
+      "overlap": {
+        "exact_chunk_overlap_count": 5,
+        "exact_chunk_jaccard": 1.0,
+        "shared_sections": 3,
+        "section_jaccard": 1.0
+      }
+    },
+    "FP-013": {
+      "question": "If an exception is approved after a non-standard credit action has already been executed, does it become a valid exception?",
+      "overlap": {
+        "exact_chunk_overlap_count": 5,
+        "exact_chunk_jaccard": 1.0,
+        "shared_sections": 4,
+        "section_jaccard": 1.0
+      }
+    },
+    "FP-014": {
+      "question": "What happens when an expired credit exception is used after its validity period?",
+      "overlap": {
+        "exact_chunk_overlap_count": 5,
+        "exact_chunk_jaccard": 1.0,
+        "shared_sections": 4,
+        "section_jaccard": 1.0
+      }
+    },
+    "FP-015": {
+      "question": "Can a known financial obligation be excluded from the DTI calculation to make an applicant qualify for an exception band?",
+      "overlap": {
+        "exact_chunk_overlap_count": 5,
+        "exact_chunk_jaccard": 1.0,
+        "shared_sections": 4,
+        "section_jaccard": 1.0
+      }
+    },
+    "FP-016": {
+      "question": "If DTI and FOIR produce different affordability conclusions, which outcome should ordinarily govern?",
+      "overlap": {
+        "exact_chunk_overlap_count": 5,
+        "exact_chunk_jaccard": 1.0,
+        "shared_sections": 3,
+        "section_jaccard": 1.0
+      }
+    },
+    "FP-017": {
+      "question": "What factors should an underwriter consider during manual underwriting?",
+      "overlap": {
+        "exact_chunk_overlap_count": 5,
+        "exact_chunk_jaccard": 1.0,
+        "shared_sections": 4,
+        "section_jaccard": 1.0
+      }
+    },
+    "FP-018": {
+      "question": "How long is a personal-loan approval valid under the origination policy?",
+      "overlap": {
+        "exact_chunk_overlap_count": 5,
+        "exact_chunk_jaccard": 1.0,
+        "shared_sections": 3,
+        "section_jaccard": 1.0
+      }
+    },
+    "FP-019": {
+      "question": "What reassessment is required if a personal-loan applicant requests a higher loan amount or longer tenor after the original assessment?",
+      "overlap": {
+        "exact_chunk_overlap_count": 5,
+        "exact_chunk_jaccard": 1.0,
+        "shared_sections": 5,
+        "section_jaccard": 1.0
+      }
+    },
+    "FP-020": {
+      "question": "What information must be recorded when an officer overrides a system-generated credit outcome?",
+      "overlap": {
+        "exact_chunk_overlap_count": 5,
+        "exact_chunk_jaccard": 1.0,
+        "shared_sections": 4,
+        "section_jaccard": 1.0
+      }
+    }
+  },
+  "summary": {
+    "mean_exact_chunk_jaccard": 0.9833333333333333,
+    "mean_section_jaccard": 1.0
+  }
+}
