@@ -15,6 +15,7 @@ from financial_rag.vectorstore.qdrant import (
 def ingest_document(
     file_path: Path,
     document_id: int,
+    collection_name: str = COLLECTION_NAME,
 ):
     """
     Ingest a document into Qdrant.
@@ -100,8 +101,9 @@ def ingest_document(
 
     # 5. Store vectors in Qdrant
     qdrant_client.upsert(
-        collection_name=COLLECTION_NAME,
+        collection_name=collection_name,
         points=points,
+        wait=True,
     )
 
     return {

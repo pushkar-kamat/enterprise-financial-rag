@@ -81,3 +81,12 @@ models/
 # =========================================================
 
 *.log
+
+# Local Qdrant database
+data/qdrant_local/
+
+# DeepEval local state
+.deepeval/
+
+# macOS
+.DS_Store
