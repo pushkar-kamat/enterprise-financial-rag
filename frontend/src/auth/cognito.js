@@ -10,7 +10,9 @@ const poolData = {
   ClientId: "2r78b1esg1tbofu9k0gm42431f",
 };
 
-export const userPool = new CognitoUserPool(poolData);
+export const userPool = import.meta.env.VITE_NORTHSTAR_FULL_LOCAL === "1"
+  ? null
+  : new CognitoUserPool(poolData);
 
 export function signUp({ name, email, password }) {
   const attributes = [

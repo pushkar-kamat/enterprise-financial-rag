@@ -1,5 +1,8 @@
 from pathlib import Path
-from tempfile import NamedTemporaryFile
+from tempfile import NamedTemporaryFile, TemporaryDirectory
+import os
+import shutil
+from uuid import uuid4
 
 from fastapi import APIRouter, Depends, File, HTTPException, UploadFile, status
 from sqlalchemy.orm import Session
@@ -80,7 +83,7 @@ def upload_document(
 
     document = Document(
         filename=original_filename,
-        storage_key="pending",
+        storage_key=(f"pending/{uuid4().hex}" if os.getenv("NORTHSTAR_FULL_LOCAL") == "1" else "pending"),
         status="processing",
         uploaded_by=current_user.id,
     )
@@ -125,10 +128,20 @@ def upload_document(
 
         s3_uploaded = True
 
-        ingestion_result = ingest_document(
-            temporary_path,
-            document.id,
-        )
+        if os.getenv("NORTHSTAR_FULL_LOCAL") == "1":
+            # Preserve the original document name in citation metadata.
+            with TemporaryDirectory() as directory:
+                named = Path(directory) / original_filename
+                shutil.copyfile(temporary_path, named)
+                ingestion_result = ingest_document(named, document.id)
+            from backend.document_acl import DocumentAccessGrant
+            # Explicit grant for the uploader only; other users remain denied.
+            db.add(DocumentAccessGrant(document_id=document.id, user_id=current_user.id))
+            db.add(AuditLog(user_id=current_user.id, action="document.access.grant",
+                            resource_type="document_user",
+                            resource_id=f"{document.id}:{current_user.id}"))
+        else:
+            ingestion_result = ingest_document(temporary_path, document.id)
 
         document.status = "ready"
 

@@ -1,11 +1,14 @@
 import sqlite3
+import os
 from datetime import datetime, timezone
 from pathlib import Path
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[3]
 
-CACHE_DIR = PROJECT_ROOT / "data" / "processed" / "cache"
+CACHE_DIR = (PROJECT_ROOT / "data" / "northstar_full_local" / "cache"
+             if os.getenv("NORTHSTAR_FULL_LOCAL") == "1"
+             else PROJECT_ROOT / "data" / "processed" / "cache")
 CACHE_DIR.mkdir(parents=True, exist_ok=True)
 
 CACHE_DB = CACHE_DIR / "rag_cache.db"
@@ -45,53 +48,33 @@ def initialize_cache():
 
 
 def get_cached_answer(question: str):
-    """
-    Return a cached answer if the exact question exists
-    for the current knowledge-base version.
-
-    Increment frequency whenever the cached answer is used.
-    """
+    """Atomically increment and return the cached answer."""
 
     connection = get_connection()
 
-    row = connection.execute(
-        """
-        SELECT answer, provider, sources, frequency
-        FROM answer_cache
-        WHERE question = ?
-        AND knowledge_base_version = ?
-        """,
-        (question.strip(), KNOWLEDGE_BASE_VERSION),
-    ).fetchone()
+    try:
+        with connection:
+            rows = connection.execute(
+                """
+                UPDATE answer_cache
+                SET frequency = frequency + 1,
+                    updated_at = ?
+                WHERE question = ?
+                AND knowledge_base_version = ?
+                RETURNING answer, provider, sources, frequency
+                """,
+                (
+                    datetime.now(timezone.utc).isoformat(),
+                    question.strip(),
+                    KNOWLEDGE_BASE_VERSION,
+                ),
+            ).fetchall()
 
-    if row:
-        connection.execute(
-            """
-            UPDATE answer_cache
-            SET frequency = frequency + 1,
-                updated_at = ?
-            WHERE question = ?
-            AND knowledge_base_version = ?
-            """,
-            (
-                datetime.now(timezone.utc).isoformat(),
-                question.strip(),
-                KNOWLEDGE_BASE_VERSION,
-            ),
-        )
+        return rows[0] if rows else None
 
-        connection.commit()
+    finally:
+        connection.close()
 
-        row = (
-            row[0],
-            row[1],
-            row[2],
-            row[3] + 1,
-        )
-
-    connection.close()
-
-    return row
 
 def save_answer(
     question: str,

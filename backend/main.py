@@ -11,7 +11,9 @@ from backend.db import get_db
 from backend.models import Conversation, Message, User
 from backend.routers.admin_documents import router as admin_documents_router
 from backend.routers.admin_users import router as admin_users_router
-from financial_rag.rag.pipeline import answer_question
+from backend.authorized_rag import answer_for_user
+from backend.document_acl import permitted_document_ids, provenance, visible_message
+from backend.routers.document_access import router as document_access_router
 
 load_dotenv()
 
@@ -37,6 +39,7 @@ app.add_middleware(
 
 app.include_router(admin_documents_router)
 app.include_router(admin_users_router)
+app.include_router(document_access_router)
 
 
 class ChatRequest(BaseModel):
@@ -139,7 +142,7 @@ def chat(
     db.commit()
 
     try:
-        result = answer_question(question)
+        result = answer_for_user(question, current_user, db)
     except Exception:
         db.rollback()
         raise
@@ -149,6 +152,7 @@ def chat(
         role="assistant",
         content=result["answer"],
         provider=result.get("provider"),
+        sources=provenance(result["document_ids"]),
     )
 
     db.add(assistant_message)
@@ -222,6 +226,7 @@ def get_conversation_messages(
             detail="Conversation not found.",
         )
 
+    allowed_documents = permitted_document_ids(db, current_user.id)
     messages = (
         db.query(Message)
         .filter(Message.conversation_id == conversation.id)
@@ -239,6 +244,7 @@ def get_conversation_messages(
                 "created_at": message.created_at,
             }
             for message in messages
+            if visible_message(message, allowed_documents)
         ],
     }
 

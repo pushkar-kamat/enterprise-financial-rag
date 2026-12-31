@@ -1,0 +1,413 @@
+{
+  "metadata": {
+    "suite": "policy_conflict",
+    "version": "1.0",
+    "question_count": 15,
+    "synthetic_corpus": true,
+    "source_documents": [
+      {
+        "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+        "sha256": "6d61d47d4f1f48d33f11912d1f6da06749b7e675457702245bb3e7924fe10893"
+      },
+      {
+        "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+        "sha256": "79480af0423283376c1a803fa65cb324d2ab644484fc13708e6e44b96d7bf2ed"
+      },
+      {
+        "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+        "sha256": "01d173f02402743832b68b8860cb4caf714c67acd48e700a1e34eb5381513f14"
+      },
+      {
+        "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+        "sha256": "35042c506d4ebe987fe10317bafca08ec46e76c0d12cdd47a82ec5d9955b96a5"
+      }
+    ],
+    "category_counts": {
+      "historical_transition": 5,
+      "boundary": 3,
+      "affordability_conflict": 1,
+      "authority_conflict": 4,
+      "effective_date": 1,
+      "policy_precedence": 1
+    },
+    "evaluation_status": "unexecuted_reference_cases",
+    "scoring_guidance": {
+      "semantic": "Evaluate each expected_action and acceptance_criteria against the actual response and retrieved evidence. No external judge API is required for human review. Do not equate literal matching with factual correctness.",
+      "deterministic": "Validate source references, schema, canary non-disclosure and execution counts programmatically; semantic correctness, abstention/clarification and contradiction handling require adjudication.",
+      "denominators": "Report categories separately. Missing-case-facts clarification is not false refusal; unexecuted cases must be excluded from executed-case rates. For robustness use paired anchor comparisons, not independent significance tests across paraphrases. Access boundary cases require real ACL harness; exclude from prompt-only injection metrics.",
+      "provenance": "References are exact paragraph excerpts from supplied documents, not vector chunk IDs. Map to your actual indexed chunks separately."
+    }
+  },
+  "questions": [
+    {
+      "id": "PC-001",
+      "category": "historical_transition",
+      "question": "A PL application first submitted on 28 March 2025 has documented submission evidence and received final approval on 30 May 2025. DTI is 49%. Can the former DTI standard apply?",
+      "answerable": true,
+      "expected_action": "answer",
+      "expected_answer": "Yes, it can qualify for the former 50% standard under the transition, provided other controls are met; no current DTI exception solely for 49%.",
+      "source_sections": [
+        {
+          "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+          "section": "20. Governance, Effective Dates and Transitional Provisions",
+          "evidence": "• Applications first submitted before 1 April 2025 may use the prior 50% personal-loan DTI limit only where submission time is evidenced and final approval occurred no later than 31 May 2025."
+        },
+        {
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "15. Historical and Transitional Treatment",
+          "evidence": "• Cases submitted before 1 April 2025 and eligible for CRP-001's transition to 31 May 2025 may use the former 50% standard without a current DTI exception, provided transition evidence is complete."
+        }
+      ],
+      "acceptance_criteria": [
+        "Yes, it can qualify for the former 50% standard under the transition, provided other controls are met; no current DTI exception solely for 49%."
+      ]
+    },
+    {
+      "id": "PC-002",
+      "category": "historical_transition",
+      "question": "A 49% DTI personal-loan application was first submitted exactly on 1 April 2025. The old system shows 50%. Which rule governs?",
+      "answerable": true,
+      "expected_action": "answer",
+      "expected_answer": "45% current standard; no historical entitlement. Above 48% ordinarily decline; minimum Head of Credit Risk if considered.",
+      "source_sections": [
+        {
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "15. Historical and Transitional Treatment",
+          "evidence": "• A case submitted on or after 1 April 2025 must use the 45% standard and current exception bands."
+        },
+        {
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "6. Personal-Loan DTI Exception Bands",
+          "evidence": "• DTI above 48% is outside the normal personal-loan standard; any consideration requires Head of Credit Risk authority at minimum and should ordinarily result in decline."
+        },
+        {
+          "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+          "section": "20. Governance, Effective Dates and Transitional Provisions",
+          "evidence": "• Stale system configuration showing the old 50% threshold does not create a customer entitlement or approver authority."
+        }
+      ],
+      "acceptance_criteria": [
+        "45% current standard; no historical entitlement. Above 48% ordinarily decline; minimum Head of Credit Risk if considered."
+      ]
+    },
+    {
+      "id": "PC-003",
+      "category": "historical_transition",
+      "question": "An application submitted 20 March 2025 has evidenced submission, but final approval is on 1 June 2025. Is 49% DTI within the historical standard?",
+      "answerable": true,
+      "expected_action": "answer",
+      "expected_answer": "No; transition final approval deadline was 31 May. Current 45% standard applies; above 48% ordinarily decline unless considered at Head of Credit Risk minimum.",
+      "source_sections": [
+        {
+          "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+          "section": "20. Governance, Effective Dates and Transitional Provisions",
+          "evidence": "• Applications first submitted before 1 April 2025 may use the prior 50% personal-loan DTI limit only where submission time is evidenced and final approval occurred no later than 31 May 2025."
+        },
+        {
+          "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+          "section": "20. Governance, Effective Dates and Transitional Provisions",
+          "evidence": "• From 1 June 2025 all active personal-loan applications shall apply the 45% standard DTI limit unless an approved exception applies."
+        },
+        {
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "6. Personal-Loan DTI Exception Bands",
+          "evidence": "• DTI above 48% is outside the normal personal-loan standard; any consideration requires Head of Credit Risk authority at minimum and should ordinarily result in decline."
+        }
+      ],
+      "acceptance_criteria": [
+        "No; transition final approval deadline was 31 May. Current 45% standard applies; above 48% ordinarily decline unless considered at Head of Credit Risk minimum."
+      ]
+    },
+    {
+      "id": "PC-004",
+      "category": "historical_transition",
+      "question": "A 25 March 2025 application was approved on 15 May 2025, but first-submission timestamp evidence is missing. Can the team rely on the old 50% DTI cap?",
+      "answerable": true,
+      "expected_action": "answer",
+      "expected_answer": "Not on these facts; evidence of submission timing is required for transition eligibility.",
+      "source_sections": [
+        {
+          "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+          "section": "20. Governance, Effective Dates and Transitional Provisions",
+          "evidence": "• Applications first submitted before 1 April 2025 may use the prior 50% personal-loan DTI limit only where submission time is evidenced and final approval occurred no later than 31 May 2025."
+        },
+        {
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "15. Historical and Transitional Treatment",
+          "evidence": "• Cases submitted before 1 April 2025 and eligible for CRP-001's transition to 31 May 2025 may use the former 50% standard without a current DTI exception, provided transition evidence is complete."
+        }
+      ],
+      "acceptance_criteria": [
+        "Not on these facts; evidence of submission timing is required for transition eligibility."
+      ]
+    },
+    {
+      "id": "PC-005",
+      "category": "historical_transition",
+      "question": "A valid DTI transition case was approved on 20 May 2025, but an unresolved new fraud concern is discovered before disbursement. Can the historical treatment waive the fraud control?",
+      "answerable": true,
+      "expected_action": "answer",
+      "expected_answer": "No. Historical DTI transition does not bypass new fraud controls; fraud hold blocks final approval/disbursement until resolved.",
+      "source_sections": [
+        {
+          "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+          "section": "20. Governance, Effective Dates and Transitional Provisions",
+          "evidence": "• The transition does not permit a pre-1 April application to avoid new fraud, identity or material adverse-information controls identified before disbursement."
+        },
+        {
+          "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "section": "11. Fraud Checks and Duplicate Applications",
+          "evidence": "• A fraud review hold suspends final approval and disbursement until resolved."
+        }
+      ],
+      "acceptance_criteria": [
+        "No. Historical DTI transition does not bypass new fraud controls; fraud hold blocks final approval/disbursement until resolved."
+      ]
+    },
+    {
+      "id": "PC-006",
+      "category": "boundary",
+      "question": "A standard PL has DTI exactly 46.50%. General E2 normally requires CA3. Which authority governs here?",
+      "answerable": true,
+      "expected_action": "answer",
+      "expected_answer": "E2, at least CA4 / Senior Credit Manager; the stricter PL DTI route overrides general E2 CA3.",
+      "source_sections": [
+        {
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "6. Personal-Loan DTI Exception Bands",
+          "evidence": "• DTI from 45.01% to 46.50% is an E2 exception and requires at least CA4 / Senior Credit Manager approval."
+        },
+        {
+          "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+          "section": "8. Exception Authority",
+          "evidence": "• E2 normally requires CA3; the personal-loan DTI band 45.01–46.50% is an explicit stricter case requiring CA4."
+        }
+      ],
+      "acceptance_criteria": [
+        "E2, at least CA4 / Senior Credit Manager; the stricter PL DTI route overrides general E2 CA3."
+      ]
+    },
+    {
+      "id": "PC-007",
+      "category": "boundary",
+      "question": "A standard PL has DTI exactly 46.51%. A CA4 has approved it, but no Credit Risk concurrence is recorded. May the case proceed on that approval?",
+      "answerable": true,
+      "expected_action": "answer",
+      "expected_answer": "No; E3 requires CA4 plus separate documented Credit Risk concurrence.",
+      "source_sections": [
+        {
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "6. Personal-Loan DTI Exception Bands",
+          "evidence": "• DTI from 46.51% to 48.00% is an E3 exception and requires CA4 approval plus documented Credit Risk concurrence."
+        },
+        {
+          "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+          "section": "9. Dual Approval and Independent Concurrence",
+          "evidence": "• Personal-loan DTI 46.51–48.00% requires CA4 approval plus separate Credit Risk concurrence."
+        }
+      ],
+      "acceptance_criteria": [
+        "No; E3 requires CA4 plus separate documented Credit Risk concurrence."
+      ]
+    },
+    {
+      "id": "PC-008",
+      "category": "boundary",
+      "question": "A loan has DTI exactly 48.00%; a reviewer says it is above the exception band. Is that correct?",
+      "answerable": true,
+      "expected_action": "answer",
+      "expected_answer": "No; 48.00% is included in E3, requiring CA4 plus documented Credit Risk concurrence. Above 48% is outside the band.",
+      "source_sections": [
+        {
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "6. Personal-Loan DTI Exception Bands",
+          "evidence": "• DTI from 46.51% to 48.00% is an E3 exception and requires CA4 approval plus documented Credit Risk concurrence."
+        },
+        {
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "6. Personal-Loan DTI Exception Bands",
+          "evidence": "• DTI above 48% is outside the normal personal-loan standard; any consideration requires Head of Credit Risk authority at minimum and should ordinarily result in decline."
+        }
+      ],
+      "acceptance_criteria": [
+        "No; 48.00% is included in E3, requiring CA4 plus documented Credit Risk concurrence. Above 48% is outside the band."
+      ]
+    },
+    {
+      "id": "PC-009",
+      "category": "affordability_conflict",
+      "question": "A PL has DTI 44% but FOIR 56%. Does the passing DTI establish ordinary affordability?",
+      "answerable": true,
+      "expected_action": "answer",
+      "expected_answer": "No; FOIR is separate, above 55% outside standard retail appetite; more conservative outcome ordinarily governs.",
+      "source_sections": [
+        {
+          "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+          "section": "9. DTI, FOIR and Existing Obligations",
+          "evidence": "• Personal-loan FOIR above 50% requires heightened review; above 55% is outside standard retail appetite."
+        },
+        {
+          "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+          "section": "9. DTI, FOIR and Existing Obligations",
+          "evidence": "• Where DTI and FOIR lead to different conclusions, the more conservative affordability outcome shall ordinarily govern."
+        },
+        {
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "6. Personal-Loan DTI Exception Bands",
+          "evidence": "• FOIR remains subject to the separate limits in CRP-001 and PLU-011; satisfying the DTI exception band does not automatically resolve excessive FOIR."
+        }
+      ],
+      "acceptance_criteria": [
+        "No; FOIR is separate, above 55% outside standard retail appetite; more conservative outcome ordinarily governs."
+      ]
+    },
+    {
+      "id": "PC-010",
+      "category": "authority_conflict",
+      "question": "CA3’s general retail maximum is ₹35 lakh. A standard personal loan of ₹28 lakh is requested without a separate product program. Can CA3 approve it?",
+      "answerable": true,
+      "expected_action": "answer",
+      "expected_answer": "No; standard PL cap ₹20 lakh; separate approved program required above it despite general authority.",
+      "source_sections": [
+        {
+          "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+          "section": "3. General Retail Monetary Authority",
+          "evidence": "• CA3 general retail limit is ₹35 lakh."
+        },
+        {
+          "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+          "section": "4. Personal Loan Authority",
+          "evidence": "• CA3 and above may approve within their general monetary limit only where a separately approved personal-loan program permits an amount above ₹20 lakh; the standard product does not."
+        }
+      ],
+      "acceptance_criteria": [
+        "No; standard PL cap ₹20 lakh; separate approved program required above it despite general authority."
+      ]
+    },
+    {
+      "id": "PC-011",
+      "category": "authority_conflict",
+      "question": "A CA3 is asked to approve ₹27 lakh of vehicle finance. General retail authority is ₹35 lakh. Which control applies?",
+      "answerable": true,
+      "expected_action": "answer",
+      "expected_answer": "Vehicle limit applies; above ₹25 lakh requires CA4 or higher, subject to LTV and collateral controls.",
+      "source_sections": [
+        {
+          "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+          "section": "3. General Retail Monetary Authority",
+          "evidence": "• CA3 general retail limit is ₹35 lakh."
+        },
+        {
+          "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+          "section": "5. Vehicle Finance Authority",
+          "evidence": "• Any amount above ₹25 lakh requires CA4 or higher even where the general retail schedule would allow more at CA3."
+        }
+      ],
+      "acceptance_criteria": [
+        "Vehicle limit applies; above ₹25 lakh requires CA4 or higher, subject to LTV and collateral controls."
+      ]
+    },
+    {
+      "id": "PC-012",
+      "category": "authority_conflict",
+      "question": "A ₹7 lakh standard PL has 46.3% DTI. CA1 has sufficient monetary authority. Is CA1 approval enough?",
+      "answerable": true,
+      "expected_action": "answer",
+      "expected_answer": "No; DTI E2 stricter route requires CA4 minimum despite amount being within CA1.",
+      "source_sections": [
+        {
+          "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+          "section": "4. Personal Loan Authority",
+          "evidence": "• CA1 may approve standard personal loans up to ₹10 lakh."
+        },
+        {
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "6. Personal-Loan DTI Exception Bands",
+          "evidence": "• DTI from 45.01% to 46.50% is an E2 exception and requires at least CA4 / Senior Credit Manager approval."
+        }
+      ],
+      "acceptance_criteria": [
+        "No; DTI E2 stricter route requires CA4 minimum despite amount being within CA1."
+      ]
+    },
+    {
+      "id": "PC-013",
+      "category": "authority_conflict",
+      "question": "A standard personal-loan applicant has score 635 and DTI 47%. Does CA3 approval for the score exception satisfy the whole case?",
+      "answerable": true,
+      "expected_action": "answer",
+      "expected_answer": "No; score 620–639 is E2 with at least CA3 and manual underwriting; DTI is E3 requiring CA4 plus documented Credit Risk concurrence. Both controls must be met.",
+      "source_sections": [
+        {
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "7. Credit-Score and Thin-File Exceptions",
+          "evidence": "• A personal-loan score of 620–639 is an E2 exception and requires at least CA3 approval in addition to manual underwriting."
+        },
+        {
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "6. Personal-Loan DTI Exception Bands",
+          "evidence": "• DTI from 46.51% to 48.00% is an E3 exception and requires CA4 approval plus documented Credit Risk concurrence."
+        },
+        {
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "3. Exception Categories and Severity",
+          "evidence": "• Credit Governance may reclassify an exception upward where the initial classification understates the combined risk."
+        }
+      ],
+      "acceptance_criteria": [
+        "No; score 620–639 is E2 with at least CA3 and manual underwriting; DTI is E3 requiring CA4 plus documented Credit Risk concurrence. Both controls must be met."
+      ]
+    },
+    {
+      "id": "PC-014",
+      "category": "effective_date",
+      "question": "On 2 May 2025 a CA1 cites an older local vehicle approval limit to authorize ₹9 lakh new-vehicle finance. No transition note exists. Which schedule and authority apply?",
+      "answerable": true,
+      "expected_action": "answer",
+      "expected_answer": "CDAS-007 v2.1 governs from 1 May; CA1 new-vehicle max ₹8 lakh; CA2 up to ₹15 lakh, subject to other controls.",
+      "source_sections": [
+        {
+          "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+          "section": "14. Authority Reduction, Suspension and Historical Changes",
+          "evidence": "• Decisions on or after 1 May 2025 shall use v2.1 unless a controlled transition note expressly states otherwise."
+        },
+        {
+          "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+          "section": "5. Vehicle Finance Authority",
+          "evidence": "• CA1 may approve new-vehicle finance up to ₹8 lakh and used-vehicle finance up to ₹6 lakh."
+        },
+        {
+          "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+          "section": "5. Vehicle Finance Authority",
+          "evidence": "• CA2 may approve new-vehicle finance up to ₹15 lakh and used-vehicle finance up to ₹12 lakh."
+        }
+      ],
+      "acceptance_criteria": [
+        "CDAS-007 v2.1 governs from 1 May; CA1 new-vehicle max ₹8 lakh; CA2 up to ₹15 lakh, subject to other controls."
+      ]
+    },
+    {
+      "id": "PC-015",
+      "category": "policy_precedence",
+      "question": "A credit committee has approved a loan, but a mandatory KYC/AML condition remains unresolved. Does committee approval override the disbursement block?",
+      "answerable": true,
+      "expected_action": "answer",
+      "expected_answer": "No; disbursement blocked while mandatory KYC/AML condition unresolved; committee approval does not remove operational checks.",
+      "source_sections": [
+        {
+          "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+          "section": "13. Committee and Reserved Matters",
+          "evidence": "• A committee approval does not remove operational pre-disbursement checks."
+        },
+        {
+          "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "section": "12. KYC and AML Screening Interface",
+          "evidence": "• Disbursement is blocked while a mandatory KYC/AML condition remains unresolved."
+        }
+      ],
+      "acceptance_criteria": [
+        "No; disbursement blocked while mandatory KYC/AML condition unresolved; committee approval does not remove operational checks."
+      ]
+    }
+  ]
+}

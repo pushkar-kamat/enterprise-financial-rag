@@ -5,7 +5,9 @@ import {
   getCurrentUser,
   signOut,
   getCurrentUserEmail,
-} from "./auth/cognito";
+  LOCAL_MODE,
+} from "./auth/provider";
+import LocalDocumentAccess from "./components/LocalDocumentAccess";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import NorthstarLoader from "./components/NorthstarLoader";
@@ -34,7 +36,7 @@ import {
 } from "lucide-react";
 import "./App.css";
 
-const API_URL = "http://127.0.0.1:8000";
+const API_URL = import.meta.env.VITE_API_URL || "http://127.0.0.1:8000";
 
 const QUICK_QUESTIONS = [
   "What is the credit risk policy?",
@@ -85,7 +87,6 @@ function App() {
   const [adminOpen, setAdminOpen] = useState(false);
   const [isAdmin, setIsAdmin] = useState(false);
   const [adminSection, setAdminSection] = useState(null);
-  const [currentUserId, setCurrentUserId] = useState(null);
   const [signOutConfirmOpen, setSignOutConfirmOpen] = useState(false);
   const [adminUsers, setAdminUsers] = useState([]);
   const [adminUsersLoading, setAdminUsersLoading] = useState(false);
@@ -692,7 +693,27 @@ function App() {
     setInput("");
   };
 
-  const deleteChat = (chatId) => {
+  const persistLocalChat = async (chatId, method, body) => {
+    if (!LOCAL_MODE || !Number.isInteger(chatId)) return true;
+    try {
+      const token = await getAccessToken();
+      if (!token) throw new Error("Sign in again.");
+      const response = await fetch(`${API_URL}/api/local-conversations/${chatId}`, {
+        method,
+        headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json" },
+        ...(body ? { body: JSON.stringify(body) } : {}),
+      });
+      if (!response.ok) throw new Error("Unable to update conversation.");
+      return true;
+    } catch (error) {
+      setErrorMessage(error.message);
+      return false;
+    }
+  };
+
+  const deleteChat = async (chatId) => {
+    if (LOCAL_MODE && !window.confirm("Delete this conversation?")) return;
+    if (!(await persistLocalChat(chatId, "DELETE"))) return;
     setConversations((prev) => prev.filter((chat) => chat.id !== chatId));
 
     if (activeChatId === chatId) {
@@ -702,7 +723,9 @@ function App() {
     setMenuChatId(null);
   };
 
-  const togglePin = (chatId) => {
+  const togglePin = async (chatId) => {
+    const chat = conversations.find((item) => item.id === chatId);
+    if (!chat || !(await persistLocalChat(chatId, "PATCH", { is_pinned: !chat.pinned }))) return;
     setConversations((prev) =>
       prev.map((chat) =>
         chat.id === chatId ? { ...chat, pinned: !chat.pinned } : chat,
@@ -712,7 +735,7 @@ function App() {
     setMenuChatId(null);
   };
 
-  const renameChat = (chatId) => {
+  const renameChat = async (chatId) => {
     const chat = conversations.find((item) => item.id === chatId);
 
     if (!chat) return;
@@ -720,13 +743,14 @@ function App() {
     const newTitle = window.prompt("Rename conversation", chat.title);
 
     if (!newTitle?.trim()) return;
+    if (!(await persistLocalChat(chatId, "PATCH", { title: newTitle.trim().slice(0, 255) }))) return;
 
     setConversations((prev) =>
       prev.map((item) =>
         item.id === chatId
           ? {
               ...item,
-              title: newTitle.trim(),
+              title: newTitle.trim().slice(0, 255),
               updatedAt: new Date().toISOString(),
             }
           : item,
@@ -1459,6 +1483,9 @@ function App() {
                             <span>
                               Document #{document.id} · {document.status}
                             </span>
+                            {LOCAL_MODE && document.status === "ready" && (
+                              <LocalDocumentAccess documentId={document.id} />
+                            )}
                           </div>
 
                           <span

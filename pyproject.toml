@@ -1,7 +1,7 @@
 [project]
 name = "financial-rag"
 version = "0.1.0"
-description = "Add your description here"
+description = "Evaluation-driven financial policy RAG system with document-level access control, cross-encoder reranking, grounded citations, and guarded generation."
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [

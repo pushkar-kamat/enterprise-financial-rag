@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { ArrowLeft, Eye, EyeOff, Loader2 } from "lucide-react";
 
-import { confirmSignUp, signIn, signUp } from "./cognito";
+import { confirmSignUp, signIn, signUp, LOCAL_MODE } from "./provider";
 import NorthstarLogo from "../components/NorthstarMark";
 
 function InteractiveParticles() {
@@ -450,9 +450,15 @@ function AuthScreen({ onAuthenticated }) {
         password: form.password,
       });
 
-      setVerificationEmail(email);
-      setMode("verify");
-      setMessage("A verification code has been sent to your email.");
+      if (LOCAL_MODE) {
+        setMode("signin");
+        setForm((old) => ({ ...old, password: "", confirmPassword: "", code: "" }));
+        setMessage("Local account created. You can now sign in.");
+      } else {
+        setVerificationEmail(email);
+        setMode("verify");
+        setMessage("A verification code has been sent to your email.");
+      }
     } catch (signupError) {
       setError(signupError?.message || "Unable to create your account.");
     } finally {

@@ -90,3 +90,20 @@ data/qdrant_local/
 
 # macOS
 .DS_Store
+
+# Temporary backups
+*.bak
+*.backup.json
+
+# Evaluation runtime state
+evals/results/**/.lock
+evals/results/**/*checkpoint*.json
+evals/results/**/review_queue.json
+
+# Additional local database artifacts
+*.db-wal
+*.db-shm
+*.sqlite-journal
+
+# Full local application state (credentials, DB, documents, vectors)
+data/northstar_full_local/

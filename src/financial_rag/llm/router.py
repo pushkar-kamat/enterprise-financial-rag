@@ -1,4 +1,6 @@
 from google.api_core.exceptions import GoogleAPIError
+from uuid import uuid4
+from financial_rag.llm.usage import observed_invoke
 
 from financial_rag.llm.gemini import get_gemini_llm
 from financial_rag.llm.groq import get_groq_llm
@@ -31,10 +33,12 @@ def generate_response(prompt: str) -> tuple[str, str]:
         tuple[str, str]: (response_text, provider)
     """
 
+    request_id = str(uuid4())
     try:
-        gemini = get_gemini_llm()
-
-        response = gemini.invoke(prompt)
+        response = observed_invoke(
+            get_gemini_llm, prompt, provider="gemini",
+            model="gemini-3.1-flash-lite", request_id=request_id
+        )
 
         return extract_text(response), "gemini"
 
@@ -42,8 +46,9 @@ def generate_response(prompt: str) -> tuple[str, str]:
         print(f"Gemini failed: {gemini_error}")
         print("Falling back to Groq...")
 
-        groq = get_groq_llm()
-
-        response = groq.invoke(prompt)
+        response = observed_invoke(
+            get_groq_llm, prompt, provider="groq",
+            model="openai/gpt-oss-120b", request_id=request_id, attempt=2
+        )
 
         return extract_text(response), "groq"

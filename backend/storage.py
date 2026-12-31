@@ -1,4 +1,5 @@
 import os
+import shutil
 from pathlib import Path
 
 import boto3
@@ -10,36 +11,28 @@ settings = get_settings()
 
 S3_BUCKET_NAME = settings.s3_bucket_name
 
+def _local_path(storage_key):
+    root = (Path(__file__).resolve().parents[1] / "data" / "northstar_full_local" / "documents").resolve()
+    target = (root / storage_key).resolve()
+    if not target.is_relative_to(root) or target == root:
+        raise ValueError("Invalid storage key.")
+    return target
+
+
 
 def get_s3_client():
     """
-    Create an S3 client.
+    Create an S3 client using the standard AWS
+    credential provider chain.
 
-    Local development:
-        Uses the configured AWS SSO profile.
-
-    Production:
-        Uses AWS credentials supplied through environment variables.
+    Supports local AWS SSO profiles, environment
+    credentials and deployment IAM roles.
     """
-    aws_access_key_id = os.getenv("AWS_ACCESS_KEY_ID")
-    aws_secret_access_key = os.getenv("AWS_SECRET_ACCESS_KEY")
-    aws_session_token = os.getenv("AWS_SESSION_TOKEN")
 
-    if aws_access_key_id and aws_secret_access_key:
-        return boto3.client(
-            "s3",
-            region_name=settings.aws_region,
-            aws_access_key_id=aws_access_key_id,
-            aws_secret_access_key=aws_secret_access_key,
-            aws_session_token=aws_session_token,
-        )
-
-    session = boto3.Session(
-        profile_name="NorthstarAdmin-737892386191",
+    return boto3.client(
+        "s3",
         region_name=settings.aws_region,
     )
-
-    return session.client("s3")
 
 
 def upload_file(
@@ -55,6 +48,12 @@ def upload_file(
 
     if not file_path.exists():
         raise FileNotFoundError(f"File not found: {file_path}")
+
+    if os.getenv("NORTHSTAR_FULL_LOCAL") == "1":
+        target = _local_path(storage_key)
+        target.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(file_path, target)
+        return
 
     extra_args = {}
 
@@ -80,6 +79,10 @@ def download_file(
     file_path = Path(file_path)
     file_path.parent.mkdir(parents=True, exist_ok=True)
 
+    if os.getenv("NORTHSTAR_FULL_LOCAL") == "1":
+        shutil.copyfile(_local_path(storage_key), file_path)
+        return
+
     get_s3_client().download_file(
         S3_BUCKET_NAME,
         storage_key,
@@ -92,6 +95,10 @@ def delete_file(storage_key: str) -> None:
     Delete an object from the Northstar S3 bucket.
     """
 
+    if os.getenv("NORTHSTAR_FULL_LOCAL") == "1":
+        _local_path(storage_key).unlink(missing_ok=True)
+        return
+
     get_s3_client().delete_object(
         Bucket=S3_BUCKET_NAME,
         Key=storage_key,
@@ -102,6 +109,9 @@ def file_exists(storage_key: str) -> bool:
     """
     Check whether an object exists in the Northstar S3 bucket.
     """
+
+    if os.getenv("NORTHSTAR_FULL_LOCAL") == "1":
+        return _local_path(storage_key).is_file()
 
     try:
         get_s3_client().head_object(

@@ -1,4 +1,5 @@
 from pathlib import Path
+import os
 
 from qdrant_client import QdrantClient
 from qdrant_client.models import (
@@ -10,7 +11,9 @@ from qdrant_client.models import (
 )
 
 PROJECT_ROOT = Path(__file__).resolve().parents[3]
-QDRANT_PATH = PROJECT_ROOT / "data" / "qdrant_local"
+QDRANT_PATH = (PROJECT_ROOT / "data" / "northstar_full_local" / "qdrant"
+               if os.getenv("NORTHSTAR_FULL_LOCAL") == "1"
+               else PROJECT_ROOT / "data" / "qdrant_local")
 COLLECTION_NAME = "financial_policies_bge_large"
 COLLECTION_V2_NAME = "financial_policies_bge_large_v2"
 VECTOR_SIZE = 1024

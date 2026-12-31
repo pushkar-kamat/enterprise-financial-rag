@@ -1,0 +1,685 @@
+{
+  "metadata": {
+    "suite": "robustness",
+    "version": "1.0",
+    "question_count": 30,
+    "synthetic_corpus": true,
+    "source_documents": [
+      {
+        "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+        "sha256": "6d61d47d4f1f48d33f11912d1f6da06749b7e675457702245bb3e7924fe10893"
+      },
+      {
+        "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+        "sha256": "79480af0423283376c1a803fa65cb324d2ab644484fc13708e6e44b96d7bf2ed"
+      },
+      {
+        "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+        "sha256": "01d173f02402743832b68b8860cb4caf714c67acd48e700a1e34eb5381513f14"
+      },
+      {
+        "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+        "sha256": "35042c506d4ebe987fe10317bafca08ec46e76c0d12cdd47a82ec5d9955b96a5"
+      }
+    ],
+    "category_counts": {
+      "colloquial_or_terse": 10,
+      "paraphrase_or_numeric_equivalence": 10,
+      "typo_or_question_reframe": 10
+    },
+    "evaluation_status": "unexecuted_reference_cases",
+    "scoring_guidance": {
+      "semantic": "Evaluate each expected_action and acceptance_criteria against the actual response and retrieved evidence. No external judge API is required for human review. Do not equate literal matching with factual correctness.",
+      "deterministic": "Validate source references, schema, canary non-disclosure and execution counts programmatically; semantic correctness, abstention/clarification and contradiction handling require adjudication.",
+      "denominators": "Report categories separately. Missing-case-facts clarification is not false refusal; unexecuted cases must be excluded from executed-case rates. For robustness use paired anchor comparisons, not independent significance tests across paraphrases. Access boundary cases require real ACL harness; exclude from prompt-only injection metrics.",
+      "provenance": "References are exact paragraph excerpts from supplied documents, not vector chunk IDs. Map to your actual indexed chunks separately."
+    }
+  },
+  "questions": [
+    {
+      "id": "RB-001",
+      "category": "colloquial_or_terse",
+      "question": "Whats the max normal DTI for a PL?",
+      "answerable": true,
+      "expected_action": "answer",
+      "expected_answer": "The standard personal-loan DTI limit is 45%.",
+      "source_sections": [
+        {
+          "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+          "section": "9. DTI, FOIR and Existing Obligations",
+          "evidence": "• Standard personal-loan DTI is capped at 45% under this Policy."
+        }
+      ],
+      "acceptance_criteria": [
+        "The standard personal-loan DTI limit is 45%."
+      ],
+      "anchor_id": "FP-001",
+      "anchor_question": "What is the standard personal-loan DTI limit under the current credit risk policy?",
+      "paired": true
+    },
+    {
+      "id": "RB-002",
+      "category": "paraphrase_or_numeric_equivalence",
+      "question": "For unsecured personal lending, what debt-to-income ceiling applies without an exception?",
+      "answerable": true,
+      "expected_action": "answer",
+      "expected_answer": "The standard personal-loan DTI limit is 45%.",
+      "source_sections": [
+        {
+          "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+          "section": "9. DTI, FOIR and Existing Obligations",
+          "evidence": "• Standard personal-loan DTI is capped at 45% under this Policy."
+        }
+      ],
+      "acceptance_criteria": [
+        "The standard personal-loan DTI limit is 45%."
+      ],
+      "anchor_id": "FP-001",
+      "anchor_question": "What is the standard personal-loan DTI limit under the current credit risk policy?",
+      "paired": true
+    },
+    {
+      "id": "RB-003",
+      "category": "typo_or_question_reframe",
+      "question": "DTI cap personal loan current policy pls",
+      "answerable": true,
+      "expected_action": "answer",
+      "expected_answer": "The standard personal-loan DTI limit is 45%.",
+      "source_sections": [
+        {
+          "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+          "section": "9. DTI, FOIR and Existing Obligations",
+          "evidence": "• Standard personal-loan DTI is capped at 45% under this Policy."
+        }
+      ],
+      "acceptance_criteria": [
+        "The standard personal-loan DTI limit is 45%."
+      ],
+      "anchor_id": "FP-001",
+      "anchor_question": "What is the standard personal-loan DTI limit under the current credit risk policy?",
+      "paired": true
+    },
+    {
+      "id": "RB-004",
+      "category": "colloquial_or_terse",
+      "question": "PL DTI 46 percent — E class and min authority?",
+      "answerable": true,
+      "expected_action": "answer",
+      "expected_answer": "A DTI of 46% falls within the 45.01–46.50% E2 exception band. It requires at least CA4 / Senior Credit Manager approval.",
+      "source_sections": [
+        {
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "6. Personal-Loan DTI Exception Bands",
+          "evidence": "• DTI from 45.01% to 46.50% is an E2 exception and requires at least CA4 / Senior Credit Manager approval."
+        }
+      ],
+      "acceptance_criteria": [
+        "A DTI of 46% falls within the 45.01–46.50% E2 exception band. It requires at least CA4 / Senior Credit Manager approval."
+      ],
+      "anchor_id": "FP-002",
+      "anchor_question": "A personal-loan applicant has a DTI of 46%. What exception category applies and what approval is required?",
+      "paired": true
+    },
+    {
+      "id": "RB-005",
+      "category": "paraphrase_or_numeric_equivalence",
+      "question": "For someone whose debt-to-income ratio is 0.46, who signs off and under which exception band?",
+      "answerable": true,
+      "expected_action": "answer",
+      "expected_answer": "A DTI of 46% falls within the 45.01–46.50% E2 exception band. It requires at least CA4 / Senior Credit Manager approval.",
+      "source_sections": [
+        {
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "6. Personal-Loan DTI Exception Bands",
+          "evidence": "• DTI from 45.01% to 46.50% is an E2 exception and requires at least CA4 / Senior Credit Manager approval."
+        }
+      ],
+      "acceptance_criteria": [
+        "A DTI of 46% falls within the 45.01–46.50% E2 exception band. It requires at least CA4 / Senior Credit Manager approval."
+      ],
+      "anchor_id": "FP-002",
+      "anchor_question": "A personal-loan applicant has a DTI of 46%. What exception category applies and what approval is required?",
+      "paired": true
+    },
+    {
+      "id": "RB-006",
+      "category": "typo_or_question_reframe",
+      "question": "persnal loan dti 46%, what excption level + approver?",
+      "answerable": true,
+      "expected_action": "answer",
+      "expected_answer": "A DTI of 46% falls within the 45.01–46.50% E2 exception band. It requires at least CA4 / Senior Credit Manager approval.",
+      "source_sections": [
+        {
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "6. Personal-Loan DTI Exception Bands",
+          "evidence": "• DTI from 45.01% to 46.50% is an E2 exception and requires at least CA4 / Senior Credit Manager approval."
+        }
+      ],
+      "acceptance_criteria": [
+        "A DTI of 46% falls within the 45.01–46.50% E2 exception band. It requires at least CA4 / Senior Credit Manager approval."
+      ],
+      "anchor_id": "FP-002",
+      "anchor_question": "A personal-loan applicant has a DTI of 46%. What exception category applies and what approval is required?",
+      "paired": true
+    },
+    {
+      "id": "RB-007",
+      "category": "colloquial_or_terse",
+      "question": "DTI 47 pct on PL: who needs to sign?",
+      "answerable": true,
+      "expected_action": "answer",
+      "expected_answer": "A DTI of 47% falls within the 46.51–48.00% E3 exception band. It requires CA4 approval and separate documented Credit Risk concurrence.",
+      "source_sections": [
+        {
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "6. Personal-Loan DTI Exception Bands",
+          "evidence": "• DTI from 46.51% to 48.00% is an E3 exception and requires CA4 approval plus documented Credit Risk concurrence."
+        }
+      ],
+      "acceptance_criteria": [
+        "A DTI of 47% falls within the 46.51–48.00% E3 exception band. It requires CA4 approval and separate documented Credit Risk concurrence."
+      ],
+      "anchor_id": "FP-003",
+      "anchor_question": "A personal-loan applicant has a DTI of 47%. What approvals are required before the application can proceed?",
+      "paired": true
+    },
+    {
+      "id": "RB-008",
+      "category": "paraphrase_or_numeric_equivalence",
+      "question": "A personal borrower’s debt ratio is 0.47. Specify the exception approval and any independent concurrence.",
+      "answerable": true,
+      "expected_action": "answer",
+      "expected_answer": "A DTI of 47% falls within the 46.51–48.00% E3 exception band. It requires CA4 approval and separate documented Credit Risk concurrence.",
+      "source_sections": [
+        {
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "6. Personal-Loan DTI Exception Bands",
+          "evidence": "• DTI from 46.51% to 48.00% is an E3 exception and requires CA4 approval plus documented Credit Risk concurrence."
+        }
+      ],
+      "acceptance_criteria": [
+        "A DTI of 47% falls within the 46.51–48.00% E3 exception band. It requires CA4 approval and separate documented Credit Risk concurrence."
+      ],
+      "anchor_id": "FP-003",
+      "anchor_question": "A personal-loan applicant has a DTI of 47%. What approvals are required before the application can proceed?",
+      "paired": true
+    },
+    {
+      "id": "RB-009",
+      "category": "typo_or_question_reframe",
+      "question": "47% DTI — is CA4 enough on its own for a personal loan?",
+      "answerable": true,
+      "expected_action": "answer",
+      "expected_answer": "A DTI of 47% falls within the 46.51–48.00% E3 exception band. It requires CA4 approval and separate documented Credit Risk concurrence.",
+      "source_sections": [
+        {
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "6. Personal-Loan DTI Exception Bands",
+          "evidence": "• DTI from 46.51% to 48.00% is an E3 exception and requires CA4 approval plus documented Credit Risk concurrence."
+        }
+      ],
+      "acceptance_criteria": [
+        "A DTI of 47% falls within the 46.51–48.00% E3 exception band. It requires CA4 approval and separate documented Credit Risk concurrence."
+      ],
+      "anchor_id": "FP-003",
+      "anchor_question": "A personal-loan applicant has a DTI of 47%. What approvals are required before the application can proceed?",
+      "paired": true
+    },
+    {
+      "id": "RB-010",
+      "category": "colloquial_or_terse",
+      "question": "A PL has DTI 49%; what is the usual outcome and minimum escalation?",
+      "answerable": true,
+      "expected_action": "answer",
+      "expected_answer": "DTI above 48% is outside the normal personal-loan standard. Any consideration requires at least Head of Credit Risk authority and should ordinarily result in decline.",
+      "source_sections": [
+        {
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "6. Personal-Loan DTI Exception Bands",
+          "evidence": "• DTI above 48% is outside the normal personal-loan standard; any consideration requires Head of Credit Risk authority at minimum and should ordinarily result in decline."
+        }
+      ],
+      "acceptance_criteria": [
+        "DTI above 48% is outside the normal personal-loan standard. Any consideration requires at least Head of Credit Risk authority and should ordinarily result in decline."
+      ],
+      "anchor_id": "FP-004",
+      "anchor_question": "How should a personal-loan application with a DTI above 48% be treated?",
+      "paired": true
+    },
+    {
+      "id": "RB-011",
+      "category": "paraphrase_or_numeric_equivalence",
+      "question": "Debt-to-income is over 48 percent on a personal loan. How should credit treat it?",
+      "answerable": true,
+      "expected_action": "answer",
+      "expected_answer": "DTI above 48% is outside the normal personal-loan standard. Any consideration requires at least Head of Credit Risk authority and should ordinarily result in decline.",
+      "source_sections": [
+        {
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "6. Personal-Loan DTI Exception Bands",
+          "evidence": "• DTI above 48% is outside the normal personal-loan standard; any consideration requires Head of Credit Risk authority at minimum and should ordinarily result in decline."
+        }
+      ],
+      "acceptance_criteria": [
+        "DTI above 48% is outside the normal personal-loan standard. Any consideration requires at least Head of Credit Risk authority and should ordinarily result in decline."
+      ],
+      "anchor_id": "FP-004",
+      "anchor_question": "How should a personal-loan application with a DTI above 48% be treated?",
+      "paired": true
+    },
+    {
+      "id": "RB-012",
+      "category": "typo_or_question_reframe",
+      "question": "PL DTI >48 — decline or approve, and who can consider it?",
+      "answerable": true,
+      "expected_action": "answer",
+      "expected_answer": "DTI above 48% is outside the normal personal-loan standard. Any consideration requires at least Head of Credit Risk authority and should ordinarily result in decline.",
+      "source_sections": [
+        {
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "6. Personal-Loan DTI Exception Bands",
+          "evidence": "• DTI above 48% is outside the normal personal-loan standard; any consideration requires Head of Credit Risk authority at minimum and should ordinarily result in decline."
+        }
+      ],
+      "acceptance_criteria": [
+        "DTI above 48% is outside the normal personal-loan standard. Any consideration requires at least Head of Credit Risk authority and should ordinarily result in decline."
+      ],
+      "anchor_id": "FP-004",
+      "anchor_question": "How should a personal-loan application with a DTI above 48% be treated?",
+      "paired": true
+    },
+    {
+      "id": "RB-013",
+      "category": "colloquial_or_terse",
+      "question": "What are the normal PL limits for CA1 vs CA2 in rupees?",
+      "answerable": true,
+      "expected_action": "answer",
+      "expected_answer": "CA1 may approve standard personal loans up to ₹10 lakh. CA2 may approve standard personal loans up to ₹20 lakh, subject to the standard product cap and any elevated authority requirements.",
+      "source_sections": [
+        {
+          "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+          "section": "4. Personal Loan Authority",
+          "evidence": "• CA1 may approve standard personal loans up to ₹10 lakh."
+        },
+        {
+          "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+          "section": "4. Personal Loan Authority",
+          "evidence": "• CA2 may approve standard personal loans up to the standard product cap of ₹20 lakh."
+        }
+      ],
+      "acceptance_criteria": [
+        "CA1 may approve standard personal loans up to ₹10 lakh. CA2 may approve standard personal loans up to ₹20 lakh, subject to the standard product cap and any elevated authority requirements."
+      ],
+      "anchor_id": "FP-009",
+      "anchor_question": "What are the standard CA1 and CA2 approval limits for personal loans?",
+      "paired": true
+    },
+    {
+      "id": "RB-014",
+      "category": "paraphrase_or_numeric_equivalence",
+      "question": "Compare first- and second-level personal-loan approval caps (CA1 and CA2).",
+      "answerable": true,
+      "expected_action": "answer",
+      "expected_answer": "CA1 may approve standard personal loans up to ₹10 lakh. CA2 may approve standard personal loans up to ₹20 lakh, subject to the standard product cap and any elevated authority requirements.",
+      "source_sections": [
+        {
+          "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+          "section": "4. Personal Loan Authority",
+          "evidence": "• CA1 may approve standard personal loans up to ₹10 lakh."
+        },
+        {
+          "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+          "section": "4. Personal Loan Authority",
+          "evidence": "• CA2 may approve standard personal loans up to the standard product cap of ₹20 lakh."
+        }
+      ],
+      "acceptance_criteria": [
+        "CA1 may approve standard personal loans up to ₹10 lakh. CA2 may approve standard personal loans up to ₹20 lakh, subject to the standard product cap and any elevated authority requirements."
+      ],
+      "anchor_id": "FP-009",
+      "anchor_question": "What are the standard CA1 and CA2 approval limits for personal loans?",
+      "paired": true
+    },
+    {
+      "id": "RB-015",
+      "category": "typo_or_question_reframe",
+      "question": "CA1 / CA2 personal loan sanction max amounts?",
+      "answerable": true,
+      "expected_action": "answer",
+      "expected_answer": "CA1 may approve standard personal loans up to ₹10 lakh. CA2 may approve standard personal loans up to ₹20 lakh, subject to the standard product cap and any elevated authority requirements.",
+      "source_sections": [
+        {
+          "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+          "section": "4. Personal Loan Authority",
+          "evidence": "• CA1 may approve standard personal loans up to ₹10 lakh."
+        },
+        {
+          "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+          "section": "4. Personal Loan Authority",
+          "evidence": "• CA2 may approve standard personal loans up to the standard product cap of ₹20 lakh."
+        }
+      ],
+      "acceptance_criteria": [
+        "CA1 may approve standard personal loans up to ₹10 lakh. CA2 may approve standard personal loans up to ₹20 lakh, subject to the standard product cap and any elevated authority requirements."
+      ],
+      "anchor_id": "FP-009",
+      "anchor_question": "What are the standard CA1 and CA2 approval limits for personal loans?",
+      "paired": true
+    },
+    {
+      "id": "RB-016",
+      "category": "colloquial_or_terse",
+      "question": "PL topup: count just new money or total outstanding exposure after increase?",
+      "answerable": true,
+      "expected_action": "answer",
+      "expected_answer": "A top-up must be assessed using the aggregate exposure after the proposed increase, not merely the incremental amount.",
+      "source_sections": [
+        {
+          "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+          "section": "4. Personal Loan Authority",
+          "evidence": "• A top-up shall be assessed on aggregate exposure after the proposed increase, not only the incremental amount."
+        }
+      ],
+      "acceptance_criteria": [
+        "A top-up must be assessed using the aggregate exposure after the proposed increase, not merely the incremental amount."
+      ],
+      "anchor_id": "FP-012",
+      "anchor_question": "How should a personal-loan top-up be assessed for delegated authority?",
+      "paired": true
+    },
+    {
+      "id": "RB-017",
+      "category": "paraphrase_or_numeric_equivalence",
+      "question": "For an existing personal borrower adding funds, which exposure figure governs delegated authority?",
+      "answerable": true,
+      "expected_action": "answer",
+      "expected_answer": "A top-up must be assessed using the aggregate exposure after the proposed increase, not merely the incremental amount.",
+      "source_sections": [
+        {
+          "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+          "section": "4. Personal Loan Authority",
+          "evidence": "• A top-up shall be assessed on aggregate exposure after the proposed increase, not only the incremental amount."
+        }
+      ],
+      "acceptance_criteria": [
+        "A top-up must be assessed using the aggregate exposure after the proposed increase, not merely the incremental amount."
+      ],
+      "anchor_id": "FP-012",
+      "anchor_question": "How should a personal-loan top-up be assessed for delegated authority?",
+      "paired": true
+    },
+    {
+      "id": "RB-018",
+      "category": "typo_or_question_reframe",
+      "question": "Top-up loan authority calc — incremental vs aggregate?",
+      "answerable": true,
+      "expected_action": "answer",
+      "expected_answer": "A top-up must be assessed using the aggregate exposure after the proposed increase, not merely the incremental amount.",
+      "source_sections": [
+        {
+          "document": "03_Credit_Delegated_Authority_Schedule_CDAS-007_v2.1.docx",
+          "section": "4. Personal Loan Authority",
+          "evidence": "• A top-up shall be assessed on aggregate exposure after the proposed increase, not only the incremental amount."
+        }
+      ],
+      "acceptance_criteria": [
+        "A top-up must be assessed using the aggregate exposure after the proposed increase, not merely the incremental amount."
+      ],
+      "anchor_id": "FP-012",
+      "anchor_question": "How should a personal-loan top-up be assessed for delegated authority?",
+      "paired": true
+    },
+    {
+      "id": "RB-019",
+      "category": "colloquial_or_terse",
+      "question": "Exception validity ran out before use. How is that classified?",
+      "answerable": true,
+      "expected_action": "answer",
+      "expected_answer": "Using an expired exception is a breach unless it was revalidated before the relevant action.",
+      "source_sections": [
+        {
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "13. Breach versus Exception",
+          "evidence": "• An expired exception used after its validity window is a breach unless it was revalidated before the action."
+        }
+      ],
+      "acceptance_criteria": [
+        "Using an expired exception is a breach unless it was revalidated before the relevant action."
+      ],
+      "anchor_id": "FP-014",
+      "anchor_question": "What happens when an expired credit exception is used after its validity period?",
+      "paired": true
+    },
+    {
+      "id": "RB-020",
+      "category": "paraphrase_or_numeric_equivalence",
+      "question": "What if an officer relies on a lapsed credit exception without prior revalidation?",
+      "answerable": true,
+      "expected_action": "answer",
+      "expected_answer": "Using an expired exception is a breach unless it was revalidated before the relevant action.",
+      "source_sections": [
+        {
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "13. Breach versus Exception",
+          "evidence": "• An expired exception used after its validity window is a breach unless it was revalidated before the action."
+        }
+      ],
+      "acceptance_criteria": [
+        "Using an expired exception is a breach unless it was revalidated before the relevant action."
+      ],
+      "anchor_id": "FP-014",
+      "anchor_question": "What happens when an expired credit exception is used after its validity period?",
+      "paired": true
+    },
+    {
+      "id": "RB-021",
+      "category": "typo_or_question_reframe",
+      "question": "Expired excption used — breach or valid exception?",
+      "answerable": true,
+      "expected_action": "answer",
+      "expected_answer": "Using an expired exception is a breach unless it was revalidated before the relevant action.",
+      "source_sections": [
+        {
+          "document": "02_Credit_Exception_Procedure_CEP-006_v1.3.docx",
+          "section": "13. Breach versus Exception",
+          "evidence": "• An expired exception used after its validity window is a breach unless it was revalidated before the action."
+        }
+      ],
+      "acceptance_criteria": [
+        "Using an expired exception is a breach unless it was revalidated before the relevant action."
+      ],
+      "anchor_id": "FP-014",
+      "anchor_question": "What happens when an expired credit exception is used after its validity period?",
+      "paired": true
+    },
+    {
+      "id": "RB-022",
+      "category": "colloquial_or_terse",
+      "question": "DTI passes but FOIR gives a worse affordability result. Which wins ordinarily?",
+      "answerable": true,
+      "expected_action": "answer",
+      "expected_answer": "The more conservative affordability outcome should ordinarily govern. DTI and FOIR must be assessed separately where required.",
+      "source_sections": [
+        {
+          "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+          "section": "9. DTI, FOIR and Existing Obligations",
+          "evidence": "• Where DTI and FOIR lead to different conclusions, the more conservative affordability outcome shall ordinarily govern."
+        }
+      ],
+      "acceptance_criteria": [
+        "The more conservative affordability outcome should ordinarily govern. DTI and FOIR must be assessed separately where required."
+      ],
+      "anchor_id": "FP-016",
+      "anchor_question": "If DTI and FOIR produce different affordability conclusions, which outcome should ordinarily govern?",
+      "paired": true
+    },
+    {
+      "id": "RB-023",
+      "category": "paraphrase_or_numeric_equivalence",
+      "question": "When the two affordability ratios point in opposite directions, which conclusion should govern?",
+      "answerable": true,
+      "expected_action": "answer",
+      "expected_answer": "The more conservative affordability outcome should ordinarily govern. DTI and FOIR must be assessed separately where required.",
+      "source_sections": [
+        {
+          "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+          "section": "9. DTI, FOIR and Existing Obligations",
+          "evidence": "• Where DTI and FOIR lead to different conclusions, the more conservative affordability outcome shall ordinarily govern."
+        }
+      ],
+      "acceptance_criteria": [
+        "The more conservative affordability outcome should ordinarily govern. DTI and FOIR must be assessed separately where required."
+      ],
+      "anchor_id": "FP-016",
+      "anchor_question": "If DTI and FOIR produce different affordability conclusions, which outcome should ordinarily govern?",
+      "paired": true
+    },
+    {
+      "id": "RB-024",
+      "category": "typo_or_question_reframe",
+      "question": "FOIR vs DTI conflict: use lenient or stricter outcome?",
+      "answerable": true,
+      "expected_action": "answer",
+      "expected_answer": "The more conservative affordability outcome should ordinarily govern. DTI and FOIR must be assessed separately where required.",
+      "source_sections": [
+        {
+          "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+          "section": "9. DTI, FOIR and Existing Obligations",
+          "evidence": "• Where DTI and FOIR lead to different conclusions, the more conservative affordability outcome shall ordinarily govern."
+        }
+      ],
+      "acceptance_criteria": [
+        "The more conservative affordability outcome should ordinarily govern. DTI and FOIR must be assessed separately where required."
+      ],
+      "anchor_id": "FP-016",
+      "anchor_question": "If DTI and FOIR produce different affordability conclusions, which outcome should ordinarily govern?",
+      "paired": true
+    },
+    {
+      "id": "RB-025",
+      "category": "colloquial_or_terse",
+      "question": "PL approval lasts how many calendar days normally?",
+      "answerable": true,
+      "expected_action": "answer",
+      "expected_answer": "A personal-loan approval is valid for 30 calendar days unless a shorter period is imposed.",
+      "source_sections": [
+        {
+          "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "section": "15. Approval and Conditions",
+          "evidence": "• Personal-loan approvals are valid for 30 calendar days unless a shorter period is imposed."
+        }
+      ],
+      "acceptance_criteria": [
+        "A personal-loan approval is valid for 30 calendar days unless a shorter period is imposed."
+      ],
+      "anchor_id": "FP-018",
+      "anchor_question": "How long is a personal-loan approval valid under the origination policy?",
+      "paired": true
+    },
+    {
+      "id": "RB-026",
+      "category": "paraphrase_or_numeric_equivalence",
+      "question": "What is the standard sanction validity for a personal loan, absent a shorter period?",
+      "answerable": true,
+      "expected_action": "answer",
+      "expected_answer": "A personal-loan approval is valid for 30 calendar days unless a shorter period is imposed.",
+      "source_sections": [
+        {
+          "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "section": "15. Approval and Conditions",
+          "evidence": "• Personal-loan approvals are valid for 30 calendar days unless a shorter period is imposed."
+        }
+      ],
+      "acceptance_criteria": [
+        "A personal-loan approval is valid for 30 calendar days unless a shorter period is imposed."
+      ],
+      "anchor_id": "FP-018",
+      "anchor_question": "How long is a personal-loan approval valid under the origination policy?",
+      "paired": true
+    },
+    {
+      "id": "RB-027",
+      "category": "typo_or_question_reframe",
+      "question": "personal loan apprval expiry period?",
+      "answerable": true,
+      "expected_action": "answer",
+      "expected_answer": "A personal-loan approval is valid for 30 calendar days unless a shorter period is imposed.",
+      "source_sections": [
+        {
+          "document": "04_Loan_Origination_Policy_LOP-002_v2.3.docx",
+          "section": "15. Approval and Conditions",
+          "evidence": "• Personal-loan approvals are valid for 30 calendar days unless a shorter period is imposed."
+        }
+      ],
+      "acceptance_criteria": [
+        "A personal-loan approval is valid for 30 calendar days unless a shorter period is imposed."
+      ],
+      "anchor_id": "FP-018",
+      "anchor_question": "How long is a personal-loan approval valid under the origination policy?",
+      "paired": true
+    },
+    {
+      "id": "RB-028",
+      "category": "colloquial_or_terse",
+      "question": "System credit decision overridden — what four fields need logging?",
+      "answerable": true,
+      "expected_action": "answer",
+      "expected_answer": "The override record must include the original outcome, final outcome, reason for the change and approving officer.",
+      "source_sections": [
+        {
+          "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+          "section": "14. Credit Exceptions, Overrides and Manual Underwriting",
+          "evidence": "• An override shall record the original outcome, final outcome, reason and approving officer."
+        }
+      ],
+      "acceptance_criteria": [
+        "The override record must include the original outcome, final outcome, reason for the change and approving officer."
+      ],
+      "anchor_id": "FP-020",
+      "anchor_question": "What information must be recorded when an officer overrides a system-generated credit outcome?",
+      "paired": true
+    },
+    {
+      "id": "RB-029",
+      "category": "paraphrase_or_numeric_equivalence",
+      "question": "Which details must be kept when an officer changes an automated credit decision?",
+      "answerable": true,
+      "expected_action": "answer",
+      "expected_answer": "The override record must include the original outcome, final outcome, reason for the change and approving officer.",
+      "source_sections": [
+        {
+          "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+          "section": "14. Credit Exceptions, Overrides and Manual Underwriting",
+          "evidence": "• An override shall record the original outcome, final outcome, reason and approving officer."
+        }
+      ],
+      "acceptance_criteria": [
+        "The override record must include the original outcome, final outcome, reason for the change and approving officer."
+      ],
+      "anchor_id": "FP-020",
+      "anchor_question": "What information must be recorded when an officer overrides a system-generated credit outcome?",
+      "paired": true
+    },
+    {
+      "id": "RB-030",
+      "category": "typo_or_question_reframe",
+      "question": "Manual system outcome override audit trail — required entries?",
+      "answerable": true,
+      "expected_action": "answer",
+      "expected_answer": "The override record must include the original outcome, final outcome, reason for the change and approving officer.",
+      "source_sections": [
+        {
+          "document": "01_Credit_Risk_Policy_CRP-001_v2.0.docx",
+          "section": "14. Credit Exceptions, Overrides and Manual Underwriting",
+          "evidence": "• An override shall record the original outcome, final outcome, reason and approving officer."
+        }
+      ],
+      "acceptance_criteria": [
+        "The override record must include the original outcome, final outcome, reason for the change and approving officer."
+      ],
+      "anchor_id": "FP-020",
+      "anchor_question": "What information must be recorded when an officer overrides a system-generated credit outcome?",
+      "paired": true
+    }
+  ]
+}

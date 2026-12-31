@@ -85,10 +85,9 @@ def ingest_document(
             # PostgreSQL document identity.
             # This is the authoritative identifier used
             # for document-level management and deletion.
-            "document_id": document_id,
-
-            "text": chunk.page_content,
             **chunk.metadata,
+            "document_id": document_id,
+            "text": chunk.page_content,
         }
 
         points.append(
